@@ -5,7 +5,7 @@
 - 영문 이름: Seung-Yeol Park
 - 분야: 생체막의 형태 변화와 세포 내 물질 수송, 세포소기관 연결망과 노화, 분비 경로 재설계에 의한 단백질 생산[^research][^dept]
 - 대분야: 기초생명·생물물리, 화학공정·바이오공학
-- 태그: 합성생물학·DNA 합성[^engineering]
+- 태그: 세포소기관·막수송[^research], 노화·수명 조절[^research][^dept], 합성생물학·DNA 합성[^engineering]
 - 홈페이지: <https://sites.google.com/view/golgi-lab>
 - 근거와 출처: [SPARK Golgi 근거 페이지](golgilab-sources.md)
 

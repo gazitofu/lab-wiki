@@ -4,8 +4,8 @@
 
 - 영문 이름: Cho Lab / Genome Editing Lab
 - 분야: 유전자 교정 도구 개발, 핵·미토콘드리아 유전체 공학[^research]
-- 대분야: 기초생명·생물물리, 화학공정·바이오공학
-- 태그: 화학생물학[^research]
+- 대분야: 기초생명·생물물리
+- 태그: 유전자·유전체 교정[^research], 노화·수명 조절[^research]
 - 홈페이지: <https://sites.google.com/view/csilab>
 - 근거와 출처: [Cho Lab 근거 페이지](csilab-sources.md)
 

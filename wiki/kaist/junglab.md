@@ -5,7 +5,7 @@
 - 영문 이름: Epigenomics & Computational Biology Lab
 - 분야: 3차원 유전체·후성유전 조절·단일세포 분석
 - 대분야: 기초생명·생물물리, 컴퓨팅·AI
-- 태그: 바이오정보학·계산생물학[^structure][^learning], 단일 세포·공간 오믹스[^learning][^p3], 후성유전 조절·노화 리프로그래밍[^main][^p1][^p2], 과학·공학 AI[^learning]
+- 태그: 3차원 지놈 구조[^structure], 후성유전 조절·노화 리프로그래밍[^main], 바이오정보학·계산생물학[^structure][^learning], 단일 세포·공간 오믹스[^learning], 과학·공학 AI[^learning]
 - 홈페이지: <https://sites.google.com/view/junglab-kaist/main>
 - 근거와 출처: [Jung Lab 근거 페이지](junglab-sources.md)
 
