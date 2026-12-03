@@ -5,7 +5,7 @@
 - 영문 이름: Isotope Geochemistry Lab
 - 분야: 동위원소·미량원소 지구화학, 과거 해양환경 복원, 대륙 풍화와 원소 순환[^home][^members]
 - 대분야: 에너지·환경·지구, 화학
-- 태그: 기후·극한 기상[^home]
+- 태그: 동위원소 지구화학·고환경 복원[^home][^faculty], 기후·극한 기상[^home]
 - 홈페이지: <https://isotope.snu.ac.kr/>
 - 근거와 출처: [동위원소 지구화학 연구실 근거 페이지](isotope-sources.md)
 

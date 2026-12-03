@@ -4,7 +4,7 @@
 
 - 분야: 해양저서생태학, 해양생물다양성, 갯벌의 탄소 저장과 정화 기능, 환경화학·생태독성학[^greetings][^topics]
 - 대분야: 에너지·환경·지구, 기초생명·생물물리
-- 태그: 기후·극한 기상[^topics][^vision]
+- 태그: 해양 탄소순환·생지화학[^department], 기후·극한 기상[^topics]
 - 영문 이름: Benthos Laboratory[^identity]
 - 홈페이지: <https://benthos.snu.ac.kr/>
 - 근거와 출처: [해양저서생태학연구실 근거 페이지](benthos-sources.md)

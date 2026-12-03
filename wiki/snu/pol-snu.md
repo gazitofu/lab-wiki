@@ -5,7 +5,7 @@
 - 영문 이름: Physical Oceanography Lab, SNU
 - 분야: 물리해양학, 해류와 해양 순환, 해양·대기 상호작용[^dept][^lab]
 - 대분야: 에너지·환경·지구
-- 태그: 유체역학·유동[^lab], 기후·극한 기상[^lab]
+- 태그: 물리해양학·해양 관측[^lab][^dept], 유체역학·유동[^lab], 기후·극한 기상[^lab]
 - 홈페이지: <https://www.hanna-ocean.net/pol-snu>
 - 근거와 출처: [서울대학교 물리해양학연구실 근거 페이지](pol-snu-sources.md)
 

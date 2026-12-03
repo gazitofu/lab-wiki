@@ -5,7 +5,7 @@
 - 영문명: Environmental & Marine Biogeochemistry Lab.
 - 분야: 화학해양학·환경화학, 육지와 바다 사이 물질 수송, 해양 탄소·영양염 순환[^dept][^overview]
 - 대분야: 에너지·환경·지구, 화학
-- 태그: 방사선 검출·계측[^overview][^p1], 분무·에어로졸[^home][^overview]
+- 태그: 해양 탄소순환·생지화학[^overview][^dept], 방사선 검출·계측[^overview]
 - 홈페이지: <https://embl.snu.ac.kr/>
 - 근거와 출처: [환경해양생지화학연구실 근거 페이지](embl-sources.md)
 
