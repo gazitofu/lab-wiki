@@ -11,9 +11,9 @@ KAIST·서울대 연구실을 한 곳에서 찾아보는 위키다. 연구실마
 - 본문의 각주는 문장마다 근거가 된 연구실 누리집, 학과 페이지, 논문 서지를 가리킨다. 각 문서에 딸린 「근거」 페이지에 읽은 자료, 이름·직급 표기 차이, 대표 논문을 고른 이유, 확인한 범위를 적었다.
 - 구성원·졸업생·논문·과제·소식 목록은 연구실이 게시한 내용을 옮긴 것이다. 기준일은 각 문서의 구성원 절과 각주에 있다. 최근 논문 목록은 2021년 이후 논문이다.
 
-## KAIST 연구실 (529곳)
+## KAIST 연구실 (528곳)
 
-### 전기및전자공학부 (74)
+### 전기및전자공학부 (73)
 
 | 연구실 | 교수 | 한 줄 요약 |
 |---|---|---|
@@ -29,7 +29,6 @@ KAIST·서울대 연구실을 한 곳에서 찾아보는 위키다. 연구실마
 | [FOEL (Flexible OptoElectronics Laboratory)](wiki/kaist/ymsong.md) | 송영민 교수 | 빛을 다루는 반도체 소자와 시스템을 만드는 연구실이다. |
 | [IPC Lab (Integrated Power Circuit Laboratory)](wiki/kaist/ipc.md) | 백재일 교수 | 새로 떠오르는 응용과 앞으로의 응용에 쓸, 더 작고 더 큰 전력을 다루는 집적 전력전자(전력 칩)를 만드는 방법을 연구하는 연구실이다. |
 | [IVYLab & IVLLab](wiki/kaist/ivylab.md) | 노용만 교수 | 영상·소리·글을 함께 이해하고 서로 바꾸는 인공지능을 만들며, 입 모양을 읽는 음성 인식부터 말하는 얼굴 생성, 영상 이해와 모델의 판단 근거까지 연구한다. |
-| [I³ Group (Intelligence, Imaging & Integration Group)](wiki/kaist/i3-group.md) | 강익성 교수 | 렌즈·측정 장치와 인공지능을 함께 설계해, 살아 있는 쥐의 뇌 속 신경세포나 반도체 칩 내부 같은 작은 3차원 구조를 부수지 않고 선명하게 보는 영상 기술을 만든다. |
 | [I³ Group (Intelligence, Imaging & Integration Group)](wiki/kaist/iksungk.md) | 강익성 교수 | 광학 장치와 측정 방식, 물리 법칙을 담은 인공지능을 함께 설계해 작은 대상의 3차원 구조를 부수지 않고 선명하게 보는 계산 현미경을 만드는 연구실이다. |
 | [KAIST OS Lab (Operating Systems Laboratory)](wiki/kaist/oslab.md) | 원유집 교수 | 컴퓨터가 자료를 저장하고 읽는 경로와 여러 작업의 실행 방식을 설계해, 스마트폰부터 서버까지 계산 속도와 에너지 효율을 높이는 연구실이다. |
 | [KAIST Power Electronics Lab.](wiki/kaist/kaistpelab.md) | 문건우 교수 | 전기를 기기에 필요한 형태로 바꾸는 회로와 제어 방법을 만들고, 데이터센터·전기차·배터리·위성의 전력 공급에 연결하는 연구실이다. |
