@@ -4,7 +4,7 @@
 
 - 분야: 식물 대사물질의 생합성과 조절, 꽃과 수분매개자의 상호작용, 식물의 초식곤충 방어, 식물 유전체 교정[^dept][^research]
 - 대분야: 기초생명·생물물리, 화학공정·바이오공학
-- 태그: 식물 생리·발달[^flower], 유전자 발현·전사 조절[^flower], 유전자·유전체 교정[^editing]
+- 태그: 식물 생리·발달[^flower], 유전자 발현·전사 조절[^flower], 유전자·유전체 교정[^editing], 생태·생물다양성[^research], 천연물 생합성[^research]
 - 홈페이지: <https://sites.google.com/view/kimlab/home>
 - 근거와 출처: [분자생태학 연구실 근거 페이지](eco-lab-kim-sources.md)
 
