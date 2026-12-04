@@ -79,7 +79,7 @@
 | GEONU LEE | Graduate Student, G1 | 2026-06-26 | jade0909@kaist.ac.kr |  |
 | DAYON KIM | Graduate Student, G1 | 2026-08-31 | dykim26@kaist.ac.kr |  |
 | JUHYUN KIM | Graduate Student, G1 | 2026-08-31 | kimjh6166@kaist.ac.kr |  |
-| SEOJIN BAEK | 학부 연구생 |  | seojin100@kaist.ac.kr |  |
+| SEOJIN BAEK | 학부생 |  | seojin100@kaist.ac.kr |  |
 | YURIM CHOI | 인턴 |  |  |  |
 
 구성원의 게시 학력은 다음과 같다.[^group]

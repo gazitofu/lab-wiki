@@ -73,7 +73,7 @@ Members 페이지는 교수 수상으로 KAIST Research Award 2025(Collaborative
 
 ## 구성원
 
-누리집 Members 페이지의 7명이다. 박사후연구원 1명, 박사과정 4명(페이지 표기 Ph.D. Candidates), 석사과정 1명, 학부 연구생 1명(페이지 표기 Undergraduate Students)이며, 연구 주제와 이메일은 각 카드의 Research Interest 줄과 주소 그대로다. "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.[^members]
+누리집 Members 페이지의 7명이다. 박사후연구원 1명, 박사과정 4명(페이지 표기 Ph.D. Candidates), 석사과정 1명, 학부생 1명(페이지 표기 Undergraduate Students)이며, 연구 주제와 이메일은 각 카드의 Research Interest 줄과 주소 그대로다. "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.[^members]
 
 | 이름 | 과정 | 연구 주제 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|---|
@@ -83,7 +83,7 @@ Members 페이지는 교수 수상으로 KAIST Research Award 2025(Collaborative
 | Qudan A. Park | 박사과정 | Microtubule-Stabilizing Agents, Biophotonics, Post-Translational Modifications | qapark@kaist.ac.kr |  |
 | Jaehyeok Lee | 박사과정 | Drug delivery system, Cancer therapy, Neurodegeneration (AD and PD) | eprince1015@kaist.ac.kr |  |
 | Soobin Cho | 석사과정 | Neuroimmunology, AD therapy | s.cho@kaist.ac.kr |  |
-| Geonhoo Im | 학부 연구생 | Membrane Biophysics, Tau LLPS | gunhoo@kaist.ac.kr |  |
+| Geonhoo Im | 학부생 | Membrane Biophysics, Tau LLPS | gunhoo@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

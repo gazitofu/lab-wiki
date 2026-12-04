@@ -76,15 +76,15 @@ People 페이지의 12명이다. 대학원생 3명은 페이지가 「Graduate S
 | Hyokwang Kim (김효광) | 대학원생 (Program of Brain and Cognitive Engineering) | Neuroplasticity, Cognitive neuroscience |  |
 | Eunbee Seo (서은비) | 대학원생 (Department of Bio and Brain Engineering) | Brain-Machine Interface, Neuroplasticity |  |
 | Yosep Song (송요셉) | 대학원생 (Department of Bio and Brain Engineering) | Neuronal network analysis, Reinforcement learning |  |
-| 김하루 | 학부 연구생 (Bio and Brain Engineering, 2026 Summer) |  |  |
-| 김채준 | 학부 연구생 (Bio and Brain Engineering, 2026 Summer) |  |  |
-| 오준서 | 학부 연구생 (Bio and Brain Engineering, 2026 Summer) |  |  |
-| 이혜수 | 학부 연구생 (Bio and Brain Engineering, 2026 Summer) |  |  |
-| 장예준 | 학부 연구생 (Bio and Brain Engineering, 2026 Spring/Summer) |  |  |
-| 신경석 | 학부 연구생 (Electrical Engineering, 2025 Summer) |  |  |
-| 안동현 | 학부 연구생 (Bio and Brain Engineering, 2024/2025 Winter, 2025 Spring) |  |  |
-| 최이안 | 학부 연구생 (Bio and Cognitive Science, 2024 Fall) |  |  |
-| 박재민 | 학부 연구생 (Bio and Brain Engineering, 2023/2024 Winter) |  |  |
+| 김하루 | 학부생 (Bio and Brain Engineering, 2026 Summer) |  |  |
+| 김채준 | 학부생 (Bio and Brain Engineering, 2026 Summer) |  |  |
+| 오준서 | 학부생 (Bio and Brain Engineering, 2026 Summer) |  |  |
+| 이혜수 | 학부생 (Bio and Brain Engineering, 2026 Summer) |  |  |
+| 장예준 | 학부생 (Bio and Brain Engineering, 2026 Spring/Summer) |  |  |
+| 신경석 | 학부생 (Electrical Engineering, 2025 Summer) |  |  |
+| 안동현 | 학부생 (Bio and Brain Engineering, 2024/2025 Winter, 2025 Spring) |  |  |
+| 최이안 | 학부생 (Bio and Cognitive Science, 2024 Fall) |  |  |
+| 박재민 | 학부생 (Bio and Brain Engineering, 2023/2024 Winter) |  |  |
 
 ## 졸업생과 이전 구성원
 

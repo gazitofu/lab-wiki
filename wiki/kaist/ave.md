@@ -89,10 +89,10 @@ AVE 연구실은 자율주행차가 주변을 인식하고 운전 행동을 정�
 | 남소현 (So-Hyun Nam) | 석사과정 | Deep Learning, Sensor Fusion, Embedded IoT | sohyun126@kaist.ac.kr |  |
 | 임찬빈 (Chan-Bin Lim) | 석사과정 | Autonomous Vehicle Technology, Sensor Fusion, Computer Vision & Deep Learning | chanbin.lim@kaist.ac.kr |  |
 | 박주언 (Joo-eon Park) | 석사과정 | End-to-End Autonomous Driving, Vision-Language-Action Models, Diffusion-Based Trajectory | jooeonjohn@kaist.ac.kr |  |
-| 강상구 (Sang Gu Kang) | 학부 연구생 | Computer Vision, End-to-End Autonomous Driving, Large Multimodal Models |  |  |
-| Nattanan Chinworakij (Mos) | 학부 연구생 |  | nattananchin@kaist.ac.kr |  |
-| Thiwat Chatkham (Mickey) | 학부 연구생 |  | thiwat.cha@kaist.ac.kr |  |
-| Passavee Losripat (Nett) | 학부 연구생 |  | passavee.losripat@kaist.ac.kr |  |
+| 강상구 (Sang Gu Kang) | 학부생 | Computer Vision, End-to-End Autonomous Driving, Large Multimodal Models |  |  |
+| Nattanan Chinworakij (Mos) | 학부생 |  | nattananchin@kaist.ac.kr |  |
+| Thiwat Chatkham (Mickey) | 학부생 |  | thiwat.cha@kaist.ac.kr |  |
+| Passavee Losripat (Nett) | 학부생 |  | passavee.losripat@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

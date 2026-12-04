@@ -82,14 +82,14 @@
 | Jinu Park | 대학원 연구원 |  |
 | Inho Choi | 연구 직원 |  |
 | Sunwoo Park | 연구 직원 |  |
-| Ryan Hyunchae Lee | 학부 연구생 |  |
-| Taegon Lee | 학부 연구생 |  |
-| Hyeonseo Lim | 학부 연구생 |  |
-| Chanwoo Park | 학부 연구생 |  |
-| Taebin Kim | 학부 연구생 |  |
-| Gwon Ryul Han | 학부 연구생 |  |
-| Junseo Yoo | 학부 연구생 |  |
-| Hyunsung Jung | 학부 연구생 |  |
+| Ryan Hyunchae Lee | 학부 인턴 |  |
+| Taegon Lee | 학부 인턴 |  |
+| Hyeonseo Lim | 학부 인턴 |  |
+| Chanwoo Park | 학부 인턴 |  |
+| Taebin Kim | 학부 인턴 |  |
+| Gwon Ryul Han | 학부 인턴 |  |
+| Junseo Yoo | 학부 인턴 |  |
+| Hyunsung Jung | 학부 인턴 |  |
 
 ## 졸업생과 이전 구성원
 

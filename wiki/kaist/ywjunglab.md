@@ -74,7 +74,7 @@ Jung Lab은 KAIST 화학과 정용원 교수가 이끄는 연구실이다. 첫 �
 | Hyeok Jin Oh | 박사후연구원 |  | Protein condensate materials | gurwls0311@kaist.ac.kr | 4, 5, 8 |
 | Jangwon Bae | 박사후연구원 |  | Chemistry of protein condensates | baejang1@kaist.ac.kr | 1, 2 |
 | Yongsuk Lee | 박사후연구원 |  | Molecular networks inside condensates | yongsuklee@kaist.ac.kr | 4 |
-| Seoeun Park | 학부 연구생 | 2025 Winter~ |  |  |  |
+| Seoeun Park | 학부생 | 2025 Winter~ |  |  |  |
 
 ## 졸업생과 이전 구성원
 

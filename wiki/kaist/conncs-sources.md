@@ -34,7 +34,7 @@
 
 ## 구성원 범위
 
-People에는 PI 1명, Postdoc 1명, Graduate Student 아래 MS/PhD Program 2명, Undergraduate Student 2명, Research Administrator 1명, Alumni 3명이 게시돼 있다. 본문 구성원 표는 PI 이외의 연구 구성원 5명이다. MS/PhD Program 2명은 석박사통합과정으로, Undergraduate Student 2명은 학부 연구생으로 옮겼다. 시작 시점·개인 연구 주제는 게시돼 있지 않다.
+People에는 PI 1명, Postdoc 1명, Graduate Student 아래 MS/PhD Program 2명, Undergraduate Student 2명, Research Administrator 1명, Alumni 3명이 게시돼 있다. 본문 구성원 표는 PI 이외의 연구 구성원 5명이다. MS/PhD Program 2명은 석박사통합과정으로, Undergraduate Student 2명은 학부생으로 옮겼다. 시작 시점·개인 연구 주제는 게시돼 있지 않다.
 
 Research Administrator 1명은 행정 직무로 구분해 구성원 표에 싣지 않았다. Alumni 3명은 모두 Undergraduate Intern, 2026이며, 학위를 받은 사람으로 바꾸지 않고 이전 학부 인턴으로 실었다. 진로와 학위 논문은 이 명단에서 확인하지 못했다. 현재 구성원 이름과 대표 논문 전체 저자 이름이 완전히 일치하는 사람은 0명이다. Taehyun Choe와 Daniel T. Choe는 이름의 철자가 달라 동일인으로 연결하지 않았다. 구성원 표의 대표 논문 참여 칸은 모두 비어 있다.
 

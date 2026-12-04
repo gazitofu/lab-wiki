@@ -44,7 +44,7 @@
 
 ## 목록 범위와 건수
 
-현재 구성원은 교수와 별도로 11명이다. Current Members 7명, Postdoctoral researchers 2명, Undergraduate students 2명이다. 첫 구획의 7명은 과정·직위를 추정하지 않아 과정 칸을 비웠다. 학부생은 학부 연구생으로 옮겼다. 직무가 적히지 않은 staff 구획의 1명은 구성원 표에 넣지 않았다.
+현재 구성원은 교수와 별도로 11명이다. Current Members 7명, Postdoctoral researchers 2명, Undergraduate students 2명이다. 첫 구획의 7명은 과정·직위를 추정하지 않아 과정 칸을 비웠다. 학부생은 학부생으로 옮겼다. 직무가 적히지 않은 staff 구획의 1명은 구성원 표에 넣지 않았다.
 
 이전 구성원은 ALUMni 10행과 Previous Undergraduate Student 30행을 합한 40행이며, 이름 철자로는 39개다. Seonghyeok Jeon이 두 구획에 각각 등장하므로 두 게시 행을 유지했다. 학위·연도·진로는 해당 구획에서 게시하지 않아 빈칸으로 두었다. 이전 학부생 구획은 학위를 뜻하지 않도록 「이전 학부생」으로 표시했다. Jeongeun Park은 현재 구성원과 이전 학부생 구획에 각각 게시되어 두 구획을 유지했으며 시점이나 동일인 관계를 덧붙이지 않았다.
 

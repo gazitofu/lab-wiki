@@ -89,13 +89,13 @@ KAIST 재직 시기의 2021–2026년 논문에서 광학 측정·산란 이론�
 | Chanhee Park | 대학원생 | Spring 2026 |  |
 | Hajin Kim | 대학원생 | Spring 2026 |  |
 | Taejung Moon | 대학원생 | Fall 2026 |  |
-| Kyuree Kim | 학부 연구생 |  |  |
-| Samuel Dawit Assefa | 학부 연구생 |  |  |
-| Arian Ahmed | 학부 연구생 |  |  |
-| Geonwoo Lee | 학부 연구생 |  |  |
-| Donggeon Lee | 학부 연구생 |  |  |
-| Hyunseo Han | 학부 연구생 |  |  |
-| Mamo Abel Demlie | 학부 연구생 |  |  |
+| Kyuree Kim | 학부생 |  |  |
+| Samuel Dawit Assefa | 학부생 |  |  |
+| Arian Ahmed | 학부생 |  |  |
+| Geonwoo Lee | 학부생 |  |  |
+| Donggeon Lee | 학부생 |  |  |
+| Hyunseo Han | 학부생 |  |  |
+| Mamo Abel Demlie | 학부생 |  |  |
 
 ## 졸업생과 과거 구성원
 

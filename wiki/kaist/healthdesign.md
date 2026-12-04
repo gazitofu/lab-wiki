@@ -74,8 +74,8 @@ Health Design Lab.은 공간과 사람의 관계를 연구하는 건축·도시�
 | Karam Lee | 박사과정 | sustainable urban spaces; new paradigms of residential spaces |  |
 | Soohyun Bae | 박사과정 | urban data; social issues; inclusive and sustainable cities; marginalized populations; social welfare, technology, and design |  |
 | Kamila Malekova | 석사과정 | creative, evidence-based design; healthier and more inclusive cities; diverse communities in changing urban environments |  |
-| Jiwon Lee | 학부 연구생 | walkability and age-friendly cities; inclusive and sustainable urban environments |  |
-| Yewon Chae | 학부 연구생 | spaces; emotions and behaviors; environments where people live |  |
+| Jiwon Lee | 학부생 | walkability and age-friendly cities; inclusive and sustainable urban environments |  |
+| Yewon Chae | 학부생 | spaces; emotions and behaviors; environments where people live |  |
 
 ## 졸업생 진로
 

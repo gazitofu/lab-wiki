@@ -88,9 +88,9 @@
 | Jungmyeong Kim | 석사과정 | MS 26 | jungmyeong@kaist.ac.kr |  |
 | Pornananrat Napol | 석사과정 | MS 26 | engnapol@kaist.ac.kr |  |
 | Dogyung Yoon | 석사과정 | MS 26 | dean010707@kaist.ac.kr |  |
-| 선하은 | 학부 연구생 |  | haeon703@kaist.ac.kr |  |
-| 전채훈 | 학부 연구생 |  | jeonchaehun@kaist.ac.kr |  |
-| 이태강 | 학부 연구생 |  | taekang@kaist.ac.kr |  |
+| 선하은 | 학부생 |  | haeon703@kaist.ac.kr |  |
+| 전채훈 | 학부생 |  | jeonchaehun@kaist.ac.kr |  |
+| 이태강 | 학부생 |  | taekang@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

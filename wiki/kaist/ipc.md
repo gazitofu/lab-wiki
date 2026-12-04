@@ -72,7 +72,7 @@ Samsung Research와 고성능 RF·임피던스 정합(impedance matching, 전원
 
 ## 구성원
 
-누리집 Researchers 페이지(연구실 누리집에 삽입된 구성원 페이지)의 박사과정 4명, 석사과정 9명, 학부 연구생 5명이다. 과정·연구 주제·이메일은 페이지 표기이고, 과정 칸 괄호의 Student Leader와 SK Hynix도 페이지 표기다. "시작"은 첫 화면 News가 그 구성원의 합류를 알린 달이다.[^researchers][^home] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
+누리집 Researchers 페이지(연구실 누리집에 삽입된 구성원 페이지)의 박사과정 4명, 석사과정 9명, 학부생 5명이다. 과정·연구 주제·이메일은 페이지 표기이고, 과정 칸 괄호의 Student Leader와 SK Hynix도 페이지 표기다. "시작"은 첫 화면 News가 그 구성원의 합류를 알린 달이다.[^researchers][^home] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
 
 | 이름 | 과정 | 시작 | 연구 주제 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|---|---|
@@ -89,11 +89,11 @@ Samsung Research와 고성능 RF·임피던스 정합(impedance matching, 전원
 | Kidae Park | 석사과정 (SK Hynix) | 2025-12 | Data Center & AI Semiconductors | kidae.park@kaist.ac.kr |  |
 | Donghyun Lee | 석사과정 | 2025-10 | Data Center & AI Semiconductors | triplethriled@kaist.ac.kr |  |
 | Sangeun Jeon | 석사과정 | 2026-01 | Magnetics | sejeon@kaist.ac.kr |  |
-| Jaeyun Lee | 학부 연구생 | 2025-02 | Humanoid | jylee13@kaist.ac.kr |  |
-| Nayeon Kim | 학부 연구생 | 2025-05 | Wireless Power Transfer | rlaskdus2045@kaist.ac.kr |  |
-| Junwoo Kim | 학부 연구생 | 2025-08 | Digital Twin | woojunkim1228@kaist.ac.kr |  |
-| Jinwook Kim | 학부 연구생 | 2026-02 | Digital Twin | kjinwook@kaist.ac.kr |  |
-| Doyun Gu | 학부 연구생 | 2026-09 | Digital Twin & Humanoid | doyun.gu@kaist.ac.kr |  |
+| Jaeyun Lee | 학부생 | 2025-02 | Humanoid | jylee13@kaist.ac.kr |  |
+| Nayeon Kim | 학부생 | 2025-05 | Wireless Power Transfer | rlaskdus2045@kaist.ac.kr |  |
+| Junwoo Kim | 학부생 | 2025-08 | Digital Twin | woojunkim1228@kaist.ac.kr |  |
+| Jinwook Kim | 학부생 | 2026-02 | Digital Twin | kjinwook@kaist.ac.kr |  |
+| Doyun Gu | 학부생 | 2026-09 | Digital Twin & Humanoid | doyun.gu@kaist.ac.kr |  |
 
 ## 이전 구성원
 

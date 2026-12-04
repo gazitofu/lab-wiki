@@ -65,7 +65,7 @@ DiSPo는 시연으로 배운 동작의 세밀함을 바꾸는 정책 학습(상�
 
 ## 구성원
 
-People 페이지의 교수 이외 현재 구성원 23명이다. 박사후연구원 2명, 박사과정 5명, 석사과정 12명, 학부 연구생 4명이며, 괄호 안 소속·연도와 연구 주제는 랩 표기다. 연도는 소속·과정 옆 게시 연도이며 합류 시점으로 단정하지 않는다. 대표 논문 전체 저자 목록과 같은 이름의 저자를 같은 사람으로 보아 참여 번호를 표시했다.[^people]
+People 페이지의 교수 이외 현재 구성원 23명이다. 박사후연구원 2명, 박사과정 5명, 석사과정 12명, 학부생 4명이며, 괄호 안 소속·연도와 연구 주제는 랩 표기다. 연도는 소속·과정 옆 게시 연도이며 합류 시점으로 단정하지 않는다. 대표 논문 전체 저자 목록과 같은 이름의 저자를 같은 사람으로 보아 참여 번호를 표시했다.[^people]
 
 | 이름 | 과정 | 연구 주제 | 대표 논문 참여 |
 |---|---|---|---|
@@ -88,10 +88,10 @@ People 페이지의 교수 이외 현재 구성원 23명이다. 박사후연구�
 | Geonwoo Kim | 석사과정 (Robotics Program, 2026) | Manipulation |  |
 | Injin Choi | 석사과정 (Department of AI Computing, 2026) | Planning, Navigation |  |
 | Seoyul Jeon | 석사과정 (School of Computing, 2026) | Physical AI, ML & DL |  |
-| Joonwoo Hur | 학부 연구생 (School of Computing, 2022) | Manipulation |  |
-| Taekgeun Nam | 학부 연구생 (Mechanical Engineering, 2023) | Humanoid Whole-body Control |  |
-| Hyunseo Lee | 학부 연구생 (School of Computing, 2022) | Planning, Navigation |  |
-| Yungeun Song | 학부 연구생 (School of Computing, 2020) | Reinforcement Learning |  |
+| Joonwoo Hur | 학부생 (School of Computing, 2022) | Manipulation |  |
+| Taekgeun Nam | 학부생 (Mechanical Engineering, 2023) | Humanoid Whole-body Control |  |
+| Hyunseo Lee | 학부생 (School of Computing, 2022) | Planning, Navigation |  |
+| Yungeun Song | 학부생 (School of Computing, 2020) | Reinforcement Learning |  |
 
 ## 졸업생과 이전 구성원
 

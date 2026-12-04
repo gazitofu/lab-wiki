@@ -79,9 +79,9 @@ DNA 수리 효소 자체의 활동을 조절하는 화학 도구도 다룬다. 2
 | Gyueun Hwang | 박사과정 | 2024-01 (합류 공지); 2025-09 (공식 합류 공지) | rbdms1703@kaist.ac.kr |  |
 | Ji Hoon Lee | 박사과정 |  | dlwlgns0119@kaist.ac.kr |  |
 | Francis Cabanting |  | 2023-06 (랩 합류) | erluph@kaist.ac.kr | 1 |
-| Yelin Jang | 학부 연구생 |  | amyamy1313@kaist.ac.kr |  |
-| Jihoon Jeong | 학부 연구생 |  | stophoon@kaist.ac.kr |  |
-| Nguyen Khoi Nguyen | 학부 연구생 |  | khoinguyen06@kaist.ac.kr |  |
+| Yelin Jang | 학부생 |  | amyamy1313@kaist.ac.kr |  |
+| Jihoon Jeong | 학부생 |  | stophoon@kaist.ac.kr |  |
+| Nguyen Khoi Nguyen | 학부생 |  | khoinguyen06@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

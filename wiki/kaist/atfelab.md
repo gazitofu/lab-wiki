@@ -70,7 +70,7 @@ Research 페이지는 박막 재료공학 갈래의 목표로 유전체 에너�
 
 ## 구성원
 
-누리집 Lab Members 페이지의 Ph.D students 1명, M.S. students 3명, Undergraduates 2명, 모두 6명이다. 과정과 시작은 카드에 적힌 KAIST 과정 줄(예: 「2026~: Ph.D. candidate」)의 표기이고, Undergraduates 구역의 학부생은 「학부 연구생」으로 적고 카드에 적힌 학과를 괄호에 옮겼다. 연구 주제는 카드의 Research topics 표기, 이메일은 카드의 E-mail 표기다.[^members] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
+누리집 Lab Members 페이지의 Ph.D students 1명, M.S. students 3명, Undergraduates 2명, 모두 6명이다. 과정과 시작은 카드에 적힌 KAIST 과정 줄(예: 「2026~: Ph.D. candidate」)의 표기이고, Undergraduates 구역의 학부생은 「학부생」으로 적고 카드에 적힌 학과를 괄호에 옮겼다. 연구 주제는 카드의 Research topics 표기, 이메일은 카드의 E-mail 표기다.[^members] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
 
 | 이름 | 과정 | 시작 | 연구 주제 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|---|---|
@@ -78,8 +78,8 @@ Research 페이지는 박막 재료공학 갈래의 목표로 유전체 에너�
 | JaeKwan Lee (이재관) | 석사과정 | 2025~ | Machine learning for materials discovery, Dielectric energy storage, Solid state electrolytes | ljk1393@kaist.ac.kr |  |
 | Saumya Vashishtha | 석사과정 | 2025~ | Hybrid PLD-MBE synthesis | seomya@kaist.ac.kr |  |
 | HyunWoo Hong (홍현우) | 석사과정 | 2026~ | Relaxor ferroelectrics, Negative capacitance FET | gusn54@kaist.ac.kr |  |
-| SuMin Lim (임수민) | 학부 연구생 (Materials Science and Engineering, KAIST) |  | Hybrid PLD-MBE synthesis | suelim@kaist.ac.kr |  |
-| TaeKyeong (이태경) | 학부 연구생 (Electrical Engineering, KAIST) |  | Hybrid PLD-MBE synthesis | tklee5430@kaist.ac.kr |  |
+| SuMin Lim (임수민) | 학부생 (Materials Science and Engineering, KAIST) |  | Hybrid PLD-MBE synthesis | suelim@kaist.ac.kr |  |
+| TaeKyeong (이태경) | 학부생 (Electrical Engineering, KAIST) |  | Hybrid PLD-MBE synthesis | tklee5430@kaist.ac.kr |  |
 
 ## 최근 논문 목록 (2021–2026)
 

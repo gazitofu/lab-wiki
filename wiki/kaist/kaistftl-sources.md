@@ -26,7 +26,7 @@
 - **교수 이름과 직위**: Professor 페이지는 「CHOI, Gyungjin (최경진)」, 경력 첫 줄을 「2024-Present Assistant Professor, KAIST Dept. Nuclear and Quantum Engineering」으로 적는다. 학과 교수 소개는 「최경진 조교수」, 영문 연구그룹 페이지는 「Assistant Professor Choi, Gyungjin」이다. 부임 연도는 Professor 페이지 표기대로 2024년으로만 적었고, 달은 읽은 자료에 없다.
 - **경력 표기**: Professor 페이지의 「Seoul National Univ. NIFTEP」은 그대로 옮겼다. 같은 시기 논문의 Crossref·OpenAlex 기록은 교수 소속을 「Nuclear Research Institute for Future Technology and Policy, Seoul National University」로 적는다. 학력 줄의 학과 「Nuclear Engineering」은 본문에서 원자핵공학으로 옮기고 원문을 괄호에 두었다.
 - **위치·연락처**: 누리집 바닥글은 주소를 「N7-1, 291 Daehak-ro, Yuseong-gu, Daejeon 34141, Republic of KOREA」로 적는다. 학과 교수 소개는 연구실 위치(Office-Rm)를 N7-1 2402, 전화를 3818로 적고, Professor 페이지는 전화를 +82-42-350-3818로 적는다.
-- **구성원**: Students 페이지는 「Ph.D. Students」, 「M.S. Students」, 「Undergraduate Students」 세 구역을 두고, Ph.D. Students 구역에는 이름이 없다. M.S. Students 구역의 Mikhail Angel C. Torio를 석사과정, Undergraduate Students 구역의 이진규를 학부 연구생으로 옮겼다. 카드에 시작 연도와 연구 주제 표기는 없다. 행정 직원 카드는 없다.
+- **구성원**: Students 페이지는 「Ph.D. Students」, 「M.S. Students」, 「Undergraduate Students」 세 구역을 두고, Ph.D. Students 구역에는 이름이 없다. M.S. Students 구역의 Mikhail Angel C. Torio를 석사과정, Undergraduate Students 구역의 이진규를 학부생으로 옮겼다. 카드에 시작 연도와 연구 주제 표기는 없다. 행정 직원 카드는 없다.
 - **대표 논문 참여**: 대표 논문 1의 저자 「M.A. Torio」를 구성원 Mikhail Angel C. Torio와 같은 사람으로 보아 표시했다. 구성원 사이에 같은 이름은 없다.
 - **이메일**: 누리집 5개 주소와 학과 3개 페이지의 원본에서 「수집」, 「거부」, 「무단」을 찾았고 어느 페이지에도 없다. 교수 이메일 gyungjinc@kaist.ac.kr은 Professor 페이지와 학과 교수 소개·연구그룹 페이지에 그대로 적혀 있다. 구성원 이메일은 Students 페이지 표기이고 kaist.ac.kr 주소다. 누리집 바닥글의 연구실 연락 주소(Contact)는 학교 밖 메일 서비스 주소라 싣지 않았다.
 

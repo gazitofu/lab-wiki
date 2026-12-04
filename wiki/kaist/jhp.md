@@ -81,7 +81,7 @@ Research 페이지는 종양 미세환경(종양 안과 주변의 세포와 물�
 
 ## 구성원
 
-연구실 누리집 Member 메뉴 Members 페이지의 학생 11명이다(박사과정 5, 석사과정 5, 학부 연구생 1). 과정·시작 칸은 카드의 표기(Ph.D. Candidate, M.S. Candidate, Undergraduate Student와 시작 학기)이고, 연구 주제 칸은 카드의 해시태그 가운데 연구 주제에 해당하는 것만 옮겼다. 취미·성격 해시태그는 싣지 않았다. Administrative Staff 페이지의 행정 직원 1명은 싣지 않았다.[^members] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
+연구실 누리집 Member 메뉴 Members 페이지의 학생 11명이다(박사과정 5, 석사과정 5, 학부생 1). 과정·시작 칸은 카드의 표기(Ph.D. Candidate, M.S. Candidate, Undergraduate Student와 시작 학기)이고, 연구 주제 칸은 카드의 해시태그 가운데 연구 주제에 해당하는 것만 옮겼다. 취미·성격 해시태그는 싣지 않았다. Administrative Staff 페이지의 행정 직원 1명은 싣지 않았다.[^members] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
 
 | 이름 | 과정 | 시작 | 연구 주제 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|---|---|
@@ -94,7 +94,7 @@ Research 페이지는 종양 미세환경(종양 안과 주변의 세포와 물�
 | Jiung Heo | 석사과정 | 2025 Fall | #DrugDelivery #LNP | heojiung0@kaist.ac.kr |  |
 | Thanyaporn Pusitdhikul | 석사과정 | 2025 Fall | #Genetherapy #Nanomedicine | thanyaporn.pu@kaist.ac.kr |  |
 | Yeonji Lee | 석사과정 | 2026 Spring | #DrugDelivery #CancerTherapy | yeonji22@kaist.ac.kr |  |
-| Daekyung Kim | 학부 연구생 | 2024 Summer | #mRNA-LNP #Nose-to-Brain Delivery | daekyung_kim@kaist.ac.kr |  |
+| Daekyung Kim | 학부생 | 2024 Summer | #mRNA-LNP #Nose-to-Brain Delivery | daekyung_kim@kaist.ac.kr |  |
 | Yaeji Soh | 석사과정 | 2026 Fall | #DrugDelivery #CancerImmunotherapy | syaeji@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원

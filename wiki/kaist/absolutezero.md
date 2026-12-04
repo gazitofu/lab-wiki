@@ -76,8 +76,8 @@ KAIST 재직 시기의 논문에서 헬륨 초유체, 폴라리톤, 이차원 �
 | Hanbyul Oh |  |  |
 | HyunJin Choi | 박사후연구원 |  |
 | Seokyeong Lee | 박사후연구원 | 4, 7 |
-| Juhun Kang | 학부 연구생 |  |
-| Seungho Hur | 학부 연구생 |  |
+| Juhun Kang | 학부생 |  |
+| Seungho Hur | 학부생 |  |
 
 ## 졸업생과 이전 학부생
 

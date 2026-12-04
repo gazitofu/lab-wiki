@@ -71,7 +71,7 @@
 
 ## 구성원
 
-2026년 10월 25일 누리집 Current members 페이지 기준이다. 박사후연구원(Post-Doctoral Fellow) 4명, 석박사통합과정 1명, 석사 학위 연구원(Master's Degree Researcher) 1명, 석사과정 3명, 학부 연구생(Undergraduate Student) 9명, 모두 18명이다. 연구 주제는 카드의 Research field 칸이고, 이메일은 카드에 적힌 학교 주소다.[^members] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
+2026년 10월 25일 누리집 Current members 페이지 기준이다. 박사후연구원(Post-Doctoral Fellow) 4명, 석박사통합과정 1명, 석사 학위 연구원(Master's Degree Researcher) 1명, 석사과정 3명, 학부생(Undergraduate Student) 9명, 모두 18명이다. 연구 주제는 카드의 Research field 칸이고, 이메일은 카드에 적힌 학교 주소다.[^members] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
 
 | 이름 | 과정 | 연구 주제 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|---|
@@ -84,15 +84,15 @@
 | Zhaniya Kali | 석사과정 | Surface-engineered functional materials, bioinspired adaptive nanocomposites | zhaniya.kali@kaist.ac.kr |  |
 | SeungHyeon Jeon | 석사과정 | Bio-inspired material for crack mitigation, Rare earth element extraction | jsh808@kaist.ac.kr |  |
 | Chanhyuk Bae | 석사과정 | Bio-inspired strain-adaptive material | ben1122@kaist.ac.kr |  |
-| Changyeon Jeong | 학부 연구생 | Bone-inspired sustainable corrosion-resistant coating | jcy0137@kaist.ac.kr |  |
-| Seokju Eom | 학부 연구생 | Bone-inspired self-adaptive material | seokju67@kaist.ac.kr |  |
-| Seowon Choi | 학부 연구생 | Bone-inspired material, Elastomer | csw420@kaist.ac.kr |  |
-| Jongsu Keum | 학부 연구생 | Metamaterials | jskeum07@kaist.ac.kr |  |
-| Kriestian Valerio | 학부 연구생 | AI-Driven Metamaterials Discovery and Design |  |  |
-| Jimin Kim | 학부 연구생 | bioinspired materials for skin regeneration | jinim89810@kaist.ac.kr |  |
-| Sejoon Park | 학부 연구생 | Rare earth element seperation | sejoonpark0@kaist.ac.kr |  |
-| Jinwoo Park | 학부 연구생 | Sound & Impact absorption meta-materials using 3D printer | kevinpark04@kaist.ac.kr |  |
-| Eunseo Cha | 학부 연구생 | Variable stiffness material, Bone-inspired material | mlduago@kaist.ac.kr |  |
+| Changyeon Jeong | 학부생 | Bone-inspired sustainable corrosion-resistant coating | jcy0137@kaist.ac.kr |  |
+| Seokju Eom | 학부생 | Bone-inspired self-adaptive material | seokju67@kaist.ac.kr |  |
+| Seowon Choi | 학부생 | Bone-inspired material, Elastomer | csw420@kaist.ac.kr |  |
+| Jongsu Keum | 학부생 | Metamaterials | jskeum07@kaist.ac.kr |  |
+| Kriestian Valerio | 학부생 | AI-Driven Metamaterials Discovery and Design |  |  |
+| Jimin Kim | 학부생 | bioinspired materials for skin regeneration | jinim89810@kaist.ac.kr |  |
+| Sejoon Park | 학부생 | Rare earth element seperation | sejoonpark0@kaist.ac.kr |  |
+| Jinwoo Park | 학부생 | Sound & Impact absorption meta-materials using 3D printer | kevinpark04@kaist.ac.kr |  |
+| Eunseo Cha | 학부생 | Variable stiffness material, Bone-inspired material | mlduago@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

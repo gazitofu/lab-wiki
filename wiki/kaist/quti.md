@@ -75,9 +75,9 @@
 | Ye-Jin Choi | 석박사통합과정 | 2026 (UNIST 2023) | yejinchoi@kaist.ac.kr | 3 |
 | Seong-Jun Kim | 석박사통합과정 | 2026 | seongjunkim@kaist.ac.kr |  |
 | Seok-Hyeon Lee | 석박사통합과정 | 2026 (UNIST 2024) | seokhyeonlee@kaist.ac.kr |  |
-| Se-Hwan Jung | 학부 연구생 (UNIST 화학과) | 2023 | jsehwan@unist.ac.kr |  |
+| Se-Hwan Jung | 학부생 (UNIST 화학과) | 2023 | jsehwan@unist.ac.kr |  |
 | Seung-Woo Lee | 석박사통합과정 | 2026 (UNIST 2024) | dltmddn123@kaist.ac.kr | 2 |
-| Yeong-Geon Go | 학부 연구생 (UNIST 화학과) | 2023 | ygun0810@unist.ac.kr |  |
+| Yeong-Geon Go | 학부생 (UNIST 화학과) | 2023 | ygun0810@unist.ac.kr |  |
 
 ## 졸업생
 

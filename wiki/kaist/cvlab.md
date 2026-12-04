@@ -128,21 +128,21 @@
 | Hyeonseo Yu | 석사과정 | 3D/4D Vision, Multimodal Learning, Robotics | hyeonseo.yu@kaist.ac.kr |  |
 | Tongmin Kim | 석사과정 | 3D/4D Vision, World Models | tmkim0718@kaist.ac.kr |  |
 | Wonjin Nam | 석사과정 | Generative Modeling, Reinforcement Learning | wjnam6525@kaist.ac.kr |  |
-| Minjae Kim | 학부 연구생 | Diffusion Models, Text/Image-to-3D |  |  |
-| Jaewoo Yu | 학부 연구생 | Diffusion Models | wodnjack@kaist.ac.kr |  |
-| Kyungjin Oh | 학부 연구생 | Image & Video Restoration | 2364ohkj@yonsei.ac.kr |  |
-| Junsu Kim | 학부 연구생 | 3D Vision | sam9732@kaist.ac.kr | 3 |
-| Kohyun Kim | 학부 연구생 | Image and Video Restoration | kim3386@purdue.edu |  |
-| Jaewoon Lee | 학부 연구생 | 3D Vision | theolee72@snu.ac.kr |  |
-| Hyunsung Kim | 학부 연구생 | 3D/4D Vision, Diffusion Models | khs2001v@kaist.ac.kr | 1 |
-| Seungho Jang | 학부 연구생 | 3D Vision | hoosong0235@kaist.ac.kr |  |
-| Donghwan Shin | 학부 연구생 | 3DGS, 3D Foundation Model | david_shin@kaist.ac.kr |  |
-| Junhwan Heo | 학부 연구생 | Computer Vision, Diffusion Models | junhwan26@korea.ac.kr |  |
-| Kaeun Han | 학부 연구생 | 3D Vision, Diffusion Models | esther_han@i.ewha.ac.kr |  |
-| Kyehong Park | 학부 연구생 | Dynamic Mesh Generation | mirax47@korea.ac.kr |  |
-| Jooho Son | 학부 연구생 | 4D | durei1@kaist.ac.kr |  |
-| Yoonchan Kim | 학부 연구생 | Vision-Language-Action, World Models | yoonchan.kim@yonsei.ac.kr |  |
-| Hyeonbeen Jeon | 학부 연구생 | Video Diffusion Models, Discrete Diffusion | justbecoz@yonsei.ac.kr |  |
+| Minjae Kim | 학부생 | Diffusion Models, Text/Image-to-3D |  |  |
+| Jaewoo Yu | 학부생 | Diffusion Models | wodnjack@kaist.ac.kr |  |
+| Kyungjin Oh | 학부생 | Image & Video Restoration | 2364ohkj@yonsei.ac.kr |  |
+| Junsu Kim | 학부생 | 3D Vision | sam9732@kaist.ac.kr | 3 |
+| Kohyun Kim | 학부생 | Image and Video Restoration | kim3386@purdue.edu |  |
+| Jaewoon Lee | 학부생 | 3D Vision | theolee72@snu.ac.kr |  |
+| Hyunsung Kim | 학부생 | 3D/4D Vision, Diffusion Models | khs2001v@kaist.ac.kr | 1 |
+| Seungho Jang | 학부생 | 3D Vision | hoosong0235@kaist.ac.kr |  |
+| Donghwan Shin | 학부생 | 3DGS, 3D Foundation Model | david_shin@kaist.ac.kr |  |
+| Junhwan Heo | 학부생 | Computer Vision, Diffusion Models | junhwan26@korea.ac.kr |  |
+| Kaeun Han | 학부생 | 3D Vision, Diffusion Models | esther_han@i.ewha.ac.kr |  |
+| Kyehong Park | 학부생 | Dynamic Mesh Generation | mirax47@korea.ac.kr |  |
+| Jooho Son | 학부생 | 4D | durei1@kaist.ac.kr |  |
+| Yoonchan Kim | 학부생 | Vision-Language-Action, World Models | yoonchan.kim@yonsei.ac.kr |  |
+| Hyeonbeen Jeon | 학부생 | Video Diffusion Models, Discrete Diffusion | justbecoz@yonsei.ac.kr |  |
 
 ## 졸업생 진로
 

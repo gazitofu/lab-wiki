@@ -91,7 +91,7 @@
 | Yoon Wonseob | 석사과정 | Additive Manufacturing · AI-based Anomaly Detection · Feedback Control Systems |  |
 | Won Huichan | 석사과정 | AX in Manufacturing · AI-Driven Design Engineering |  |
 | Lee Jeahyeon | 학부 연구생 (2027 석사 입학 예정) | Tacit Knowledge Extraction with AI · Automated Production · Agent-Driven Advanced Manufacturing |  |
-| Izbaskan Abyroy | 학부 연구생 (4학년) | Metal Printing · Thermal Measurement |  |
+| Izbaskan Abyroy | 학부생 (4학년) | Metal Printing · Thermal Measurement |  |
 | Cho Eunkyung | 행정 직원 |  |  |
 | Won Young Kyu | 연구원 | Robot System Automation · Smart Factory · AI-Driven Autonomous Manufacturing |  |
 

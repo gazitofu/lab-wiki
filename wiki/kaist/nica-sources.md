@@ -23,7 +23,7 @@
 - **교수 이름**: 윤영규, Yoon, Young-Gyu(전기및전자공학부 교수 소개, People 페이지). 논문 목록은 Y.-G. Yoon(2020년 Optica 논문 한 편은 Y-.G. Yoon), Crossref는 Young-Gyu Yoon으로 적는다.
 - **직위와 소속**: 전기및전자공학부 교수 소개는 「부교수」와 Signal·Computer division을 적는다. People 페이지는 Associate Professor와 경력 칸 "Associate/Assistant Professor, KAIST, 2023/2018 - present"를 적고, 소개 글은 반도체시스템공학과(원문 "Department of of Semiconductor System Engineering")와 KAIST Institute for Human Augmentation Convergence 겸직을 적는다. 반도체시스템공학과 교수진은 「윤영규 교수」로 적는다.
 - **위치와 전화**: 전기및전자공학부 교수 소개는 「LG이노베이션홀 (N24) 4103-1」과 연락처 7449, 반도체시스템공학과 연구실 목록은 「LG이노베이션홀 (N24) 4103-1호」, 반도체시스템공학과 교수진은 042-350-7449, 누리집 첫 화면 Mail Address는 "Building N24, Room #4103-1"로 적는다.
-- **구성원 이름과 과정**: People 페이지는 이름을 "Cho, Eun-Seo"처럼 성을 앞에 적고, 논문 목록은 "E.-S. Cho"처럼 적는다. 과정은 각 카드의 과정 줄(Ph.D. student, M.S. student)과 절 제목(Postdoctoral researcher, Undergraduate students)을 따랐다. 박사후연구원 두 명의 카드 이름 아래 "Ph.D."는 학위 표기다. 학부생 다섯 명의 카드 과정 줄은 "B.S. student"이고 표에는 학부 연구생으로 적었다. Yu, Hayeong의 카드 과정 줄은 Ph.D. student이고 학력 칸은 KAIST 석사(2026)인데, 같은 카드의 소개 글은 석사과정 학생으로 적는다. 표는 과정 줄을 따랐다.
+- **구성원 이름과 과정**: People 페이지는 이름을 "Cho, Eun-Seo"처럼 성을 앞에 적고, 논문 목록은 "E.-S. Cho"처럼 적는다. 과정은 각 카드의 과정 줄(Ph.D. student, M.S. student)과 절 제목(Postdoctoral researcher, Undergraduate students)을 따랐다. 박사후연구원 두 명의 카드 이름 아래 "Ph.D."는 학위 표기다. 학부생 다섯 명의 카드 과정 줄은 "B.S. student"이고 표에는 학부생으로 적었다. Yu, Hayeong의 카드 과정 줄은 Ph.D. student이고 학력 칸은 KAIST 석사(2026)인데, 같은 카드의 소개 글은 석사과정 학생으로 적는다. 표는 과정 줄을 따랐다.
 - **수상 이름**: People 페이지의 "IEEE CAS Guillemon-Cauer Best Paper Award"와 소개 글의 "IEEE Transactions on Circuits and Systems Guillemon-Cauer Best Paper Award"는 페이지 철자 그대로 옮겼다.
 - **공동 연구 상대**: 논문 목록 각 항목 아래 "with Prof. … group @ …" 줄의 이름(Shinhyun Choi, Kijung Shin 등)은 영문 그대로 옮겼다.
 

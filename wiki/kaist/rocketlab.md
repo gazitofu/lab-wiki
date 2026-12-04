@@ -53,12 +53,12 @@ Members 페이지는 연구실을 세운 Sejin Kwon 교수를 명예교수로 �
 | Eunkwang Lee | 박사과정 (Part - Time) | 26F | Liquid Rocket Engine | space@kaist.ac.kr |
 | Jaehyung Park | 석사과정 | 26S | Liquid Rocket, Rocket System Engineering, Injector | adrock@kaist.ac.kr |
 | Tahani Musaed | 석사과정 | 26F | Liquid Rocket Propulsion, Injector, Cryogenic Propellant, Rocket System | tahani@kaist.ac.kr |
-| Hyunwoo Kang | 학부 연구생 | 26S | Fuel Supply Rig Build, Plumbing and Instrument | hyunwoo5721@kaist.ac.kr |
-| YunJae Rim | 학부 연구생 | 26S | Propulsion System Survey and Design | m0934013323@kaist.ac.kr |
+| Hyunwoo Kang | 학부생 | 26S | Fuel Supply Rig Build, Plumbing and Instrument | hyunwoo5721@kaist.ac.kr |
+| YunJae Rim | 학부생 | 26S | Propulsion System Survey and Design | m0934013323@kaist.ac.kr |
 | Yoonchae Kim | 학부 연구생 (Collaborating Researcher) | 26S | Scientific machine learning, Neural operators, Physics-informed learning, Inverse design | yoonchaekim@ajou.ac.kr |
-| Sangjun Oh | 학부 연구생 | 26F | Propulsion System Architecture Design and Optimization | steven04@kaist.ac.kr |
-| Jeongwoo Choi | 학부 연구생 | 26F | Liquid Rocket Engine, Combustion and Reactive Flow, Computational Fluid Dynamics (CFD) | woo23@kaist.ac.kr |
-| Doyoon Yoo | 학부 연구생 | 26F | Solid Rocket Motor, SRM Grain Reverse Design, Ascent Trajectory Optimization | aiden0210@kaist.ac.kr |
+| Sangjun Oh | 학부생 | 26F | Propulsion System Architecture Design and Optimization | steven04@kaist.ac.kr |
+| Jeongwoo Choi | 학부생 | 26F | Liquid Rocket Engine, Combustion and Reactive Flow, Computational Fluid Dynamics (CFD) | woo23@kaist.ac.kr |
+| Doyoon Yoo | 학부생 | 26F | Solid Rocket Motor, SRM Grain Reverse Design, Ascent Trajectory Optimization | aiden0210@kaist.ac.kr |
 
 ## 최근 논문 목록 (2021–2026)
 

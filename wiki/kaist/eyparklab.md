@@ -68,15 +68,15 @@ Research 페이지는 연구를 네 갈래로 나눈다.[^research] 첫째 갈�
 
 ## 구성원
 
-2026년 10월 23일 랩 People 페이지 기준이다. 교수를 뺀 석사과정 2명과 학부 연구생 3명이며, 과정은 카드의 표기(MS Candidate, Undergraduate Student)를 옮겼다.[^people] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
+2026년 10월 23일 랩 People 페이지 기준이다. 교수를 뺀 석사과정 2명과 학부생 3명이며, 과정은 카드의 표기(MS Candidate, Undergraduate Student)를 옮겼다.[^people] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
 
 | 이름 | 과정 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|
 | Yeseul Lee | 석사과정 | yeslee726@kaist.ac.kr |  |
 | Myeongjun Kim | 석사과정 | blackbear0310@kaist.ac.kr |  |
-| Jihyeok Bae | 학부 연구생 | baejh357@kaist.ac.kr |  |
-| Moonyeop Kim | 학부 연구생 | myanthony05@kaist.ac.kr |  |
-| MinJun Kim | 학부 연구생 | ilikegoose@kaist.ac.kr |  |
+| Jihyeok Bae | 학부생 | baejh357@kaist.ac.kr |  |
+| Moonyeop Kim | 학부생 | myanthony05@kaist.ac.kr |  |
+| MinJun Kim | 학부생 | ilikegoose@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

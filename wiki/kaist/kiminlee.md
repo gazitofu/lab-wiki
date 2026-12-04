@@ -82,10 +82,10 @@ Group 쪽에 게시된 구성원 17명이다. 과정은 게시 구획을 따른�
 | Suchae Jeong | 석사과정 |  |
 | JaeHyeok Doo | 석사과정 | 2 |
 | Dong Kyu Shin | 석사과정 |  |
-| Dongyoon Hahm | 학부 연구생 | 6 |
-| Sinjae Kang | 학부 연구생 |  |
-| Jeonghyeon Jang | 학부 연구생 |  |
-| Yekyung Nah | 학부 연구생 |  |
+| Dongyoon Hahm | 학부생 | 6 |
+| Sinjae Kang | 학부생 |  |
+| Jeonghyeon Jang | 학부생 |  |
+| Yekyung Nah | 학부생 |  |
 
 Group의 「AI Agents」 구획에는 연구를 돕는 첫 AI 에이전트 Hae Bong도 소개되어 있다. AI는 Artificial Intelligence, 인공지능의 줄임말이다.[^group]
 

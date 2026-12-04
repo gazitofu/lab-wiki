@@ -105,12 +105,12 @@
 | Seoung Choi (최서웅) | 석사과정 | Multimodal LLM | choisw0823@kaist.ac.kr | 2 |
 | Yejun Ju (주예준) | 석사과정 | Multimodal AI; Computer Vision | dpwns99@kaist.ac.kr |  |
 | 이재현 (Jaehyeon Lee) | 석사과정 | Generative Model; AI4Science | jic4656@kaist.ac.kr |  |
-| Youngseo Cho (조영서) | 학부 연구생 | Computer Vision; Agentic AI; Artificial General Intelligence (AGI) | 0seo23@kaist.ac.kr |  |
-| 김형태 (Hyeongtae Kim) | 학부 연구생 | Agentic AI; Prompt Optimization | kht0830@kaist.ac.kr |  |
-| 정민호 (Jonathan Minho Chung) | 학부 연구생 | Large Language Models; Generative Models; Agentic AI | kht0830@kaist.ac.kr |  |
-| 구자윤 (Jayun Ku) | 학부 연구생 | Agentic AI; Large Language Models | kujayun@kaist.ac.kr |  |
-| 정희준 (Heejun Jung) | 학부 연구생 | Generative Model; Computer Vision | dezavva@kaist.ac.kr |  |
-| 정지인 (Jiin Jung) | 학부 연구생 | Multimodal LLM; Agentic AI | jji01011@kaist.ac.kr |  |
+| Youngseo Cho (조영서) | 학부생 | Computer Vision; Agentic AI; Artificial General Intelligence (AGI) | 0seo23@kaist.ac.kr |  |
+| 김형태 (Hyeongtae Kim) | 학부생 | Agentic AI; Prompt Optimization | kht0830@kaist.ac.kr |  |
+| 정민호 (Jonathan Minho Chung) | 학부생 | Large Language Models; Generative Models; Agentic AI | kht0830@kaist.ac.kr |  |
+| 구자윤 (Jayun Ku) | 학부생 | Agentic AI; Large Language Models | kujayun@kaist.ac.kr |  |
+| 정희준 (Heejun Jung) | 학부생 | Generative Model; Computer Vision | dezavva@kaist.ac.kr |  |
+| 정지인 (Jiin Jung) | 학부생 | Multimodal LLM; Agentic AI | jji01011@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

@@ -76,7 +76,7 @@
 | Lee, Jiyong (이지용) | 박사과정 | On-Line Monitoring for Detecting Sensor Fault | jylee2588@kaist.ac.kr |  |
 | Jhee, Taeyoung (지태영) | 석사과정 | human factor engineering, Human Reliability Analysis for Small Modular Reactor | docterjhee@kaist.ac.kr |  |
 | Kim, Gwanwoo (김관우) | 석사과정 | AI-based Autonomous Operation on Nuclear Power Plant | kwanwoo1017@kaist.ac.kr |  |
-| Kim, Doyeon (김도연) | 학부 연구생 | AI-Based Autonomous Driving Technology for SMRs | kimdoyeon707@kaist.ac.kr |  |
+| Kim, Doyeon (김도연) | 학부생 | AI-Based Autonomous Driving Technology for SMRs | kimdoyeon707@kaist.ac.kr |  |
 | Choi, Suhyeon (최수현) | 석사과정 | Flexible Operation of Nuclear Power Plants and Operational Situation Prediction | science326@kaist.ac.kr |  |
 | Park, Eunsoo (박은수) | 석사과정 | Human factors modeling for adaptive safety-critical systems | silveres@kaist.ac.kr |  |
 | Yang, Taewon (양태원) | 연구원 | Human factors engineering, Human Reliability Analysis, Simulator study |  | 3 |

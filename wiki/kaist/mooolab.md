@@ -92,8 +92,8 @@ CV에 따르면 교수는 Advanced Imaging(2025–)과 Current Applied Physics(2
 | Weibo Tian | 석사과정 (BS: Opto-electronic Information Science and Engineering, School of Astronautics, Harbin Institute of Technology) | MS, 2025– |  |
 | Fangrui Lu | 석사과정 (BS: Opto-electronic Information Science and Engineering, School of Physics, Sun Yat-sen University) | MS, 2025– |  |
 | Junhyuk Lee | 석사과정 (BS: Mechanical Engineering, Hanyang University) |  |  |
-| Kwanwoo Lee | 학부 연구생 (BS: Bio and Brain Engineering, KAIST) | BS, 2024– |  |
-| Fakhriyya Mammadova | 학부 연구생 (BS: Electrical Engineering, KAIST) | BS, 2023– |  |
+| Kwanwoo Lee | 학부생 (BS: Bio and Brain Engineering, KAIST) | BS, 2024– |  |
+| Fakhriyya Mammadova | 학부생 (BS: Electrical Engineering, KAIST) | BS, 2023– |  |
 
 ## 졸업생과 이전 구성원
 

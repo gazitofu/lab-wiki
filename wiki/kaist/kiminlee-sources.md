@@ -29,7 +29,7 @@
 
 ## 구성원과 진로의 범위
 
-Group의 사람 구성원은 PostDoc 1명, Ph.D. students 5명, Master students 7명, Undergraduate students 4명으로 합계 17명이다. 순서와 영문 이름은 게시 내용대로 두었다. Undergraduate students는 본문에서 학부 연구생으로 표시했다. 시작 연월과 학교 이메일을 추정해 채우지 않았다. Home의 연구 주제에는 이름 일부만 적혀 있으므로 구성원 표의 개별 연구 주제로 대응시키지 않았다.
+Group의 사람 구성원은 PostDoc 1명, Ph.D. students 5명, Master students 7명, Undergraduate students 4명으로 합계 17명이다. 순서와 영문 이름은 게시 내용대로 두었다. Undergraduate students는 본문에서 학부생으로 표시했다. 시작 연월과 학교 이메일을 추정해 채우지 않았다. Home의 연구 주제에는 이름 일부만 적혀 있으므로 구성원 표의 개별 연구 주제로 대응시키지 않았다.
 
 Hae Bong은 사람이 아닌 AI Agents 구획의 항목이어서 사람 구성원 표와 분리해 한 문장으로 소개했다. Alumni 7명에는 KAIST 출신 5명과 UC Berkeley 출신 2명이 포함된다. PhD student·BS student는 게시된 과정이며 학위 취득을 뜻한다고 바꾸지 않았다. 졸업생 목록도 교수 개인 그룹의 과거 소속 인물을 포함하는 목록으로 읽는다.
 

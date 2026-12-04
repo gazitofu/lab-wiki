@@ -81,7 +81,7 @@ CAIM은 KAIST 신소재공학과 김동훈 부교수가 이끄는 소재 인공�
 | Junho Yang (양준호) | 대학원생 (MS course) |  | Generative AI for material discovery, Multiscale Modeling, Electrocatalyst |  |
 | Dongwoo Kim (김동우) | 대학원생 (MS course) |  | Self-driving labs, AI for discovery, Inverse design, Synthesis planning, LLMs, Battery |  |
 | Junhyeon Mun (문준현) | 대학원생 (MS course) |  |  |  |
-| Woochan Jang (장우찬) | 학부 연구생 (BS course) | 2026-07-13 합류 공지 |  |  |
+| Woochan Jang (장우찬) | 학부생 (BS course) | 2026-07-13 합류 공지 |  |  |
 
 주시현은 정연식 교수, 양준호는 홍승범 교수, 김동우는 서동화 교수와 공동 지도를 받는다고 개인 소개에 적혀 있다.[^bios]
 

@@ -79,7 +79,7 @@ Research 페이지는 미세유체 바이오칩 같은 실험 플랫폼, 3차원
 | Yerim Cho | 석사과정 (2025 - present) | yyrim6942@kaist.ac.kr |  |
 | Nari Kang | 석사과정 (2026 - present) |  |  |
 | Jimin Lee | 석사과정 (2025 - present) |  |  |
-| Sungwook Yoon | 학부 연구생 | sungwook999@kaist.ac.kr |  |
+| Sungwook Yoon | 학부생 | sungwook999@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

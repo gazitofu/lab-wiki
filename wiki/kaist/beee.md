@@ -89,16 +89,16 @@ KAIST 시기의 연구는 세 갈래로 나뉜다. 첫째 갈래는 **초소형 
 | Hyeondong Choi (최현동) | 석사과정 |  | Multi channel ADC | hdchoi403@kaist.ac.kr |  |
 | Minjae Kim (김민재) | 석사과정 |  | DC-DC Converter | nicemj9919@kaist.ac.kr |  |
 | Na-young Jo (조나영) | 연구원 (Hanyang Electrical Engineering) | November,2025 |  |  |  |
-| Junwoo Park (박준우) | 학부 연구생 (KAIST Bio&Brain Engineering) | January,2025 |  | danielpark@kaist.ac.kr |  |
-| Chungpil Lee (이충필) | 학부 연구생 (KAIST Electrical Engineering) | Jan,2026 |  | lcp020620@kaist.ac.kr |  |
-| Jinhwa Kim (김진화) | 학부 연구생 (KAIST Bio&Brain Engineering) | May,2026 |  | evolkim@kaist.ac.kr |  |
-| Lee Damin (이다민) | 학부 연구생 (KAIST Bio&Brain Engineering) | May,2026 |  | vitamindamin@kaist.ac.kr |  |
-| Chaejun Kim (김채준) | 학부 연구생 (KAIST Bio&Brain Engineering) | May,2026 |  | chaejungim678@kaist.ac.kr |  |
-| Suha Lee (이수하) | 학부 연구생 | May,2026 |  | gogosuha@kaist.ac.kr |  |
-| MoonSu Kim (김문수) | 학부 연구생 (KAIST Bio&Brain Engineering) | July,2026 |  | moonsukim03@kaist.ac.kr |  |
-| Je Hyung Han (한제형) | 학부 연구생 (New York University Abu Dhabi Electrical Engineering) | July,2026 |  | jh8773@nyu.edu |  |
-| Joonseo Park (박준서) | 학부 연구생 (KAIST Bio&Brain Engineering) | July,2026 |  | pvx._.amel@kaist.ac.kr |  |
-| Seoyeon Baek (백서연) | 학부 연구생 (Korea University HES & BCS) | July,2026 |  | 22202bsy@korea.ac.kr |  |
+| Junwoo Park (박준우) | 학부생 (KAIST Bio&Brain Engineering) | January,2025 |  | danielpark@kaist.ac.kr |  |
+| Chungpil Lee (이충필) | 학부생 (KAIST Electrical Engineering) | Jan,2026 |  | lcp020620@kaist.ac.kr |  |
+| Jinhwa Kim (김진화) | 학부생 (KAIST Bio&Brain Engineering) | May,2026 |  | evolkim@kaist.ac.kr |  |
+| Lee Damin (이다민) | 학부생 (KAIST Bio&Brain Engineering) | May,2026 |  | vitamindamin@kaist.ac.kr |  |
+| Chaejun Kim (김채준) | 학부생 (KAIST Bio&Brain Engineering) | May,2026 |  | chaejungim678@kaist.ac.kr |  |
+| Suha Lee (이수하) | 학부생 | May,2026 |  | gogosuha@kaist.ac.kr |  |
+| MoonSu Kim (김문수) | 학부생 (KAIST Bio&Brain Engineering) | July,2026 |  | moonsukim03@kaist.ac.kr |  |
+| Je Hyung Han (한제형) | 학부생 (New York University Abu Dhabi Electrical Engineering) | July,2026 |  | jh8773@nyu.edu |  |
+| Joonseo Park (박준서) | 학부생 (KAIST Bio&Brain Engineering) | July,2026 |  | pvx._.amel@kaist.ac.kr |  |
+| Seoyeon Baek (백서연) | 학부생 (Korea University HES & BCS) | July,2026 |  | 22202bsy@korea.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

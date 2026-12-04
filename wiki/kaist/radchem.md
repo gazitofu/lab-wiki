@@ -85,7 +85,7 @@ Radio-Geochemistry 페이지는 연구의 쓰임으로 사용후핵연료를 안
 
 ## 구성원
 
-누리집 Research Fellow 게시판의 2명(연구조교수 1명, 박사후연구원 1명)과 Students 게시판의 8명(박사과정 3명, 석사과정 4명, 학부 연구생 1명), 모두 10명이다. 과정 칸은 각 카드의 직위·과정 표기, 연구 주제는 Research Interest 표기다.[^fellow][^students] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
+누리집 Research Fellow 게시판의 2명(연구조교수 1명, 박사후연구원 1명)과 Students 게시판의 8명(박사과정 3명, 석사과정 4명, 학부생 1명), 모두 10명이다. 과정 칸은 각 카드의 직위·과정 표기, 연구 주제는 Research Interest 표기다.[^fellow][^students] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
 
 | 이름 | 과정 | 연구 주제 | 대표 논문 참여 |
 |---|---|---|---|
@@ -98,7 +98,7 @@ Radio-Geochemistry 페이지는 연구의 쓰임으로 사용후핵연료를 안
 | Kanaya, Diva Jati | 석사과정 | Chemical property of elements in molten salt |  |
 | 윤건우 (Yoon, Gun Woo) | 석사과정 | Isotope separation |  |
 | 김도연 (Kim, Doyeon) | 석사과정 |  |  |
-| 권서현 (Kwon, Seohyeon) | 학부 연구생 |  |  |
+| 권서현 (Kwon, Seohyeon) | 학부생 |  |  |
 
 ## 졸업생
 

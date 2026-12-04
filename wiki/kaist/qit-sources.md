@@ -46,7 +46,7 @@
 
 ## 확인한 범위와 건수
 
-현재 구성원은 박사후연구원 2명, Graduate Students 7명, Undergraduate Students 2명으로 합계 11명이다. 대학원생을 석사·박사·통합과정으로 추정하지 않았다. 본문의 "학부 연구생"은 Undergraduate Students 구획의 구성원이다. 현재 구성원의 대표 논문 참여 표시는 Eugen Coroi의 1번과 Minsoo Kim의 2번뿐이다.
+현재 구성원은 박사후연구원 2명, Graduate Students 7명, Undergraduate Students 2명으로 합계 11명이다. 대학원생을 석사·박사·통합과정으로 추정하지 않았다. 본문의 "학부생"은 Undergraduate Students 구획의 구성원이다. 현재 구성원의 대표 논문 참여 표시는 Eugen Coroi의 1번과 Minsoo Kim의 2번뿐이다.
 
 Alumni의 Sangwoo Jeon 1명은 Research Assistant, 기간 03.2025. ~ 08.2026., 진로 Waterloo University로 적혀 있다. 이를 학위 취득으로 해석하지 않고 이전 구성원으로 실었다.
 

@@ -85,7 +85,7 @@ Research 페이지는 트랜지스터 발열점(핫스폿)의 전력 밀도가 �
 | 정기현 (Gihyeon Jeong) | 석사과정 | 2026/09~ | Thermal management system utilizing oscillating liquid metal | gus6945@kaist.ac.kr |  |
 | 김가은 (Gaeun Kim) | 석사과정 | 2026/09~ |  | gaeunkim26@kaist.ac.kr |  |
 | 정혜윤 (Jung Hyeyun) | 석사과정 | 2026/09~ |  | jhghff@kaist.ac.kr |  |
-| 김서영 (Seoyoung Kim) | 학부 연구생 | 2026/03~ |  | hicaru05@kaist.ac.kr |  |
+| 김서영 (Seoyoung Kim) | 학부생 | 2026/03~ |  | hicaru05@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

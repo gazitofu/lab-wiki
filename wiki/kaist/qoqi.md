@@ -81,7 +81,7 @@
 | Sung-Yeon Lim | 대학원생 |  |
 | Ji-Hyeok Kim | 대학원생 |  |
 | Kunho Seo | 대학원생 |  |
-| Won-Seok Hur | 학부 연구생 |  |
+| Won-Seok Hur | 학부생 |  |
 
 ## 졸업생과 이전 구성원
 

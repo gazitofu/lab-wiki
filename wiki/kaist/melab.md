@@ -105,11 +105,11 @@
 | 김원경 (Wonkyoung Kim) | 석사과정 (파트타임) |  | wonkim10@kaist.ac.kr |  |
 | 이유리 (Yuri Lee) | 석사과정 (파트타임) |  | glass@kaist.ac.kr |  |
 | Saruul Dangaasuren | 석사과정 | Energy transition, renewable energy, sustainable policy | saruullll@kaist.ac.kr |  |
-| Muhammad Ahmed | 학부 연구생 | ML-based Weather Prediction Models, Downscaling | mahmed@kaist.ac.kr |  |
-| Abduali Guldana | 학부 연구생 |  | guldanabdual@kaist.ac.kr |  |
-| Akhmetbek Alina | 학부 연구생 |  | akhmetbekalina21@kaist.ac.kr |  |
-| Fakhri Mammadli | 학부 연구생 |  | fakhri.mammadli@kaist.ac.kr |  |
-| Dilnurakhon Tulanova | 학부 연구생 | Building AI agent, fine tuning LLM, machine learning | dilnura17102004@kaist.ac.kr |  |
+| Muhammad Ahmed | 학부생 | ML-based Weather Prediction Models, Downscaling | mahmed@kaist.ac.kr |  |
+| Abduali Guldana | 학부생 |  | guldanabdual@kaist.ac.kr |  |
+| Akhmetbek Alina | 학부생 |  | akhmetbekalina21@kaist.ac.kr |  |
+| Fakhri Mammadli | 학부생 |  | fakhri.mammadli@kaist.ac.kr |  |
+| Dilnurakhon Tulanova | 학부생 | Building AI agent, fine tuning LLM, machine learning | dilnura17102004@kaist.ac.kr |  |
 
 ## 졸업생
 

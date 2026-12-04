@@ -104,9 +104,9 @@ Research 페이지의 한국어 설명은 리튬이온전지가 높은 에너지
 | Yeham Kang | 석사과정 (1st year) | 2026 | Automation, Li-excess cathode materials |  |  |
 | Soye Yun | 석사과정 (1st year) | 2026 | Li-excess cathode materials |  |  |
 | Gibaek Kwon | 석사과정 (1st year) | 2026 | Automation |  |  |
-| Siwoo Kim | 학부 연구생 (Interns 구역) |  |  |  |  |
-| Minseo Kim | 학부 연구생 (Interns 구역) |  |  |  |  |
-| Jeongmin Lee | 학부 연구생 (Interns 구역) |  |  |  |  |
+| Siwoo Kim | 학부생 (Interns 구역) |  |  |  |  |
+| Minseo Kim | 학부생 (Interns 구역) |  |  |  |  |
+| Jeongmin Lee | 학부생 (Interns 구역) |  |  |  |  |
 
 ## 졸업생
 

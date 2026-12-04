@@ -91,8 +91,8 @@
 | Kim, Geonah | 석사과정 | kga810@kaist.ac.kr |  |
 | Park, Chaebin | 석사과정 | cbpark@kaist.ac.kr |  |
 | Tran, Van Duong | 석사과정 | vanduongtran@kaist.ac.kr |  |
-| Ha, yeongju | 학부 연구생 | gk0wn@kaist.ac.kr |  |
-| Lee, Changho | 학부 연구생 | kevin070419@kaist.ac.kr |  |
+| Ha, yeongju | 학부생 | gk0wn@kaist.ac.kr |  |
+| Lee, Changho | 학부생 | kevin070419@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

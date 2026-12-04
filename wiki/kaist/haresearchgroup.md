@@ -72,9 +72,9 @@ John A. Rogers 교수 연구팀과 함께한 2026년의 두 공저 논문은 의
 | Seojung Moon (문서정) | 석사과정 (Department of AX) | 08/2026 | moonsj2001@kaist.ac.kr |
 | Taesik Kong (공태식) | 인턴 | 09/2026 |  |
 | Yeonseo Lee (이연서) | 인턴 | 10/2026 | yslee0210@kaist.ac.kr |
-| Sung-Bin Park (박성빈) | 학부 연구생 (KAIST, Electrical Eng.) | 06/2026 | spark0504@kaist.ac.kr |
-| Hyunjin Lee (이현진) | 학부 연구생 (KAIST, Electrical Eng. & Bio and Brain Eng.) | 07/2026 | hjlovepandm@kaist.ac.kr |
-| Damin Chung (정다민) | 학부 연구생 (KAIST, Bio and Brain Eng. & Mechanical Eng.) | 07/2026 | cdm4280lucy@kaist.ac.kr |
+| Sung-Bin Park (박성빈) | 학부생 (KAIST, Electrical Eng.) | 06/2026 | spark0504@kaist.ac.kr |
+| Hyunjin Lee (이현진) | 학부생 (KAIST, Electrical Eng. & Bio and Brain Eng.) | 07/2026 | hjlovepandm@kaist.ac.kr |
+| Damin Chung (정다민) | 학부생 (KAIST, Bio and Brain Eng. & Mechanical Eng.) | 07/2026 | cdm4280lucy@kaist.ac.kr |
 
 ## 최근 논문 목록 (2021–2026)
 

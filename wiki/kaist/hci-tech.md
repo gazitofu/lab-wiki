@@ -94,7 +94,7 @@
 | HyeongJin Do | 석사과정 | Haptics, AI-based sensing |  |
 | Hyunwook Jung | 석사과정 | Human-Centered XR Interaction with AI |  |
 | Yejin Jang | 석사과정 | Haptics |  |
-| Eun Ji Shin | 학부 연구생 |  |  |
+| Eun Ji Shin | 인턴 |  |  |
 | Nahyeong Kim | 행정 직원 |  |  |
 | EunJi Cho | 행정 직원 |  |  |
 

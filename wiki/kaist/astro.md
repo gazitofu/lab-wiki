@@ -86,10 +86,10 @@ EHT는 전 세계 밀리미터파 망원경을 결합해 사건지평선 크기�
 | Eunchan Lee | 대학원생 | 2026-02 |  |  |
 | Thanawat (Jeng) Nakmorn | 대학원생 |  | URP (2024 Summer/Fall): Exploring the Radio Sky with K-band (18-26.5 GHz) Spectral Lines |  |
 | Jiwon Jang | 대학원생 | 2026-02 합류(당시 Post-bacc. Researcher) |  |  |
-| Minjae Kim | 학부 연구생 |  | URP (2025 Winter/Spring): Identifying Observational Signatures of the Hot Circumgalactic Medium with X-ray Probes Using Cosmological Simulations |  |
-| Kihong Kim | 학부 연구생 |  | URP (2026 Winter/Spring): Characterizing the Geometric Structure of Intracluster Medium Using Planck Observations |  |
-| Hakjin Lee | 학부 연구생 |  | URP (2026 Summer/Fall): Host-Galaxy Identification of SMBHB Continuous Gravitational-Wave Sources with VLBI-Assisted SKAO Pulsar Timing Arrays |  |
-| EunJun Choi | 학부 연구생 |  | URP (2026 Summer/Fall): Characterization and On-sky Commissioning of the COMAP-EoR 12-20 GHz Prototype Receiver |  |
+| Minjae Kim | 학부생 |  | URP (2025 Winter/Spring): Identifying Observational Signatures of the Hot Circumgalactic Medium with X-ray Probes Using Cosmological Simulations |  |
+| Kihong Kim | 학부생 |  | URP (2026 Winter/Spring): Characterizing the Geometric Structure of Intracluster Medium Using Planck Observations |  |
+| Hakjin Lee | 학부생 |  | URP (2026 Summer/Fall): Host-Galaxy Identification of SMBHB Continuous Gravitational-Wave Sources with VLBI-Assisted SKAO Pulsar Timing Arrays |  |
+| EunJun Choi | 학부생 |  | URP (2026 Summer/Fall): Characterization and On-sky Commissioning of the COMAP-EoR 12-20 GHz Prototype Receiver |  |
 
 ## 졸업생과 이전 구성원
 

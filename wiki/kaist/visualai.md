@@ -93,12 +93,12 @@
 | Byoungkwon Kim | 석사과정 |  |
 | Jiwon Choi | 석사과정 |  |
 | Yunjae Jeong | 석사과정 |  |
-| Sangwoo Youn | 학부 연구생 |  |
-| Seungjun Kim | 학부 연구생 |  |
-| Heeyeon Hwang | 학부 연구생 |  |
-| Jongwook Jeon | 학부 연구생 |  |
-| Juneha Hwang | 학부 연구생 |  |
-| Ualibyek Nurgulan | 학부 연구생 |  |
+| Sangwoo Youn | 학부생 |  |
+| Seungjun Kim | 학부생 |  |
+| Heeyeon Hwang | 학부생 |  |
+| Jongwook Jeon | 학부생 |  |
+| Juneha Hwang | 학부생 |  |
+| Ualibyek Nurgulan | 학부생 |  |
 
 ## 졸업생과 이전 구성원
 

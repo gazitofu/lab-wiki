@@ -81,8 +81,8 @@
 | Min-Hyoung Joo (주민형) | 대학원생 | minhyoung@kaist.ac.kr |  |
 | Jeong-Yong Yu (유정용) | 대학원생 | yjy1738@kaist.ac.kr |  |
 | Hyowon Lee (이효원) | 대학원생 | hyowon331@kaist.ac.kr |  |
-| Hojin Kim (김호진) | 학부 연구생 | hojin6275@kaist.ac.kr |  |
-| Jinwook Lee (이진욱) | 학부 연구생 | jinwooklee@kaist.ac.kr |  |
+| Hojin Kim (김호진) | 학부생 | hojin6275@kaist.ac.kr |  |
+| Jinwook Lee (이진욱) | 학부생 | jinwooklee@kaist.ac.kr |  |
 | Heewon Kim (김희원) | 행정 직원 | heewon00@kaist.ac.kr |  |
 
 ## 졸업생 진로

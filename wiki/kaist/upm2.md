@@ -102,9 +102,9 @@ Professor 페이지에 적힌 연구 관심사는 펨토초 펄스 레이저의 
 | Mr. Jeongil HWANG | 석사과정 (MS YR1) | 2026 Fall | Optical beam array generation with phase modulator; Coherent & controllable EUV generation |  |  |
 | Mr. Seonho SON | 석사과정 (MS YR1) | 2026 Fall | Frequency-comb-referenced optical measurement; Optical properties based on reflectance |  |  |
 | Mr. Thibault Colas | 석사과정 (MS YR1) | 2026 Fall | Considering |  |  |
-| Ms. Gimin Yoo | 학부 연구생 (BS YR4) | 2023 | DUV/EUV precision metrology; Coherent & controllable beam generation |  |  |
-| Mr. Hujeong LEE | 학부 연구생 (BS YR3) | 2024 | Frequency comb-based multichannel generation; light source stabilization & evaluation |  |  |
-| Mr. Woojae CHUNG | 학부 연구생 (BS YR3) | 2024 | Laser-based absolute distance measurement; High Bandwidth Memory process |  |  |
+| Ms. Gimin Yoo | 학부생 (BS YR4) | 2023 | DUV/EUV precision metrology; Coherent & controllable beam generation |  |  |
+| Mr. Hujeong LEE | 학부생 (BS YR3) | 2024 | Frequency comb-based multichannel generation; light source stabilization & evaluation |  |  |
+| Mr. Woojae CHUNG | 학부생 (BS YR3) | 2024 | Laser-based absolute distance measurement; High Bandwidth Memory process |  |  |
 
 ## 졸업생과 이전 구성원
 

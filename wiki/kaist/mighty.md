@@ -75,7 +75,7 @@ PIV 해상도 향상, 음향 기반 비등 진단.[^p3][^p4] 대표 논문 3, 4.
 | LEE, JAE HO (이재호) | 대학원생 | lee990504@kaist.ac.kr |  |
 | Na, YongHyun (나용현) | 대학원생 | nayh0518@kaist.ac.kr |  |
 | JEONG, SEOKHWAN (정석환) | 대학원생 | jeong1567@kaist.ac.kr |  |
-| kairolla, miras | 학부 연구생 | kai.miras.47@kaist.ac.kr |  |
+| kairolla, miras | 학부생 | kai.miras.47@kaist.ac.kr |  |
 | kim, ji Hyun (김지현) | 행정 직원 | jhkim9224@kaist.ac.kr |  |
 
 ## 졸업생

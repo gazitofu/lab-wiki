@@ -70,9 +70,9 @@ Team 메뉴 Researcher 페이지의 13명이다. 박사후연구원 1명, 박사
 | Inseong Koo | 석사과정 | 2026-03 | Microphysiological system | koo.exe@kaist.ac.kr |  |
 | Suyeon Kim | 석사과정 | 2026-03 | Retinal implant, 3D printing | dnfl125a@kaist.ac.kr | 2 |
 | Taebeen Lim | 석사과정 | 2026-03 | Microphysiological systems, Vascular tissue engineering | taebeenlim@kaist.ac.kr |  |
-| Seongwon Kwon | 학부 연구생 | 2025-07 |  |  |  |
-| Yeseung Shin | 학부 연구생 | 2026-06 |  |  |  |
-| Abiezer Jerom | 학부 연구생 | 2025-09 |  |  |  |
+| Seongwon Kwon | 학부생 | 2025-07 |  |  |  |
+| Yeseung Shin | 학부생 | 2026-06 |  |  |  |
+| Abiezer Jerom | 학부생 | 2025-09 |  |  |  |
 
 ## 졸업생과 이전 구성원
 

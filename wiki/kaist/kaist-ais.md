@@ -95,7 +95,7 @@
 | Hong Minh Pham | 석사과정 | Spring 2026 | Multi-Agent Systems |  |
 | Raphaël Marschall | 방문 학생 | Fall 2026 - Supmeca | Multi-Agent Systems; Causal Analysis; Machine Learning |  |
 | Margaux Venis | 방문 학생 | Fall 2026 - Supmeca | Multi-Agent Systems; Causal Analysis; Fault Diagnosis |  |
-| Wenqu Fang | 학부 연구생 | Summer 2025 - URP | Multi-Agent Systems; Path Planning; Reinforcement Learning |  |
+| Wenqu Fang | 학부생 | Summer 2025 - URP | Multi-Agent Systems; Path Planning; Reinforcement Learning |  |
 
 ## 졸업생과 이전 구성원
 

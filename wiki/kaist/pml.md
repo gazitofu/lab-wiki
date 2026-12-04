@@ -76,7 +76,7 @@ Past Projects 페이지에는 지원 기관이나 협력 기관이 UBC, MIT, 서
 
 ## 구성원
 
-People 페이지 Graduate Students 칸의 13명과 Undergraduate Students 칸의 3명, 모두 16명이다. 대학원생은 PhD Candidate 2명, PhD Student 5명, MS Student 6명이며, PhD Candidate와 PhD Student는 모두 「박사과정」으로 적었다. 학부생 카드의 과정 줄은 「BS Student, Mechancial Engineering, KAIST」로 적혀 있어 「학부 연구생」으로 적었다. 이메일은 대학원생 카드의 E-mail 연결 주소이고 학부생 카드에는 이메일이 없다. 카드는 학력(학위, 학교, 연도)과 연구실 호수(N7-2212)도 적는다. "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.[^people]
+People 페이지 Graduate Students 칸의 13명과 Undergraduate Students 칸의 3명, 모두 16명이다. 대학원생은 PhD Candidate 2명, PhD Student 5명, MS Student 6명이며, PhD Candidate와 PhD Student는 모두 「박사과정」으로 적었다. 학부생 카드의 과정 줄은 「BS Student, Mechancial Engineering, KAIST」로 적혀 있어 「학부생」으로 적었다. 이메일은 대학원생 카드의 E-mail 연결 주소이고 학부생 카드에는 이메일이 없다. 카드는 학력(학위, 학교, 연도)과 연구실 호수(N7-2212)도 적는다. "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.[^people]
 
 | 이름 | 과정 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|
@@ -93,9 +93,9 @@ People 페이지 Graduate Students 칸의 13명과 Undergraduate Students 칸의
 | Hohyeon Byeon (변호현) | 석사과정 | hbyeon@kaist.ac.kr |  |
 | Taekwon Choe (최태권) | 석사과정 | tkchoe@kaist.ac.kr |  |
 | Hosung Doh (도호성) | 석사과정 | star_doh@kaist.ac.kr |  |
-| Juhyun Ha (하주현) | 학부 연구생 |  |  |
-| Seungheon Jeon (전승헌) | 학부 연구생 |  |  |
-| Bosung Kwon (권보성) | 학부 연구생 |  |  |
+| Juhyun Ha (하주현) | 학부생 |  |  |
+| Seungheon Jeon (전승헌) | 학부생 |  |  |
+| Bosung Kwon (권보성) | 학부생 |  |  |
 
 ## 졸업생과 이전 구성원
 

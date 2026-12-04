@@ -75,27 +75,27 @@ KAIST 보도자료는 연구실의 셀레늄 나노 필름이 빛으로 암호�
 | Ohiienko Oleksii | 박사후연구원 | ogi-lesha@kaist.ac.kr |  |
 | Birhanu Bayissa Gicha | 박사후연구원 | ibs430@kaist.ac.kr |  |
 | Jung, Wookjin (정욱진) | 박사과정 | jwj2282@kaist.ac.kr | 7, 8 |
-| Lee, Changhyun (이창현) | 학부 연구생 | chxuun@kaist.ac.kr |  |
-| Cha, Min-kyoung (차민경) | 학부 연구생 | min5082@kaist.ac.kr |  |
-| Cho, Hyung Jun (조형준) | 학부 연구생 |  |  |
-| Lee, Ye Eum (이예음) | 학부 연구생 | dldpdma4225@kaist.ac.kr |  |
+| Lee, Changhyun (이창현) | 학부생 | chxuun@kaist.ac.kr |  |
+| Cha, Min-kyoung (차민경) | 학부생 | min5082@kaist.ac.kr |  |
+| Cho, Hyung Jun (조형준) | 학부생 |  |  |
+| Lee, Ye Eum (이예음) | 학부생 | dldpdma4225@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 
-연구실 누리집 People 페이지 Alumni 구역의 졸업생·이전 연구원 3명과, 같은 구역의 학기별 학부 연구생 목록에서 2021년 가을 학기 이후에 이름이 오른 학부생이다. 학위·과정 칸과 진로 칸은 페이지 표기이고, 학부 연구생 뒤는 소속 학과, 괄호는 이름이 오른 학기다. 학부 연구생 목록의 이창현·차민경은 위 구성원 표에, 정세린은 이 표의 졸업생 행에 한 번만 적었다.[^people]
+연구실 누리집 People 페이지 Alumni 구역의 졸업생·이전 연구원 3명과, 같은 구역의 학기별 학부생 목록에서 2021년 가을 학기 이후에 이름이 오른 학부생이다. 학위·과정 칸과 진로 칸은 페이지 표기이고, 학부생 뒤는 소속 학과, 괄호는 이름이 오른 학기다. 학부생 목록의 이창현·차민경은 위 구성원 표에, 정세린은 이 표의 졸업생 행에 한 번만 적었다.[^people]
 
 | 이름 | 학위·과정 (연도) | 랩이 적은 진로 |
 |---|---|---|
 | Jeong, Serin (정세린) | B.S. KAIST, MSE, 2024; M.S. KAIST, MSE, 2026 |  |
 | Ko, Seowoo Genevieve (고서우) | B.S. KAIST, MSE, 2020; M.S. KAIST, MSE, 2022 | SK Hynix |
 | Kwon, Junyoung (권준영) | Postdoctoral Researcher KAIST, MSE, 2020 – 2021; Research Assistant Professor KAIST, MSE, 2021 – 2022 | Assistant Professor, Department of Nanotechnology Engineering, Pukyong National University; Postdoctoral Researcher University of Cambridge, Department of Chemistry 2022 – 2023; Postdoctoral Researcher Max Planck Institute of Colloids and Interfaces 2023 – 2024 |
-| 강미현 | 학부 연구생, KAIST MSE (2020 Winter–2021 Winter) |  |
-| 김윤서 | 학부 연구생, KAIST MSE (2021 Summer–2021 Fall) |  |
-| 이재원 | 학부 연구생, KAIST MSE (2021 Fall–2022 Spring) |  |
-| 고영서 | 학부 연구생, KAIST MSE (2021 Winter) |  |
-| 정준영 | 학부 연구생, KAIST MSE (2021 Winter) |  |
-| 송윤 | 학부 연구생, KAIST CBE (2024 Winter) |  |
-| 최정연 | 학부 연구생, KAIST MSE (2024 Winter) |  |
+| 강미현 | 학부생, KAIST MSE (2020 Winter–2021 Winter) |  |
+| 김윤서 | 학부생, KAIST MSE (2021 Summer–2021 Fall) |  |
+| 이재원 | 학부생, KAIST MSE (2021 Fall–2022 Spring) |  |
+| 고영서 | 학부생, KAIST MSE (2021 Winter) |  |
+| 정준영 | 학부생, KAIST MSE (2021 Winter) |  |
+| 송윤 | 학부생, KAIST CBE (2024 Winter) |  |
+| 최정연 | 학부생, KAIST MSE (2024 Winter) |  |
 
 ## 최근 논문 목록 (2021–2026)
 
@@ -180,7 +180,7 @@ KAIST 보도자료는 연구실의 셀레늄 나노 필름이 빛으로 암호�
 [^p8]: J. Lee 외, J. Yeom, ACS Applied Materials & Interfaces 17, 18150-18159 (온라인 2025-03-17). <https://doi.org/10.1021/acsami.5c00920> 초록 기준(Semantic Scholar 등록 초록).
 [^home]: 염지현 교수 연구실 누리집 첫 화면 <https://yeom-lab.com/> (2026-10-22 열람)
 [^research]: 같은 누리집 Research 페이지 <https://yeom-lab.com/research/> (2026-10-22 열람)
-[^people]: 같은 누리집 People 페이지 <https://yeom-lab.com/people/> (교수·구성원·졸업생·학부 연구생, 2026-10-22 열람)
+[^people]: 같은 누리집 People 페이지 <https://yeom-lab.com/people/> (교수·구성원·졸업생·학부생, 2026-10-22 열람)
 [^pi]: 같은 누리집 About PI 페이지 <https://yeom-lab.com/pi/> (학력·수상·연구비·특허, 2026-10-22 열람)
 [^pubs]: 같은 누리집 Publications 페이지 <https://yeom-lab.com/publications/> (2026-10-22 열람)
 [^news]: 같은 누리집 News 페이지 <https://yeom-lab.com/news/> (2020 Spring–2026 Fall 글, 2026-10-22 열람)

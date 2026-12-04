@@ -87,14 +87,14 @@
 | Minjeong Choo | 대학원생 |  |
 | Jeonghun Lee | 대학원생 |  |
 | Thuong Hoang | 대학원생 |  |
-| Giho Jeong | 학부 연구생 |  |
-| Bosun Kim | 학부 연구생 |  |
-| Myoungjin Seo | 학부 연구생 |  |
-| Minhyeok Yeo | 학부 연구생 |  |
-| Nahee Kim | 학부 연구생 |  |
-| Wonkyu Ju | 학부 연구생 |  |
-| Hyeann Kim | 학부 연구생 |  |
-| Jiho Im | 학부 연구생 |  |
+| Giho Jeong | 학부생 |  |
+| Bosun Kim | 학부생 |  |
+| Myoungjin Seo | 학부생 |  |
+| Minhyeok Yeo | 학부생 |  |
+| Nahee Kim | 학부생 |  |
+| Wonkyu Ju | 학부생 |  |
+| Hyeann Kim | 학부생 |  |
+| Jiho Im | 학부생 |  |
 | Seongyeop Kim | 방문 학생 |  |
 
 ## 졸업생과 이전 구성원

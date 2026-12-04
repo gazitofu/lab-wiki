@@ -75,7 +75,7 @@ RESEARCH 페이지는 암세포와 세포외 기질의 상호작용을 연구해
 
 ## 구성원
 
-연구실 누리집 MEMBERS 페이지 Current Members의 14명이다(박사후연구원 2, 박사과정 7, 석박사 통합과정 1, 석사과정 3, 학부 연구생 1). 과정 칸은 이름 뒤 괄호의 표기(Postdoctoral Researcher, Ph.D. Student, Integrated Course Candidate, M.S. Student, Undergraduate Student)이고, 연구 주제 칸은 카드의 Research Interest 줄이며, 이메일은 카드에 적힌 주소다.[^members] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
+연구실 누리집 MEMBERS 페이지 Current Members의 14명이다(박사후연구원 2, 박사과정 7, 석박사 통합과정 1, 석사과정 3, 학부생 1). 과정 칸은 이름 뒤 괄호의 표기(Postdoctoral Researcher, Ph.D. Student, Integrated Course Candidate, M.S. Student, Undergraduate Student)이고, 연구 주제 칸은 카드의 Research Interest 줄이며, 이메일은 카드에 적힌 주소다.[^members] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
 
 | 이름 | 과정 | 연구 주제 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|---|
@@ -92,7 +92,7 @@ RESEARCH 페이지는 암세포와 세포외 기질의 상호작용을 연구해
 | Joonyoung Park | 석사과정 | Tumor microenvironment, Oncology | dig06114@kaist.ac.kr |  |
 | Yena Choi | 석사과정 | Tumor microenvironment, Organoid | nana6589@kaist.ac.kr |  |
 | Dayeong Jin | 석사과정 | Tumor microenvironment, Organoid | dyjin25@kaist.ac.kr |  |
-| Chaebin Song | 학부 연구생 | Tissue engineering, Organoid | julia2057@kaist.ac.kr |  |
+| Chaebin Song | 학부생 | Tissue engineering, Organoid | julia2057@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

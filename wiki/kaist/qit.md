@@ -71,8 +71,8 @@
 | Eugen Coroi | 대학원생 | Quantum learning theory; Quantum algorithms | eugen@kaist.ac.kr | 1 |
 | Eunbin Yang | 대학원생 | Quantum learning theory; Quantum information theory; Quantum algorithms | ybse1013@kaist.ac.kr |  |
 | Hodong Lee | 대학원생 | Quantum machine learning; Quantum information theory | ghehd1024@kaist.ac.kr |  |
-| Hyeongu Kang | 학부 연구생 | Quantum metrology; Quantum learning theory; Quantum information theory | venator2021@kaist.ac.kr |  |
-| Myeongjin Shin | 학부 연구생 | Quantum learning theory; Quantum property testing; Quantum algorithms |  |  |
+| Hyeongu Kang | 학부생 | Quantum metrology; Quantum learning theory; Quantum information theory | venator2021@kaist.ac.kr |  |
+| Myeongjin Shin | 학부생 | Quantum learning theory; Quantum property testing; Quantum algorithms |  |  |
 
 ## 졸업생과 이전 구성원
 

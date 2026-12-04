@@ -83,7 +83,7 @@ KAIST 재직 시기의 논문 가운데 연구 갈래와 발표 시기를 함께
 | YunHo Jin | 대학원생 |  |  |
 | Minho Yu | 대학원생 | minhoyu785@kaist.ac.kr |  |
 | Seunghyun Kim | 대학원생 |  |  |
-| Jiung Shin | 학부 연구생 |  |  |
+| Jiung Shin | 학부생 |  |  |
 
 ## 졸업생과 이전 구성원
 

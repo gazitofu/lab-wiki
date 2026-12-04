@@ -88,15 +88,15 @@ People 페이지가 적는 수상·영예는 Human Frontier Science Program(HFSP
 | Park, Joon | 박사과정 | Computational imaging, Neuro-image processing | 4 |
 | Yu, Hayeong | 박사과정 | Computational imaging, Neuro-image processing |  |
 | Park, Jinho | 석사과정 | Neural signal analysis |  |
-| Kim, Seo Young | 학부 연구생 |  |  |
-| Cho, Juno | 학부 연구생 |  |  |
-| Ko, Sangjun | 학부 연구생 |  |  |
-| Hong, Junseong | 학부 연구생 |  |  |
-| Park, Seunghee | 학부 연구생 |  |  |
+| Kim, Seo Young | 학부생 |  |  |
+| Cho, Juno | 학부생 |  |  |
+| Ko, Sangjun | 학부생 |  |  |
+| Hong, Junseong | 학부생 |  |  |
+| Park, Seunghee | 학부생 |  |  |
 
 ## 졸업생과 이전 구성원
 
-누리집 People 페이지 Alumni 절의 석사 졸업생 6명, 방문 대학원생 1명, 학부 연구생 41명이다. 석사 졸업생의 연도는 각 카드의 학력 칸에 적힌 KAIST 석사 연도이고, 학부 연구생의 기간은 페이지가 이름 아래 적은 학기다. 진로는 페이지에 적혀 있지 않다. 학부 연구생 가운데 「Kim, Seo Young」·「Cho, Juno」·「Ko, Sangjun」은 현재 구성원 표에도 있고, 「Yu, Hayeong」·「Park, Joon」·「Ahn, Sungjin」은 뒤에 대학원생으로도 적혀 있다.[^people]
+누리집 People 페이지 Alumni 절의 석사 졸업생 6명, 방문 대학원생 1명, 학부생 41명이다. 석사 졸업생의 연도는 각 카드의 학력 칸에 적힌 KAIST 석사 연도이고, 학부생의 기간은 페이지가 이름 아래 적은 학기다. 진로는 페이지에 적혀 있지 않다. 학부생 가운데 「Kim, Seo Young」·「Cho, Juno」·「Ko, Sangjun」은 현재 구성원 표에도 있고, 「Yu, Hayeong」·「Park, Joon」·「Ahn, Sungjin」은 뒤에 대학원생으로도 적혀 있다.[^people]
 
 | 이름 | 학위·과정 (연도) | 랩이 적은 진로 |
 |---|---|---|

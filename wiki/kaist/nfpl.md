@@ -90,8 +90,8 @@ Research 페이지는 핵융합 연구의 목적을 핵융합 발전이라는 �
 | Shin, Dongyoon (신동윤) | 석사과정 |  | SPI Fast-vision Camera in KSTAR | sdy014799@kaist.ac.kr |  |
 | Park, Seongbin (박성빈) | 석사과정 |  |  | parksb2002@kaist.ac.kr |  |
 | Lim, Yeasup (임예섭) | 석사과정 |  | Stellarator Construction | elvin44@kaist.ac.kr |  |
-| 정세진(Chung, Sejin) | 학부 연구생 (Spring 2026) |  |  |  |  |
-| 강진구(Kang, Jingu) | 학부 연구생 (Spring 2026) |  |  |  |  |
+| 정세진(Chung, Sejin) | 학부생 (Spring 2026) |  |  |  |  |
+| 강진구(Kang, Jingu) | 학부생 (Spring 2026) |  |  |  |  |
 
 ## 졸업생
 

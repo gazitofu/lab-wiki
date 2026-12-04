@@ -90,12 +90,12 @@
 | Hyejoon Yoon | 석박사통합과정 | 2026. 9. | hyejoon@kaist.ac.kr |  |
 | Hyun Seo Kim | 석박사통합과정 | 2026. 9. | rlaqustj1009@kaist.ac.kr |  |
 | Si Hun Sung | 입학 예정 (Perspective Graduate Students) | March 1, 2027 | seahoney0825@kaist.ac.kr |  |
-| Woojin Park | 학부 연구생 |  | woo.zyn@kaist.ac.kr |  |
-| Hanbin Cho | 학부 연구생 |  | paul05cho@kaist.ac.kr |  |
+| Woojin Park | 학부생 |  | woo.zyn@kaist.ac.kr |  |
+| Hanbin Cho | 학부생 |  | paul05cho@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 
-Alumni 페이지의 박사 15행, 박사후연구원·연구원 20행, 석사 13행, 방문 연구자 3행, 학부 연구생 35행이다. 학위·과정과 진로는 랩의 게시 내용이며, 같은 사람이 여러 구획에 등장하는 경우 구획별 행을 유지했다. KAIST 부임 이전 UNIST와 University of Michigan 시절의 구성원도 포함한다.[^alumni]
+Alumni 페이지의 박사 15행, 박사후연구원·연구원 20행, 석사 13행, 방문 연구자 3행, 학부생 35행이다. 학위·과정과 진로는 랩의 게시 내용이며, 같은 사람이 여러 구획에 등장하는 경우 구획별 행을 유지했다. KAIST 부임 이전 UNIST와 University of Michigan 시절의 구성원도 포함한다.[^alumni]
 
 | 이름 | 학위·과정 (연도) | 랩이 적은 진로 |
 |---|---|---|

@@ -99,9 +99,9 @@ Research Areas 페이지는 연구를 세 영역으로 나눈다. Emerging Devic
 | Dong-Yun Jung | 석사과정 (26, Spring) | Next Generation Memristor Devices; RRAM-Based Neuromorphic Computing | dongyun@kaist.ac.kr |  |
 | Chang-Min Hong | 석사과정 (26, Spring) | Next Generation Memristor Devices; RRAM-Based Neuromorphic Computing | changmin2000@kaist.ac.kr |  |
 | Seong-Woo Kim | 석사과정 (26, Fall) | Next Generation Memristor Devices; RRAM-Based Neuromorphic Computing | kimsw6224@kaist.ac.kr |  |
-| Woobeen Oh | 학부 연구생 | Next Generation Memristor Devices | paul3399@kaist.ac.kr |  |
-| Yubin Yun | 학부 연구생 | Next Generation Memristor Devices | yb_yun@kaist.ac.kr |  |
-| Dongcheol Shin | 학부 연구생 | Next Generation Memristor Devices | shindong0216@kaist.ac.kr |  |
+| Woobeen Oh | 학부생 | Next Generation Memristor Devices | paul3399@kaist.ac.kr |  |
+| Yubin Yun | 학부생 | Next Generation Memristor Devices | yb_yun@kaist.ac.kr |  |
+| Dongcheol Shin | 학부생 | Next Generation Memristor Devices | shindong0216@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

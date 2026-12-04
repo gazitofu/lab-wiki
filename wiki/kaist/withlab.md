@@ -223,7 +223,7 @@ Alumni 페이지의 학위 관련 인물 10명, 방문 연구원 1명, 이전 �
 - 2024-11 · Sunho가 대한환경공학회 추계 학술대회에서 Best Paper Award를 받았다.[^home]
 - 2024-11 · Youngju가 대한환경공학회 추계 학술대회에서 Travel Award를 받았다.[^home]
 - 2024-10 · Sunoo가 Joint KKNN 환경공학 심포지엄에서 Best Student Poster Presentation Award를 받았다.[^home]
-- 2024-10 · Youngju가 학부 연구생 때 수행한 연구로 Encouragement Award를 받았다.[^home]
+- 2024-10 · Youngju가 학부 인턴 때 수행한 연구로 Encouragement Award를 받았다.[^home]
 - 2024-08 · Thanh Trung이 Foreign Environmental Researchers' Fair에서 포스터 발표 Grand Prize를 받았다.[^home]
 - 2024-08 · Shinhyeong이 KAIST BK21 Overseas Visit Essay Contest에서 first prize를 받았다.[^home]
 - 2024-07 · Youngju Kim이 관정이종환교육재단 장학생으로 선정됐다.[^home]

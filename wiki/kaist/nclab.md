@@ -61,7 +61,7 @@ NC 연구실은 모바일·사물인터넷 시스템을 사람의 필요와 일�
 
 ## 구성원
 
-2026년 10월 28일 연구실 구성원 자료에 게시된 박사후연구원 1명, 박사과정 10명, 석사과정 4명, 학부 연구생 3명이다. 과정·직위와 이메일은 연구실 게시 표기를 기준으로 했다.[^members] ‘대표 논문 참여’는 위 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
+2026년 10월 28일 연구실 구성원 자료에 게시된 박사후연구원 1명, 박사과정 10명, 석사과정 4명, 학부생 3명이다. 과정·직위와 이메일은 연구실 게시 표기를 기준으로 했다.[^members] ‘대표 논문 참여’는 위 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
 
 | 이름 | 과정 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|
@@ -80,9 +80,9 @@ NC 연구실은 모바일·사물인터넷 시스템을 사람의 필요와 일�
 | 전해광 (Haegwang Jeon) | 석사과정 | hgjeon@nclab.kaist.ac.kr |  |
 | 이경주 (Gyeongju Lee) | 석사과정 | gjlee@nclab.kaist.ac.kr |  |
 | 장영욱 (Yeonguk Jang) | 석사과정 | yeonguk@nclab.kaist.ac.kr |  |
-| Dilnurakhon Tulanova | 학부 연구생 | dilnura@nclab.kaist.ac.kr |  |
-| 유승엽 (Seungyeop Yoo) | 학부 연구생 |  |  |
-| 양모중 (Mojung Yang) | 학부 연구생 |  |  |
+| Dilnurakhon Tulanova | 학부생 | dilnura@nclab.kaist.ac.kr |  |
+| 유승엽 (Seungyeop Yoo) | 학부생 |  |  |
+| 양모중 (Mojung Yang) | 학부생 |  |  |
 
 ## 최근 논문 목록 (2021–2026)
 

@@ -91,7 +91,7 @@ WiFi, 블루투스 저전력(BLE), ZigBee처럼 신호 방식이 서로 맞지 �
 | Dohoon Lee | 학부 인턴 (KAIST EE) |  |  |  |
 | Kibeom Kim | 학부 인턴 (KAIST EE) |  |  |  |
 
-## 졸업생과 학부 연구생
+## 졸업생과 학부생
 
 랩 Members 페이지 Alumni 칸의 대학원 졸업생 10명(박사 3, 석사 7)과 학부생 46줄(KAIST 41줄, 다른 학교 5명)이다. 졸업 연도와 진로는 랩이 적은 것이고, 박사 졸업생 한 명은 학위 학교를 George Mason University로 적는다. 석사 졸업생 세 명은 진로가 이 연구실의 박사과정으로 적혀 있어 위 구성원 표에도 있다. 학부생 칸은 이름만 적고 기간을 적지 않으며, KAIST 칸에는 Hankyul Moon이 두 번 적혀 있다. 학부생 두 명의 이름 뒤 괄호에는 URP Excellence Award가 적혀 있다.[^members]
 

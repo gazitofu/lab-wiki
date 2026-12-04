@@ -60,19 +60,19 @@ Research 페이지는 연구를 **전기 추진**과 **이온빔 공학** 두 �
 
 ## 구성원
 
-2026년 10월 23일 랩 Members 페이지 기준이다. 교수를 뺀 석사과정 3명과 학부 연구생 6명이며, 과정은 페이지의 표기(M.S Student, Undergraduate students 묶음)를 옮겼다.[^members]
+2026년 10월 23일 랩 Members 페이지 기준이다. 교수를 뺀 석사과정 3명과 학부생 6명이며, 과정은 페이지의 표기(M.S Student, Undergraduate students 묶음)를 옮겼다.[^members]
 
 | 이름 | 과정 | 이메일 |
 |---|---|---|
 | Moonheng Lee | 석사과정 | mh_lee@kaist.ac.kr |
 | Minjae Sim | 석사과정 | ksmj065@kaist.ac.kr |
 | Yoonji Yun | 석사과정 | yyj100989@kaist.ac.kr |
-| Mingyu Kim | 학부 연구생 |  |
-| Yujun Jeong | 학부 연구생 |  |
-| Woojin Lee | 학부 연구생 |  |
-| Junghoon Eom | 학부 연구생 |  |
-| Vedant Bhanshali | 학부 연구생 |  |
-| Hamin Park | 학부 연구생 |  |
+| Mingyu Kim | 학부생 |  |
+| Yujun Jeong | 학부생 |  |
+| Woojin Lee | 학부생 |  |
+| Junghoon Eom | 학부생 |  |
+| Vedant Bhanshali | 학부생 |  |
+| Hamin Park | 학부생 |  |
 
 ## 최근 논문 목록 (2021–2026)
 

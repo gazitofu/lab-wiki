@@ -61,7 +61,7 @@
 
 ## 구성원
 
-2026년 10월 26일 연구실 Members 페이지의 현재 구성원 23명이다. 박사후연구원 2명, 대학원 연구자 17명, 학부 연구생 4명이며, 과정·연구 주제·학교 이메일은 카드의 표기다. '대표 논문 참여'는 위 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.[^members]
+2026년 10월 26일 연구실 Members 페이지의 현재 구성원 23명이다. 박사후연구원 2명, 대학원 연구자 17명, 학부생 4명이며, 과정·연구 주제·학교 이메일은 카드의 표기다. '대표 논문 참여'는 위 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.[^members]
 
 | 이름 | 과정 | 연구 주제 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|---|
@@ -84,10 +84,10 @@
 | Mingu Kang | 대학원생 (MS) | Neuromorphic devices; vdW heterostructures | rkdalsrn9169@kaist.ac.kr |  |
 | Semin Jeong | 대학원생 (MS) | Chemical vapor deposition; Dielectric integration | semin06@kaist.ac.kr |  |
 | Thi Lan Anh Le | 대학원생 (MS) | Atomic layer deposition; Ge chalcogenides | lananhlt@kaist.ac.kr |  |
-| Hun Kwak | 학부 연구생 (KAIST CBE) |  | pmhkh1079@kaist.ac.kr |  |
-| Chanhyeon Jeong | 학부 연구생 (KAIST CBE) |  | jch123321@kaist.ac.kr |  |
-| Minseok Song | 학부 연구생 (KAIST CBE) |  | sc1825sms@kaist.ac.kr |  |
-| Seoyeon Kim | 학부 연구생 (KAIST MSE) |  | yeon0110@kaist.ac.kr |  |
+| Hun Kwak | 학부생 (KAIST CBE) |  | pmhkh1079@kaist.ac.kr |  |
+| Chanhyeon Jeong | 학부생 (KAIST CBE) |  | jch123321@kaist.ac.kr |  |
+| Minseok Song | 학부생 (KAIST CBE) |  | sc1825sms@kaist.ac.kr |  |
+| Seoyeon Kim | 학부생 (KAIST MSE) |  | yeon0110@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

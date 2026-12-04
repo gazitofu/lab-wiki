@@ -87,14 +87,14 @@ pn 접합과 표면 도핑으로 외부 전원 없이도 빛을 감지하는 소
 | Yunsik Woo | 대학원생 | woo2163@kaist.ac.kr |  |
 | Geunchang Kim | 대학원생 | gc9771@kaist.ac.kr |  |
 | Yue (Juliet) Zhu | 대학원생 | zzzhujuliettt@kaist.ac.kr |  |
-| Seunghwan Lee | 학부 연구생 (Individual Study) |  |  |
-| Hyeongjun Choi | 학부 연구생 (Individual Study) |  |  |
-| Eungchan Jeong | 학부 연구생 (Individual Study) |  |  |
-| Hak Gyeom Kim | 학부 연구생 (Individual Study) |  |  |
-| Junhyeok Lee | 학부 연구생 (Individual Study) |  |  |
-| Chae Yeon Park | 학부 연구생 (Individual Study) |  |  |
-| Seonmin Yu | 학부 연구생 (Individual Study) |  |  |
-| Ayoung Oh | 학부 연구생 (Individual Study) |  |  |
+| Seunghwan Lee | 학부생 (Individual Study) |  |  |
+| Hyeongjun Choi | 학부생 (Individual Study) |  |  |
+| Eungchan Jeong | 학부생 (Individual Study) |  |  |
+| Hak Gyeom Kim | 학부생 (Individual Study) |  |  |
+| Junhyeok Lee | 학부생 (Individual Study) |  |  |
+| Chae Yeon Park | 학부생 (Individual Study) |  |  |
+| Seonmin Yu | 학부생 (Individual Study) |  |  |
+| Ayoung Oh | 학부생 (Individual Study) |  |  |
 
 ## 졸업생
 

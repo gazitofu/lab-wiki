@@ -87,8 +87,8 @@
 | MinGyu SUH | 석사과정 | AMHS Simulation | mg0208@kaist.ac.kr |  |
 | HyeongJin Kim | 석사과정 | AMHS Simulation | hyeongjin0803@kaist.ac.kr |  |
 | Heesoo Lee | 석사과정 | AMHS Operations | hslee_@kaist.ac.kr |  |
-| Gaeun Kim | 학부 연구생 | AMHS Simulation | gaeun-48@kaist.ac.kr |  |
-| Gookhee Shin | 학부 연구생 | AMHS Simulation | annshin06@kaist.ac.kr |  |
+| Gaeun Kim | 학부 인턴 | AMHS Simulation | gaeun-48@kaist.ac.kr |  |
+| Gookhee Shin | 학부 인턴 | AMHS Simulation | annshin06@kaist.ac.kr |  |
 | Seongwon Hong | 인턴 |  |  |  |
 | HyeMin Kim | 행정 직원 |  |  |  |
 | HyunSuk Jung | 행정 직원 |  |  |  |

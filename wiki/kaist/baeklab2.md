@@ -62,7 +62,7 @@ The Baek Group은 KAIST 화학과 백윤정 부교수가 이끄는 연구실이�
 
 ## 구성원
 
-2026년 11월 1일 Current Members 쪽의 게시 명단이다. 박사후연구원 2명, 대학원생 12명, 학부 연구생 1명이며, 대학원생의 석사·박사 세부 과정은 구분하지 않는다. 시작 시기는 카드의 연도·학기 표기다. 「대표 논문 참여」는 위 표의 번호이며, 이름의 순서와 철자가 같은 저자만 표시했다.[^members]
+2026년 11월 1일 Current Members 쪽의 게시 명단이다. 박사후연구원 2명, 대학원생 12명, 학부생 1명이며, 대학원생의 석사·박사 세부 과정은 구분하지 않는다. 시작 시기는 카드의 연도·학기 표기다. 「대표 논문 참여」는 위 표의 번호이며, 이름의 순서와 철자가 같은 저자만 표시했다.[^members]
 
 | 이름 | 과정·직위 | 시작 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|---|
@@ -80,7 +80,7 @@ The Baek Group은 KAIST 화학과 백윤정 부교수가 이끄는 연구실이�
 | Mai Anh | 대학원생 | 2025 Fall | htmanh@kaist.ac.kr |  |
 | Dayeon Kim | 대학원생 | 2025 Fall | 1007kdy@kaist.ac.kr |  |
 | Hyeokjin Kwon | 대학원생 | 2026 Fall | hj_kwon@kaist.ac.kr |  |
-| Jewhee Ahn | 학부 연구생 | 2024 Summer | jewhee2005@kaist.ac.kr |  |
+| Jewhee Ahn | 학부생 | 2024 Summer | jewhee2005@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 
@@ -93,10 +93,10 @@ The Baek Group은 KAIST 화학과 백윤정 부교수가 이끄는 연구실이�
 | Nazlican Dogan | KAI-X 방문 학부생 (2023 Summer) | Middle East Technical Univeristy |
 | Joachim Jeberg | KAI-X 방문 학부생 (2023 Summer) | Technical University of Denmark |
 | Taeil Son | 대학원생 (2024 Fall) |  |
-| Seungwoo Nam | 학부 연구생 (2026 Winter) |  |
-| Yechan Lee | 학부 연구생 (2026 Winter) |  |
-| Gakbeen Kim | 학부 연구생 (2025 Summer) |  |
-| Shinyoung Park | 학부 연구생 (2024 Fall) |  |
+| Seungwoo Nam | 학부생 (2026 Winter) |  |
+| Yechan Lee | 학부생 (2026 Winter) |  |
+| Gakbeen Kim | 학부생 (2025 Summer) |  |
+| Shinyoung Park | 학부생 (2024 Fall) |  |
 | Seohyun Park | 방문자 (2026 Summer) |  |
 | Eunjin Kwon | 방문자 (2026 Summer) |  |
 | Giusy Giglio | 방문자 (2025 Summer) |  |

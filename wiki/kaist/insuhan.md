@@ -69,8 +69,8 @@ KAIST에서 전기전자공학·수학(부전공) 학사와 전기공학 석사�
 | Langqing Cui | 석사과정 (2nd Year) | KV Cache, Diffusion Language Models |  |  |
 | Jihwan Shin | 석사과정 (1st Year) | Diffusion Language Models, DNA Foundation Models |  | 3 |
 | Seoungsub Lee | 석사과정 (1st Year) | Efficient AI, Agentic AI | seoungsub@kaist.ac.kr |  |
-| Haesung Lee | 학부 연구생 | Vision-Language-Language Model Quantization |  |  |
-| Sanghyeok Moon | 학부 연구생 | Time Series Foundation Models |  |  |
+| Haesung Lee | 학부생 | Vision-Language-Language Model Quantization |  |  |
+| Sanghyeok Moon | 학부생 | Time Series Foundation Models |  |  |
 
 ## 최근 논문 목록 (2021–2026)
 

@@ -90,10 +90,10 @@
 | Kyonghwa Song (정보보호대학원) | 석사과정 | song20@kaist.ac.kr |  |
 | Yeonjong Jeong (전산학부) | 석사과정 | jyj020121@kaist.ac.kr |  |
 | Amin Jalilov (전산학부) | 석사과정 | amin@kaist.ac.kr | 4 |
-| Ahmad Elmoursi (전산학부) | 학부 연구생 | ahmadsm2005@kaist.ac.kr |  |
-| Wooil Kim (전산학부) | 학부 연구생 | wooilkim@kaist.ac.kr |  |
-| Uihyuk Moon (전산학부) | 학부 연구생 | eihyukmoon@kaist.ac.kr |  |
-| Murad Ibrahimov (전산학부) | 학부 연구생 | murad2006@kaist.ac.kr |  |
+| Ahmad Elmoursi (전산학부) | 학부 인턴 | ahmadsm2005@kaist.ac.kr |  |
+| Wooil Kim (전산학부) | 학부 인턴 | wooilkim@kaist.ac.kr |  |
+| Uihyuk Moon (전산학부) | 학부 인턴 | eihyukmoon@kaist.ac.kr |  |
+| Murad Ibrahimov (전산학부) | 학부 인턴 | murad2006@kaist.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 
