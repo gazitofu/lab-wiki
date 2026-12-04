@@ -1,6 +1,6 @@
 {
- "version": "2.7",
- "updated": "2026-11-14",
+ "version": "2.8",
+ "updated": "2026-12-04",
  "fields": [
   {
    "id": "math-statistics",
@@ -598,9 +598,13 @@
     "수소 연소",
     "thermoacoustic combustion instability",
     "combustion instability",
-    "hydrogen combustion"
+    "hydrogen combustion",
+    "고체 연소",
+    "고체 추진제",
+    "에너지 물질",
+    "energetic materials"
    ],
-   "definition": "연료가 공기와 섞여 타는 과정과 이를 이용하는 엔진.",
+   "definition": "연료·추진제·에너지 물질이 산화제와 반응해 타는 과정과 이를 이용하는 엔진·추진 장치.",
    "related": [],
    "status": "active",
    "merged_into": null
@@ -7498,6 +7502,237 @@
    "status": "active",
    "merged_into": null,
    "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다."
+  },
+  {
+   "id": "sedimentology-stratigraphy",
+   "name_ko": "퇴적학·층서학",
+   "name_en": "Sedimentology and stratigraphy",
+   "axis": "object",
+   "fields": [
+    "energy-environment"
+   ],
+   "aliases": [
+    "퇴적학",
+    "층서학",
+    "퇴적분지",
+    "화산 퇴적",
+    "미생물 탄산염 퇴적",
+    "sedimentology",
+    "stratigraphy"
+   ],
+   "definition": "퇴적물이 운반되고 쌓이는 과정과, 그렇게 쌓인 지층의 순서·대비·퇴적분지 발달을 야외 관찰·시추·분석으로 밝히는 분야. 화산 퇴적물과 미생물이 만든 탄산염 퇴적체도 포함한다.",
+   "related": [],
+   "status": "active",
+   "merged_into": null,
+   "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다."
+  },
+  {
+   "id": "volcanology-magmatism",
+   "name_ko": "화산학·마그마",
+   "name_en": "Volcanology and magmatism",
+   "axis": "object",
+   "fields": [
+    "energy-environment"
+   ],
+   "aliases": [
+    "화산학",
+    "화산 가스",
+    "마그마 생성",
+    "맨틀 지구화학",
+    "volcanology",
+    "magmatism",
+    "volcanic gas"
+   ],
+   "definition": "화산 분화와 화산·단층의 기체 배출, 마그마가 맨틀과 지각에서 만들어지고 이동하고 변하는 과정을 암석·기체·동위원소 분석과 관측으로 밝히는 분야.",
+   "related": [],
+   "status": "active",
+   "merged_into": null,
+   "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다."
+  },
+  {
+   "id": "ore-deposits-resources",
+   "name_ko": "광상·광물자원",
+   "name_en": "Ore deposits and mineral resources",
+   "axis": "object",
+   "fields": [
+    "energy-environment"
+   ],
+   "aliases": [
+    "광상",
+    "광물자원",
+    "광상 성인",
+    "자원 탐사",
+    "해저 열수계",
+    "ore deposits",
+    "mineral exploration"
+   ],
+   "definition": "금속·광물 자원이 지각에서 모여 광상이 되는 조건(마그마·열수 유체·해저 열수계)과, 그 지식으로 자원의 위치를 찾는 탐사 연구.",
+   "related": [],
+   "status": "active",
+   "merged_into": null,
+   "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다."
+  },
+  {
+   "id": "cryosphere-paleoclimate",
+   "name_ko": "빙권·고기후",
+   "name_en": "Cryosphere and paleoclimate",
+   "axis": "object",
+   "fields": [
+    "energy-environment"
+   ],
+   "aliases": [
+    "빙권",
+    "빙하",
+    "빙하 코어",
+    "영구동토",
+    "얼음쐐기",
+    "고기후",
+    "cryosphere",
+    "ice core",
+    "paleoclimate"
+   ],
+   "definition": "빙하·빙상·영구동토 같은 지구의 얼음과, 빙하 코어·얼음쐐기에 갇힌 공기·물·동위원소 기록으로 과거 기후와 대기 조성을 복원하는 분야.",
+   "related": [],
+   "status": "active",
+   "merged_into": null,
+   "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다."
+  },
+  {
+   "id": "geomicrobiology",
+   "name_ko": "지구미생물학",
+   "name_en": "Geomicrobiology",
+   "axis": "object",
+   "fields": [
+    "energy-environment",
+    "basic-life"
+   ],
+   "aliases": [
+    "지구미생물",
+    "미생물 광물화",
+    "미생물-광물 상호작용",
+    "geobiology"
+   ],
+   "definition": "미생물의 대사가 암석·광물·퇴적물·물과 반응해 원소 순환과 광물의 형성·용해를 일으키는 과정을 실험과 현장 관측으로 밝히는 분야.",
+   "related": [],
+   "status": "active",
+   "merged_into": null,
+   "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다."
+  },
+  {
+   "id": "atmospheric-chemistry-air-quality",
+   "name_ko": "대기화학·대기질",
+   "name_en": "Atmospheric chemistry and air quality",
+   "axis": "object",
+   "fields": [
+    "energy-environment",
+    "chemistry"
+   ],
+   "aliases": [
+    "대기화학",
+    "대기질",
+    "대기 오염",
+    "대기질 모델링",
+    "오염물질 확산",
+    "온실가스 관측",
+    "atmospheric chemistry",
+    "air quality"
+   ],
+   "definition": "대기 속 미량 기체와 오염물질이 배출되고 화학 반응하며 바람에 실려 퍼지는 과정, 그 결과인 오존·미세먼지 농도와 온실가스 분포를 관측하고 모형으로 예측하는 분야.",
+   "related": [],
+   "status": "active",
+   "merged_into": null,
+   "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다."
+  },
+  {
+   "id": "ecology-biodiversity",
+   "name_ko": "생태·생물다양성",
+   "name_en": "Ecology and biodiversity",
+   "axis": "object",
+   "fields": [
+    "basic-life",
+    "energy-environment"
+   ],
+   "aliases": [
+    "생태학",
+    "생물다양성",
+    "군집 생태",
+    "해양생태",
+    "화학 생태학",
+    "수분매개",
+    "ecology",
+    "biodiversity"
+   ],
+   "definition": "생물의 분포·군집·개체군과, 생물끼리 또는 생물과 환경 사이의 상호작용을 야외 조사·실험·모형으로 밝히는 분야.",
+   "related": [],
+   "status": "active",
+   "merged_into": null,
+   "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다."
+  },
+  {
+   "id": "environmental-contaminants",
+   "name_ko": "환경 오염물질 거동·생태 영향",
+   "name_en": "Environmental contaminant fate and ecological effects",
+   "axis": "object",
+   "fields": [
+    "energy-environment",
+    "chemistry"
+   ],
+   "aliases": [
+    "환경 오염물질",
+    "생태독성",
+    "미량원소 거동",
+    "중금속 오염",
+    "ecotoxicology",
+    "contaminant fate"
+   ],
+   "definition": "중금속·미량원소·유기 오염물 같은 물질이 대기·물·토양·퇴적물에서 이동하고 변하고 쌓이는 과정과, 그 물질이 생물과 생태계에 주는 영향을 재고 평가하는 분야.",
+   "related": [],
+   "status": "active",
+   "merged_into": null,
+   "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다."
+  },
+  {
+   "id": "natural-product-biosynthesis",
+   "name_ko": "천연물 생합성",
+   "name_en": "Natural product biosynthesis",
+   "axis": "object",
+   "fields": [
+    "basic-life",
+    "chemical-bioengineering"
+   ],
+   "aliases": [
+    "생합성 경로",
+    "특수대사물질",
+    "이차대사산물",
+    "specialized metabolites"
+   ],
+   "definition": "생물이 천연물(특수대사물질)을 만드는 유전자·효소·생합성 경로를 밝히고, 그 경로를 다른 생물에 옮기거나 바꿔 천연물을 생산하는 연구.",
+   "related": [],
+   "status": "active",
+   "merged_into": null,
+   "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다. 화학 반응으로 천연물을 만드는 합성 전략은 「천연물 합성」으로 판단한다."
+  },
+  {
+   "id": "glass-amorphous-structure",
+   "name_ko": "비정질·유리 구조",
+   "name_en": "Glass and amorphous structure",
+   "axis": "object",
+   "fields": [
+    "materials",
+    "physics"
+   ],
+   "aliases": [
+    "비정질 고체",
+    "유리 구조",
+    "산화물 유리",
+    "amorphous solids",
+    "glass structure"
+   ],
+   "definition": "원자 배열에 긴 범위의 규칙이 없는 유리·비정질 고체의 원자 연결과 무질서, 압력·조성에 따른 구조 변화와 그 성질의 관계를 밝히는 분야.",
+   "related": [],
+   "status": "active",
+   "merged_into": null,
+   "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다."
   }
  ],
  "changelog": [
@@ -7581,6 +7816,11 @@
    "version": "2.7",
    "date": "2026-11-14",
    "change": "기초생명 대상 축 11개와 지구환경 3개를 더했다(사용자 승인 2026-11-14). 기초생명 태그가 모두 방법·기술 축이어서 KAIST 생명과학과 32곳 가운데 7곳이 맞는 태그를 찾지 못한 사정을 고쳤다. 추가: 세포 운명·분화·발생, 유전자 발현·전사 조절, 3차원 지놈 구조, RNA 생물학·후전사 조절, 단백질 항상성·품질 관리, 노화·수명 조절, 세포소기관·막수송, 면역 신호·면역세포 조절, 대사 신호·항상성 조절, 식물 생리·발달, 유전자·유전체 교정, 동위원소 지구화학·고환경 복원, 해양 탄소순환·생지화학, 물리해양학·해양 관측."
+  },
+  {
+   "version": "2.8",
+   "date": "2026-12-04",
+   "change": "서울대 snu-31–34와 KAIST census-78의 요청 37건을 묶어 대상 축 10개를 더하고 연소·엔진 정의를 넓혔다(사용자 승인 2026-12-04, 권고안 collection-staging/2026-12-04/_main/vocab-proposal-2.8.md). 지구환경과학부 다섯 곳 가운데 네 곳이 태그 1개뿐인 사정을 고쳤다. 추가: 퇴적학·층서학, 화산학·마그마, 광상·광물자원, 빙권·고기후, 지구미생물학, 대기화학·대기질, 생태·생물다양성, 환경 오염물질 거동·생태 영향, 천연물 생합성, 비정질·유리 구조. 연소·엔진은 추진제·에너지 물질의 연소와 추진 장치를 포함한다."
   }
  ]
 }
