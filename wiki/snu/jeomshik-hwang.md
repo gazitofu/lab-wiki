@@ -4,7 +4,7 @@
 
 - 분야: 화학해양학, 해양 탄소순환, 침강입자와 퇴적물의 이동[^dept][^research]
 - 대분야: 에너지·환경·지구, 화학
-- 태그: 해양 탄소순환·생지화학[^home][^research][^dept], 동위원소 지구화학·고환경 복원[^home]
+- 태그: 해양 탄소순환·생지화학[^home][^research][^dept], 퇴적학·층서학[^research][^dept], 동위원소 지구화학·고환경 복원[^research]
 - 홈페이지: <https://jeomshik-hwang.wixsite.com/jeomshik-hwang>
 - 근거와 출처: [C-14 Lab 근거 페이지](jeomshik-hwang-sources.md)
 

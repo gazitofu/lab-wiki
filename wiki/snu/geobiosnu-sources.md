@@ -55,4 +55,4 @@ OpenAlex의 Min Sub Sim(A5039835734, ORCID 0000-0002-3491-9002)은 연구실과 
 
 연구실 메뉴는 Home·Research·People·Publications·Classes·Contact다. Classes는 읽지 않았다. 읽은 연구실 및 학과 자료에는 이 문서에 실을 특허·과제·연구 소식 목록이 없다. People의 Awards는 세 줄이다. Best Lecture Award의 2018·2019·2020년 표기와 2012–2014년 Agouron Geobiology Fellowship은 기간 밖이다. ACS Environmental Au의 2023년 「Rising Stars in Environmental Research」는 학술지의 인물 선정으로 기재됐으며 별도 상의 근거가 확인되지 않아 수상 목록에서 제외했다. 해당 선정을 설명하는 편집자 글과 학술지 기획호 안내는 읽지 않았다.
 
-분야 분류에는 태그 어휘 2.7판(2026-11-14)을 적용했다.
+태그 어휘 2.8판(2026-12-04)을 적용했다. 「지구미생물학」은 미생물의 황 대사에 따른 동위원소 분별과 미생물의 생리에 따른 금속 화합물 환원 연구에 근거한다. 「동위원소 지구화학·고환경 복원」은 퇴적암에 남은 안정 동위원소 기록으로 황·산소·탄소·금속 순환을 복원하는 연구에 근거한다.

@@ -4,7 +4,7 @@
 
 - 분야: 대기화학, 대기오염 모델링, 위성 관측, 화학과 기후의 상호작용, 탄소 순환
 - 대분야: 에너지·환경·지구, 화학
-- 태그: 위성 원격탐사[^sat], 분무·에어로졸[^dept][^pm], 기후·극한 기상[^climate]
+- 태그: 대기화학·대기질[^dept][^pm], 위성 원격탐사[^sat], 분무·에어로졸[^dept][^pm], 기후·극한 기상[^climate]
 - 홈페이지: <http://airchem.snu.ac.kr/acmg/>
 - 근거와 출처: [Atmospheric Chemistry Modeling Group 근거 페이지](airchem-sources.md)
 

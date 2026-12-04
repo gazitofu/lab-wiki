@@ -4,7 +4,7 @@
 
 - 분야: 퇴적학·퇴적암[^faculty]
 - 대분야: 에너지·환경·지구
-- 태그: 동위원소 지구화학·고환경 복원[^isotope]
+- 태그: 퇴적학·층서학[^faculty], 동위원소 지구화학·고환경 복원[^isotope]
 - 홈페이지: <https://sites.google.com/view/sedgeolabsnu>
 - 근거와 출처: [Sedimentary Geology Lab 근거 페이지](sedgeolabsnu-sources.md)
 

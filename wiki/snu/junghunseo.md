@@ -5,7 +5,7 @@
 - 영문 이름: Economic Geology Lab. @ SNU[^home]
 - 분야: 자원지질학, 광상 형성, 광물자원 탐사[^faculty][^home]
 - 대분야: 에너지·환경·지구
-- 태그: 동위원소 지구화학·고환경 복원[^isotope]
+- 태그: 광상·광물자원[^faculty][^home], 화산학·마그마[^home], 동위원소 지구화학·고환경 복원[^isotope]
 - 홈페이지: <https://sites.google.com/view/junghunseo/home>
 - 근거와 출처: [에너지/광물자원연구실 근거 페이지](junghunseo-sources.md)
 

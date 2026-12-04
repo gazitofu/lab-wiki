@@ -5,7 +5,7 @@
 - 영문 이름: Atmospheric Physics Laboratory
 - 분야: 구름·강수의 물리 과정, 기상·기후 모형 개발, 대기 관측과 오염물질 확산 예측[^dept][^research]
 - 대분야: 에너지·환경·지구
-- 태그: 기후·극한 기상[^aerosol]
+- 태그: 기후·극한 기상[^aerosol], 대기화학·대기질[^research][^dept]
 - 홈페이지: <https://kyosunlim02.wixsite.com/apml>
 - 근거와 출처: [Atmospheric Physics Laboratory 근거 페이지](apl-snu-sources.md)
 

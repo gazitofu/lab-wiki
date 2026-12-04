@@ -5,7 +5,7 @@
 - 영문 이름: G2MAT Lab: From Nuclear Spins to Planetary Evolution
 - 분야: 지구·행성 구성 물질의 구조와 성질[^intro][^dept]
 - 대분야: 에너지·환경·지구, 소재
-- 태그: 할라이드 페로브스카이트[^r4]
+- 태그: 비정질·유리 구조[^r1], 화산학·마그마[^r3], 할라이드 페로브스카이트[^r4]
 - 홈페이지: <https://g2mat.snu.ac.kr/>
 - 근거와 출처: [G2MAT Lab 근거 페이지](g2mat-sources.md)
 

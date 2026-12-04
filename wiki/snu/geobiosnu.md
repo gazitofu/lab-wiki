@@ -4,7 +4,7 @@
 
 - 분야: 지구미생물학·동위원소지구화학[^dept]
 - 대분야: 에너지·환경·지구, 기초생명·생물물리
-- 태그: 동위원소 지구화학·고환경 복원[^rocks]
+- 태그: 지구미생물학[^research], 동위원소 지구화학·고환경 복원[^rocks]
 - 홈페이지: <https://sites.google.com/view/geobiosnu/>
 - 근거와 출처: [Geomicrobiology at SNU 근거 페이지](geobiosnu-sources.md)
 

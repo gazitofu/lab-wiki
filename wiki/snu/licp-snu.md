@@ -5,7 +5,7 @@
 - 영문 이름: Laboratory for Ice Core and Paleoclimate (LICP)[^home]
 - 분야: 지구화학, 빙하학, 과거 기후 복원, 도시 대기 관측[^faculty][^research]
 - 대분야: 에너지·환경·지구
-- 태그: 기후·극한 기상[^climate], 동위원소 지구화학·고환경 복원[^isotope], 분무·에어로졸[^aerosol]
+- 태그: 빙권·고기후[^climate][^isotope], 기후·극한 기상[^climate], 대기화학·대기질[^research][^field], 분무·에어로졸[^aerosol]
 - 홈페이지: <https://sites.google.com/view/licp-snu>
 - 근거와 출처: [서울대학교 빙하고기후연구실 근거 페이지](licp-snu-sources.md)
 

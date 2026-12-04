@@ -4,7 +4,7 @@
 
 - 분야: 화산학·지구화학[^faculty]
 - 대분야: 에너지·환경·지구
-- 태그: 동위원소 지구화학·고환경 복원[^faculty]
+- 태그: 화산학·마그마[^faculty], 동위원소 지구화학·고환경 복원[^faculty]
 - 홈페이지: <https://sites.google.com/view/volcanochem/>
 - 근거와 출처: [Volcanology & Volatiles Laboratory 근거 페이지](volcanochem-sources.md)
 
