@@ -83,7 +83,7 @@ Professor 페이지에 따르면 교수는 서울대학교에서 학사 학위(B
 | Kyumin Kim | 석사과정 | March 2026 | rbals0719@snu.ac.kr |  |
 | Sang-Il Park | 석사과정 | March 2026 |  |  |
 | Shinyoung Park | 석사과정 | March 2026 | eddy1217@cau.ac.kr |  |
-| Keonwoo Kim | 학부 연구생 | June 2025 | lawkim@cau.ac.kr | 1 |
+| Keonwoo Kim | 학부생 | June 2025 | lawkim@cau.ac.kr | 1 |
 
 ## 졸업생
 

@@ -84,7 +84,7 @@ Members의 대학원생 구획 11명과 Undergraduate 구획 1명이다. 대학�
 | Gibaek Kim | M.S. and Ph.D. 구획 | 2026S | gibaek.kim@snu.ac.kr |  |
 | Seohun Koo | M.S. and Ph.D. 구획 | 2026S | asonit@snu.ac.kr |  |
 | Seowon Lee | M.S. and Ph.D. 구획 | 2026S | seowon@snu.ac.kr |  |
-| Suyeon Son | 학부 연구생 (KHU) |  |  |  |
+| Suyeon Son | 학부생 (KHU) |  |  |  |
 
 ## 졸업생과 이전 구성원
 

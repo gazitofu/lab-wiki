@@ -92,10 +92,10 @@ pMUT 초음파 센서용 ASIC, 무인 항공기용 두 대역 초음파 영상 S
 | Junbeom PARK | 대학원생 |  |
 | Hyoungjoon KIM | 대학원생 |  |
 | Jinhong AHN | 대학원생 |  |
-| Saeram SON | 학부 연구생 |  |
-| Donguk KIM | 학부 연구생 |  |
-| Dojin KIM | 학부 연구생 |  |
-| Kyumin KIM | 학부 연구생 |  |
+| Saeram SON | 학부생 |  |
+| Donguk KIM | 학부생 |  |
+| Dojin KIM | 학부생 |  |
+| Kyumin KIM | 학부생 |  |
 
 ## 졸업생과 이전 구성원
 

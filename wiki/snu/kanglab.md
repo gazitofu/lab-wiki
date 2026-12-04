@@ -78,21 +78,21 @@ KANG LAB은 생체계측(생물의 상태를 물리량으로 재는 일)을 연�
 
 ## 졸업생과 이전 구성원
 
-구성원 페이지 Alumni의 박사후연구원과 학부 연구생 구획을 옮겼다. 진로와 프로그램은 연구실이 적은 표기다.[^members]
+구성원 페이지 Alumni의 박사후연구원과 학부생 구획을 옮겼다. 진로와 프로그램은 연구실이 적은 표기다.[^members]
 
 | 이름 | 학위·과정 (연도) | 랩이 적은 진로 | 랩이 적은 프로그램 |
 |---|---|---|---|
 | Andrew Choi | 박사후연구원 | Assistant professor of Mechanical engineering in Hanyang University |  |
 | Seokyoung Song | 박사후연구원 | Research professor in Seoul National University Hospital |  |
-| Seoyeong Kim | 학부 연구생 |  | Internship program |
-| Yului Jeong | 학부 연구생 |  | Internship program |
-| Jaeyoung Hwang | 학부 연구생 |  | UROP program |
-| Hojeong Sun | 학부 연구생 |  | UROP program |
-| Geonmoo Lee | 학부 연구생 |  | UROP program |
-| Jinyoung Lee | 학부 연구생 |  | Intership program |
-| Byungkyu Kim | 학부 연구생 |  | Intership program |
-| Jiwoo Eun | 학부 연구생 |  | UROP program |
-| Seunghoon Lee | 학부 연구생 |  | UROP program |
+| Seoyeong Kim | 학부생 |  | Internship program |
+| Yului Jeong | 학부생 |  | Internship program |
+| Jaeyoung Hwang | 학부생 |  | UROP program |
+| Hojeong Sun | 학부생 |  | UROP program |
+| Geonmoo Lee | 학부생 |  | UROP program |
+| Jinyoung Lee | 학부생 |  | Intership program |
+| Byungkyu Kim | 학부생 |  | Intership program |
+| Jiwoo Eun | 학부생 |  | UROP program |
+| Seunghoon Lee | 학부생 |  | UROP program |
 
 ## 최근 5년 논문 목록
 

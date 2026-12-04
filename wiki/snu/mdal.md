@@ -74,7 +74,7 @@ Materials & Device Analysis Lab은 서울대학교 재료공학부 유효빈 부
 
 ## 구성원
 
-2026년 11월 1일 누리집 MEMBERS 기준 대학원생 4명과 학부생 2명이다. 대학원생의 석사·박사·통합과정 구분과 시작 시기, 개인별 연구 주제는 게시되어 있지 않다. 표의 학부 연구생은 원문의 Undergraduate student 표기다.[^members]
+2026년 11월 1일 누리집 MEMBERS 기준 대학원생 4명과 학부생 2명이다. 대학원생의 석사·박사·통합과정 구분과 시작 시기, 개인별 연구 주제는 게시되어 있지 않다. 표의 학부생은 원문의 Undergraduate student 표기다.[^members]
 
 | 이름 | 과정 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|
@@ -82,8 +82,8 @@ Materials & Device Analysis Lab은 서울대학교 재료공학부 유효빈 부
 | Hoyeong Jeong (정호영) | 대학원생 | hoyeongjeong@snu.ac.kr |  |
 | Jaewoo Shim (심재우) | 대학원생 | jshim5411@snu.ac.kr |  |
 | Jinseong Kim (김진성) | 대학원생 | jinseongkim@snu.ac.kr |  |
-| Younghwan Shin (신영환) | 학부 연구생 |  |  |
-| Eunsu Lim (임은수) | 학부 연구생 | limsu2082@snu.ac.kr |  |
+| Younghwan Shin (신영환) | 학부생 |  |  |
+| Eunsu Lim (임은수) | 학부생 | limsu2082@snu.ac.kr |  |
 
 ## 졸업생 진로
 

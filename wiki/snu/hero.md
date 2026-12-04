@@ -88,17 +88,17 @@
 | 김석희 (Seokhee Kim) | 석사과정 (Year 1, Mechanical Engineering) | 2026-03-01 |  |
 | 홍현진 (Hyun Jin Hong) | 석사과정 (Year 1, Mechanical Engineering) |  |  |
 | 권재현 (Jayhyun Kwon) | 석사과정 (Year 1, Mechanical Engineering) | 2026-09-01 |  |
-| 하홍준 (Hongjun Ha) | 학부 연구생 (Year 4, Mechanical Engineering BS-MS/PhD Program) | 2026-09-01 |  |
-| 김충만 (Chungman Kim) | 학부 연구생 (Year 4, Mechanical Engineering) |  |  |
-| 배규석 (Gyuseok Bae) | 학부 연구생 (Year 4, Mechanical Engineering) |  |  |
-| 임태건 (Taegun Lim) | 학부 연구생 (Year 4, Mechanical Engineering) |  |  |
-| 김동현 (Donghyun Kim) | 학부 연구생 (Year 3, Mechanical Engineering, Yonsei University) |  |  |
-| 김재현 (Jaehyun Kim) | 학부 연구생 (Year 2, Mechanical Engineering) |  |  |
-| 김원재 (Wonjae Kim) | 학부 연구생 (Year 4, Mechanical Engineering) |  |  |
-| 임준환 (Junhwan Lim) | 학부 연구생 (Year 2, Mechanical Engineering) |  |  |
-| 최다민 (Damin Choi) | 학부 연구생 (Year 4, Mechanical Engineering, Ehwa Womans University) |  |  |
-| 윤수빈 (Subin Yun) | 학부 연구생 (Year 3, Mechanical Engineering) |  |  |
-| 이수빈 (Subin Lee) | 학부 연구생 (Year 4, Mechanical Engineering) |  |  |
+| 하홍준 (Hongjun Ha) | 학부생 (Year 4, Mechanical Engineering BS-MS/PhD Program) | 2026-09-01 |  |
+| 김충만 (Chungman Kim) | 학부생 (Year 4, Mechanical Engineering) |  |  |
+| 배규석 (Gyuseok Bae) | 학부생 (Year 4, Mechanical Engineering) |  |  |
+| 임태건 (Taegun Lim) | 학부생 (Year 4, Mechanical Engineering) |  |  |
+| 김동현 (Donghyun Kim) | 학부생 (Year 3, Mechanical Engineering, Yonsei University) |  |  |
+| 김재현 (Jaehyun Kim) | 학부생 (Year 2, Mechanical Engineering) |  |  |
+| 김원재 (Wonjae Kim) | 학부생 (Year 4, Mechanical Engineering) |  |  |
+| 임준환 (Junhwan Lim) | 학부생 (Year 2, Mechanical Engineering) |  |  |
+| 최다민 (Damin Choi) | 학부생 (Year 4, Mechanical Engineering, Ehwa Womans University) |  |  |
+| 윤수빈 (Subin Yun) | 학부생 (Year 3, Mechanical Engineering) |  |  |
+| 이수빈 (Subin Lee) | 학부생 (Year 4, Mechanical Engineering) |  |  |
 
 ## 졸업생과 이전 구성원
 

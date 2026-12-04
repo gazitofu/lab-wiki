@@ -110,7 +110,7 @@ DRAM(Dynamic Random-Access Memory, 저장 내용을 유지하려면 주기적으
 
 ## 졸업생과 연수 종료 구성원
 
-교수 누리집의 Alumni 구획에 적힌 박사후연구원, 박사·석사 졸업생, 학부 연구생 기록이다. 한 사람이 여러 과정에 있으면 과정별로 별도 행이다. 기간은 서울대 부임 전인 2020년보다 앞선 시작 연도도 포함한다. 진로와 개인 수상·지원 표시는 누리집 표기다.[^group][^people]
+교수 누리집의 Alumni 구획에 적힌 박사후연구원, 박사·석사 졸업생, 학부생 기록이다. 한 사람이 여러 과정에 있으면 과정별로 별도 행이다. 기간은 서울대 부임 전인 2020년보다 앞선 시작 연도도 포함한다. 진로와 개인 수상·지원 표시는 누리집 표기다.[^group][^people]
 
 | 이름 | 학위·과정 (연도) | 랩이 적은 진로 | 랩이 적은 수상 |
 |---|---|---|---|
@@ -137,9 +137,9 @@ DRAM(Dynamic Random-Access Memory, 저장 내용을 유지하려면 주기적으
 | Inwoo Nam | 석사 (2021-2023) | Samsung (Memory) |  |
 | Jiwon Shin | 석사 (2021-2023) | Georgia Tech PhD |  |
 | Joonghyun Song | 석사 (2021-2023) | FADU |  |
-| Sihyun Lee | 학부 연구생 (2024-2025) | MIT PhD |  |
-| Jiho Yeon | 학부 연구생 (2021-2022) |  |  |
-| Yeonsoo Jeon | 학부 연구생 (2020-2021) | UT Austin PhD |  |
+| Sihyun Lee | 학부생 (2024-2025) | MIT PhD |  |
+| Jiho Yeon | 학부생 (2021-2022) |  |  |
+| Yeonsoo Jeon | 학부생 (2020-2021) | UT Austin PhD |  |
 
 ## 최근 논문 목록
 

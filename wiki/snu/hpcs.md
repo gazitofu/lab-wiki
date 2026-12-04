@@ -105,9 +105,9 @@ Research 페이지와 세부 페이지는 응용 대상으로 데이터 분석·
 | 김남규 (Namkyu Kim) | 박사과정 (MS/PhD) |  |
 | 김나연 (Nayeon Kim) | 박사과정 (MS/PhD) |  |
 | 김해원 (Haewon Kim) | 박사과정 |  |
-| 이도규 (Dogyu Lee) | 학부 연구생 |  |
-| 윤채원 (Chaewon Yun) | 학부 연구생 |  |
-| 조원우 (Wonoo Cho) | 학부 연구생 |  |
+| 이도규 (Dogyu Lee) | 학부생 |  |
+| 윤채원 (Chaewon Yun) | 학부생 |  |
+| 조원우 (Wonoo Cho) | 학부생 |  |
 
 ## 졸업생과 이전 구성원
 

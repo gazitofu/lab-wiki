@@ -104,8 +104,8 @@
 | Dohyun Mah | 석박사통합과정 (ECE) | Mar 2026- |  |
 | Chaeeun Lee | 석박사통합과정 (IPAI) | Mar 2026- |  |
 | Daewon Choi | 석사과정 (IPAI) | Mar 2026- |  |
-| Youngwook Kim | 학부 연구생 (EES/CSE, SNU) | Jul 2026- |  |
-| Yoonchae Choi | 학부 연구생 (ECE, SNU) | Jul 2026- |  |
+| Youngwook Kim | 학부생 (EES/CSE, SNU) | Jul 2026- |  |
+| Yoonchae Choi | 학부생 (ECE, SNU) | Jul 2026- |  |
 
 ## 졸업생과 이전 구성원
 

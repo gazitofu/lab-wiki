@@ -65,15 +65,15 @@
 
 ## 구성원
 
-2026년 11월 2일 Group 페이지에 게시된 명단은 대학원생(GS) 11명과 학부 연구생(UG) 4명이다.[^group] "대표 논문 참여"는 위 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
+2026년 11월 2일 Group 페이지에 게시된 명단은 대학원생(GS) 11명과 학부생(UG) 4명이다.[^group] "대표 논문 참여"는 위 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
 
 | 이름 | 과정 | 대표 논문 참여 |
 |---|---|---|
 | 김현수 (Hyeonsu Kim) | 대학원생 (GS) |  |
 | 민경환 (Kyunghwan Min) | 대학원생 (GS) |  |
 | 배성률 (Sungryul Bae) | 대학원생 (GS) | 3 |
-| 백성영 (Sungyoung Baik) | 학부 연구생 (UG) |  |
-| 여현구 (Hyungu Yeo) | 학부 연구생 (UG) |  |
+| 백성영 (Sungyoung Baik) | 학부생 (UG) |  |
+| 여현구 (Hyungu Yeo) | 학부생 (UG) |  |
 | 이수민 (Sumin Lee) | 대학원생 (GS) |  |
 | 이준환 (Junhwan Lee) | 대학원생 (GS) |  |
 | 임현영 (Hyunyoung Lim) | 대학원생 (GS) |  |
@@ -81,8 +81,8 @@
 | 전선규 (Seonkyu Jun) | 대학원생 (GS) |  |
 | 정명수 (Myeongsu Jeong) | 대학원생 (GS) | 2 |
 | 정윤재 (Youn Jae Jeong) | 대학원생 (GS) |  |
-| 정지원 (Jiwon Jung) | 학부 연구생 (UG) |  |
-| 최은경 (Eunkyeong Choi) | 학부 연구생 (UG) |  |
+| 정지원 (Jiwon Jung) | 학부생 (UG) |  |
+| 최은경 (Eunkyeong Choi) | 학부생 (UG) |  |
 | 현승연 (Seungyeon Hyun) | 대학원생 (GS) | 1 |
 
 ## 졸업생과 이전 구성원

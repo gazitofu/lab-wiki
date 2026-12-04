@@ -54,7 +54,7 @@ Cellular Nanointerface 논문은 연구실이 Small Structures (2025)로 적고 
 
 현재 구성원은 PI를 제외한 12명이다. MS/PhD program 7명, MS program 2명, BS/MS/PhD program 1명, BS/MS program 1명, 학부·학부 졸업 후 연구생 구획 1명이다. 앞의 두 과정은 석박사통합과정과 석사과정으로 옮겼으며, BS로 시작하는 두 과정은 영문을 그대로 남겼다. 학사학위 옆 연도는 대학원 입학 연도로 바꾸지 않았다. 시작 칸은 HOME의 첫 합류 소식으로 채웠고 인턴·학부 연구 참여를 포함한다.
 
-Alumni는 박사후연구원 2명과 학부 연구생 9명, 총 11명이다. 학부 연구생 프로그램은 별도 칸에 두었다. 대표 논문 참여는 Daeeun Shin·Jimin Park·Jihye Ahn이 2번, Geunwoo Shin이 3번, Hyunju Ham이 4번이다. 원문에서 A Choi로 적은 사람과 전체 저자 Angela Haeun Choi를 Andrew Choi와 같다고 정하지 않았다.
+Alumni는 박사후연구원 2명과 학부생 9명, 총 11명이다. 학부생 프로그램은 별도 칸에 두었다. 대표 논문 참여는 Daeeun Shin·Jimin Park·Jihye Ahn이 2번, Geunwoo Shin이 3번, Hyunju Ham이 4번이다. 원문에서 A Choi로 적은 사람과 전체 저자 Angela Haeun Choi를 Andrew Choi와 같다고 정하지 않았다.
 
 ### 논문 목록과 의생명 수록 범위
 

@@ -75,12 +75,12 @@
 | 설윤제 (YunJe Seol) | 석사과정 |  |
 | 조원준 (Wonjun Cho) | 석사과정 |  |
 | 정석준 (Sukjoon Chung) | 석사과정 |  |
-| 오대룡 (Daeryong Oh) | 학부 연구생 |  |
-| 김인창 (Inchang Kim) | 학부 연구생 |  |
-| 김진서 (Jinseo Kim) | 학부 연구생 |  |
-| 오윤주 (Yunjoo Oh) | 학부 연구생 |  |
-| 유영욱 (Youngwook Yu) | 학부 연구생 |  |
-| 안태욱 (Taewook An) | 학부 연구생 |  |
+| 오대룡 (Daeryong Oh) | 학부생 |  |
+| 김인창 (Inchang Kim) | 학부생 |  |
+| 김진서 (Jinseo Kim) | 학부생 |  |
+| 오윤주 (Yunjoo Oh) | 학부생 |  |
+| 유영욱 (Youngwook Yu) | 학부생 |  |
+| 안태욱 (Taewook An) | 학부생 |  |
 
 ## 졸업생과 이전 구성원
 

@@ -86,9 +86,9 @@
 | Donghan Jung | 석사과정 | Quantum Optics, Optical Solitons, Scanning Electron Microscopy | ggullamul@snu.ac.kr |  |
 | Sukjun Lee | 석사과정 | Optical Neural Network | kevin7598@snu.ac.kr |  |
 | Daejin Kim | 석사과정 | Optical Phased Array, Laser Ablation | daejin3506@snu.ac.kr |  |
-| Heechang Kim | 학부 연구생 | Metasurface Optimization | heechang.kim@snu.ac.kr |  |
-| Chanyong Jeong | 학부 연구생 | Optical Neural Network | cyjeong@snu.ac.kr |  |
-| Seunghyun Yeo | 학부 연구생 | Optical Neural Network, Me tasurface | shyeo0517@snu.ac.kr |  |
+| Heechang Kim | 학부생 | Metasurface Optimization | heechang.kim@snu.ac.kr |  |
+| Chanyong Jeong | 학부생 | Optical Neural Network | cyjeong@snu.ac.kr |  |
+| Seunghyun Yeo | 학부생 | Optical Neural Network, Me tasurface | shyeo0517@snu.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 

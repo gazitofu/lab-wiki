@@ -63,7 +63,7 @@ PNEL은 전자 소자(전자 기기 안에서 특정한 기능을 수행하는 �
 
 ## 구성원
 
-2026년 10월 31일 관측한 명단의 교수 외 45명이다. 연구교수 2명, 박사후연구원 8명, 석박사통합과정 20명, 박사과정 3명, 석사과정 6명, 학부 연구생 4명, Visiting Researchers 구획 2명이다. 과정과 연구 주제는 게시 표기다. 대표 논문 참여는 명단의 영문 이름과 논문 저자의 전체 이름이 완전히 같은 경우에 표시했다.[^researchers][^phd][^ms][^undergraduate][^visiting]
+2026년 10월 31일 관측한 명단의 교수 외 45명이다. 연구교수 2명, 박사후연구원 8명, 석박사통합과정 20명, 박사과정 3명, 석사과정 6명, 학부생 4명, Visiting Researchers 구획 2명이다. 과정과 연구 주제는 게시 표기다. 대표 논문 참여는 명단의 영문 이름과 논문 저자의 전체 이름이 완전히 같은 경우에 표시했다.[^researchers][^phd][^ms][^undergraduate][^visiting]
 
 | 이름 | 과정 | 연구 주제 | 대표 논문 참여 |
 |---|---|---|---|
@@ -106,10 +106,10 @@ PNEL은 전자 소자(전자 기기 안에서 특정한 기능을 수행하는 �
 | 홍정인 (Jeongin Hong) | 석사과정 | Stretchable Light-Emitting Devices |  |
 | 최준호 (Junho Choi) | 석사과정 | Colloidal Perovskite nanocrystals / Color Conversion Layer for Display |  |
 | 황민정 (Minjung Hwang) | 석사과정 | Colloidal Perovskite nanocrystals / Color Conversion La |  |
-| 김성준 (Seong-jun Kim) | 학부 연구생 | Colloidal Perovskite Nanocrystal / Color Conversion Layer for Display |  |
-| 김강민 (Kangmin Kim) | 학부 연구생 | Neuromorphic bioelectronics / Organic transistor |  |
-| 김동현 (Donghyun Kim) | 학부 연구생 | Stretchble Light-Emitting Devices |  |
-| 박서정 (Suhjung Park) | 학부 연구생 | Nanocrystal/Stretchable Light-Emitting Devices |  |
+| 김성준 (Seong-jun Kim) | 학부생 | Colloidal Perovskite Nanocrystal / Color Conversion Layer for Display |  |
+| 김강민 (Kangmin Kim) | 학부생 | Neuromorphic bioelectronics / Organic transistor |  |
+| 김동현 (Donghyun Kim) | 학부생 | Stretchble Light-Emitting Devices |  |
+| 박서정 (Suhjung Park) | 학부생 | Nanocrystal/Stretchable Light-Emitting Devices |  |
 | Shihao Liu | Professor at Jilin University | Advancing Thin-film Optoelectronics through Novel Structural Designs: Targeting Performance Gains, Cost Reduction, and New Applications |  |
 | Xinyue xu | 방문 연구원 | SAM-based organic molecules for perovskite LEDs |  |
 

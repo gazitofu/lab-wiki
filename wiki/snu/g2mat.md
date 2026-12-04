@@ -72,7 +72,7 @@ GPa는 기가파스칼로 압력의 단위이며 10억 파스칼이다. 시료�
 
 | 이름 | 과정 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|
-| Ga Yeon Ko | 학부 연구생 | rhrkdus9383@snu.ac.kr |  |
+| Ga Yeon Ko | 학부생 | rhrkdus9383@snu.ac.kr |  |
 | Sehyeong Roh | 대학원생 | knon1230@snu.ac.kr |  |
 | Jihun Lee | 대학원생 | imagebreaker@snu.ac.kr | 1 |
 | Seoyoung Lee | 대학원생 | 2seo0@snu.ac.kr | 2, 6 |

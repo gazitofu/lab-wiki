@@ -68,7 +68,7 @@ HBM 인터페이스의 쓰기 데이터 스트로브(WDQS, 쓰기 데이터의 �
 
 ## 구성원
 
-2026년 10월 25일 랩 MEMBERS 페이지 기준이다. 박사후연구원(Postdoctoral Researcher) 1명, 박사과정(Ph.D.) 6명, 석박사통합과정(Integrated Master's & Ph.D.) 14명, 학부 연구생(Undergraduate Student) 2명이다. 과정 칸은 카드의 과정 표기를 옮긴 것이고, 박사후연구원 신유환의 카드는 소속을 Inter-university Semiconductor Research Center, Seoul National University로 적는다. 시작 칸은 카드의 「YYYY ~ Present」 연도이고, 이메일은 카드에 적힌 학교 이메일이다.[^members] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
+2026년 10월 25일 랩 MEMBERS 페이지 기준이다. 박사후연구원(Postdoctoral Researcher) 1명, 박사과정(Ph.D.) 6명, 석박사통합과정(Integrated Master's & Ph.D.) 14명, 학부생(Undergraduate Student) 2명이다. 과정 칸은 카드의 과정 표기를 옮긴 것이고, 박사후연구원 신유환의 카드는 소속을 Inter-university Semiconductor Research Center, Seoul National University로 적는다. 시작 칸은 카드의 「YYYY ~ Present」 연도이고, 이메일은 카드에 적힌 학교 이메일이다.[^members] "대표 논문 참여"는 위 대표 논문 표의 번호이며, 같은 이름의 저자를 같은 사람으로 보아 표시했다.
 
 | 이름 | 과정 | 시작 | 이메일 | 대표 논문 참여 |
 |---|---|---|---|---|
@@ -93,8 +93,8 @@ HBM 인터페이스의 쓰기 데이터 스트로브(WDQS, 쓰기 데이터의 �
 | 이시진 (Sijin Lee) | 석박사통합과정 | 2026 | sijinlee@snu.ac.kr |  |
 | 이주상 (Joosang Lee) | 석박사통합과정 | 2026 | joosanglee@snu.ac.kr |  |
 | 이서현 (Seohyun Lee) | 석박사통합과정 | 2026 | shlee24@snu.ac.kr |  |
-| 남기현 (Gihyun Nam) | 학부 연구생 | 2026 | nick0418@snu.ac.kr |  |
-| 황정운 (Jungwoon Hwang) | 학부 연구생 | 2026 | hwang5866@snu.ac.kr |  |
+| 남기현 (Gihyun Nam) | 학부생 | 2026 | nick0418@snu.ac.kr |  |
+| 황정운 (Jungwoon Hwang) | 학부생 | 2026 | hwang5866@snu.ac.kr |  |
 
 ## 졸업생과 이전 구성원
 
