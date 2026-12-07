@@ -4,7 +4,7 @@
 
 - 분야: 생명정보학, 시스템 생물학, 장내 미생물 자료 분석, 대사 모형 개발[^faculty][^research]
 - 대분야: 기초생명·생물물리, 컴퓨팅·AI
-- 태그: 바이오정보학·계산생물학[^faculty][^research], 과학·공학 AI[^faculty], 합성생물학·DNA 합성[^faculty]
+- 태그: 바이오정보학·계산생물학[^faculty][^research], 과학·공학 AI[^faculty], 합성생물학·DNA 합성[^faculty], 미생물 군집·마이크로바이옴[^research]
 - 홈페이지: <https://sites.google.com/view/kaist-life-mining-lab/home>
 - 근거와 출처: [라이프 마이닝/디자인 연구실 근거 페이지](life-mining-sources.md)
 

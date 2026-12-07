@@ -5,7 +5,7 @@
 - 영문명: Animal Cell Engineering Lab[^home][^faculty]
 - 분야: 동물세포주 개발, 동물세포 배양 공학, 치료용 단백질 생산[^research][^faculty]
 - 대분야: 화학공정·바이오공학, 기초생명·생물물리
-- 태그: 합성생물학·DNA 합성[^faculty], 단백질 항상성·품질 관리[^research]
+- 태그: 단백질 항상성·품질 관리[^research], 동물세포주 공학[^faculty], 바이오의약품 제조[^research]
 - 홈페이지: <https://sites.google.com/view/kaistacelab>
 - 근거와 출처: [동물세포공학 연구실 근거 페이지](acelab-sources.md)
 

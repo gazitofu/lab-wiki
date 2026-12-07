@@ -5,7 +5,7 @@
 - 영문명: Applied Microbiology and Biotechnology Lab[^faculty]
 - 분야: 미생물 군집 공학, 합성생물학, 분자 기록, 미생물 물질 생산[^home][^research][^faculty]
 - 대분야: 화학공정·바이오공학, 기초생명·생물물리
-- 태그: 합성생물학·DNA 합성[^design], 생태·생물다양성[^community]
+- 태그: 합성생물학·DNA 합성[^design], 생태·생물다양성[^community], 미생물 군집·마이크로바이옴[^faculty]
 - 홈페이지: <https://yimlabkaist.github.io/>
 - 근거와 출처: [응용미생물학 및 생명공학 연구실 근거 페이지](yimlab-sources.md)
 

@@ -5,7 +5,7 @@
 - 영문명: Mammalian Cell Designers' Laboratory[^home][^faculty]
 - 분야: 포유류 생산 세포주 개발, 단백질 분비 경로 공학, 바이오의약품 제조, 실험 자동화[^cell][^auto][^manufacture]
 - 대분야: 화학공정·바이오공학, 기초생명·생물물리
-- 태그: 합성생물학·DNA 합성[^cell], 유전자·유전체 교정[^cell], 단백질 항상성·품질 관리[^cell]
+- 태그: 합성생물학·DNA 합성[^cell], 유전자·유전체 교정[^cell], 단백질 항상성·품질 관리[^cell], 동물세포주 공학[^faculty], 바이오의약품 제조[^manufacture]
 - 홈페이지: <https://mcdlab.kaist.ac.kr/>
 - 근거와 출처: [동물세포 설계 연구실 근거 페이지](mcdlab-sources.md)
 

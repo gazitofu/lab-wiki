@@ -5,7 +5,7 @@
 - 영문명: Yeast Design & Engineering Lab[^home][^faculty]
 - 분야: 효모 합성생물학, 미생물 대사공학, 세포소기관 재설계, 유전자 발현 조절[^research][^faculty][^home]
 - 대분야: 화학공정·바이오공학, 기초생명·생물물리
-- 태그: 합성생물학·DNA 합성[^research][^faculty], 세포소기관·막수송[^faculty], 유전자 발현·전사 조절[^research], 유전자·유전체 교정[^home-tools], 천연물 생합성[^research]
+- 태그: 합성생물학·DNA 합성[^research][^faculty], 세포소기관·막수송[^faculty], 유전자 발현·전사 조절[^research], 유전자·유전체 교정[^home-tools], 천연물 생합성[^research], 대사공학·대사 경로 설계[^research][^faculty]
 - 홈페이지: <https://sites.google.com/view/jy-lab/>
 - 근거와 출처: [효모 설계·공학 연구실 근거 페이지](jy-lab-sources.md)
 

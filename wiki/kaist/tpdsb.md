@@ -4,7 +4,7 @@
 
 - 분야: 계산 단백질 설계, 항체 설계, 구조생물학[^research][^department]
 - 대분야: 기초생명·생물물리, 화학공정·바이오공학
-- 태그: 단백질공학·효소공학[^research][^department], 구조생물학[^research][^department]
+- 태그: 단백질공학·효소공학[^research][^department], 구조생물학[^research][^department], 치료용 항체·단백질[^research]
 - 홈페이지: <https://sites.google.com/view/tpdsb/home>
 - 근거와 출처: [치료용 단백질 설계 및 구조생물학 연구실 근거 페이지](tpdsb-sources.md)
 

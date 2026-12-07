@@ -5,7 +5,7 @@
 - 영문명: Retrobiosynthesis & Synthetic Biology Laboratory[^home]
 - 분야: 미생물 세포공장, 역생합성, 합성생물학, 시스템생물학, 단백질 설계[^faculty][^home]
 - 대분야: 화학공정·바이오공학, 기초생명·생물물리
-- 태그: 합성생물학·DNA 합성[^home][^faculty]
+- 태그: 합성생물학·DNA 합성[^home][^faculty], 대사공학·대사 경로 설계[^faculty]
 - 홈페이지: <https://sites.google.com/view/synbioretro/home>
 - 근거와 출처: [역생합성·합성생물학 연구실 근거 페이지](synbioretro-sources.md)
 
