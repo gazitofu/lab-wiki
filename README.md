@@ -11,9 +11,9 @@ KAIST·서울대 연구실을 한 곳에서 찾아보는 위키다. 연구실마
 - 본문의 각주는 문장마다 근거가 된 연구실 누리집, 학과 페이지, 논문 서지를 가리킨다. 각 문서에 딸린 「근거」 페이지에 읽은 자료, 이름·직급 표기 차이, 대표 논문을 고른 이유, 확인한 범위를 적었다.
 - 구성원·졸업생·논문·과제·소식 목록은 연구실이 게시한 내용을 옮긴 것이다. 기준일은 각 문서의 구성원 절과 각주에 있다. 최근 논문 목록은 2021년 이후 논문이다.
 
-## KAIST 연구실 (538곳)
+## KAIST 연구실 (545곳)
 
-### 전기및전자공학부 (73)
+### 전기및전자공학부 (74)
 
 | 연구실 | 교수 | 한 줄 요약 |
 |---|---|---|
@@ -84,6 +84,7 @@ KAIST·서울대 연구실을 한 곳에서 찾아보는 위키다. 연구실마
 | [차세대 디스플레이소자 및 나노융합 연구실 (ADNC, Advanced Display and Nano Convergence Laboratory)](wiki/kaist/adnc.md) | 최경철 교수 (전기및전자공학부·반도체공학대학원) | 옷감과 실에 화면을 만들고, 휘거나 늘어나도 동작하는 발광 소자와 보호막을 개발하며, 그 빛을 신경 자극과 착용형 광치료에 활용하는 연구실이다. |
 | [차세대 에너지변환소자 연구실 (Advanced Devices for Energy Conversion Lab, ADEC)](wiki/kaist/adec.md) | 이정용 교수(KAIST 석좌교수) (전기및전자공학부·반도체시스템공학과·반도체공학대학원·신소재공학과(Joint Professor)) | 빛을 전기로 바꾸는 태양전지·적외선 검출기와 전기로 빛을 내는 발광 소자를 연구하며, 소재와 표면·접합 구조를 설계해 효율·안정성·신축성을 높이는 연구실이다. |
 | [초고속 나노소자 연구실 (HSNL, High Speed Nanoelectronics Lab.)](wiki/kaist/hsnl.md) | 양경훈 교수 (전기및전자공학부·반도체시스템공학과) | 전자가 양자역학 효과로 장벽을 뚫고 지나가는 현상을 쓰는 공명 터널링 다이오드(RTD)로 테라헤르츠 신호원과 고속·저전력 회로를 만들고, 나노 CMOS·화합물 반도체 트랜지스터의 고주파 특성을 재어 모형으로 나타내며, 질화갈륨 고출력 소자와 CMOS 이미지 센서를 연구하는 연구실이다. |
+| [초고주파 및 안테나 연구실 (Microwave and Antenna Laboratory, MALAB)](wiki/kaist/malab.md) | 박성욱 교수(KAIST ICT 석좌교수) | 전파를 원하는 방향으로 보내고 받는 안테나를 만들고, 전파로 통신하거나 멀리 있는 대상을 관측하는 장치와 분석 방법을 연구한다. |
 | [컴퓨터 시스템 및 네트워크 연구실 (Computer System & Network Lab, CSNL)](wiki/kaist/icn.md) | 김동준 교수 | 컴퓨터 구조와 상호연결망(프로세서·메모리·컴퓨터 사이에서 데이터를 나르는 연결망), 하드웨어 보안을 연구하는 연구실이다. |
 | [컴퓨터 시스템 아키텍쳐 연구실 (VIA Research Group, Vertically Integrated Architecture)](wiki/kaist/via.md) | 유민수 교수 | 반도체 집적회로 기술, 컴퓨터 시스템 구조, 응용과 알고리즘을 함께 최적화하는 방식으로 앞으로의 인공지능 시스템을 위한 고성능 컴퓨터 구조를 연구하는 연구실이다. |
 | [테라바이트 인터커넥션 및 패키지 연구실 (TERALAB, Terabyte Interconnection and Package Laboratory)](wiki/kaist/tera.md) | 김정호 교수 | 여러 칩을 한 패키지 안에 쌓고 이어 붙이는 반도체 패키지에서 신호·전원·열이 제대로 전달되도록 설계하는 연구실이다. |
@@ -315,13 +316,51 @@ KAIST·서울대 연구실을 한 곳에서 찾아보는 위키다. 연구실마
 | [전산 소재 설계 및 탐색 연구실 (Computational Materials Design & Discovery Lab, CMDD)](wiki/kaist/cmdd.md) | 서동화 교수 | 계산, AI, 실험을 함께 써서 배터리 소재를 개발하는 신소재공학과 연구실이다. |
 | [차세대 광전나노재료 연구실 (Next-Generation Optoelectronic Nanomaterials Laboratory, NGON Lab)](wiki/kaist/ngonlab.md) | 조힘찬 교수 | 용액으로 만드는 나노미터 크기의 반도체 결정(양자점, 페로브스카이트 나노결정)으로 더 선명한 디스플레이와 새로운 빛 소자를 만드는 연구실이다. |
 
-### 생명화학공학과 (30)
+### 화학과 (32)
+
+| 연구실 | 교수 | 한 줄 요약 |
+|---|---|---|
+| [Baik Laboratory: Computational Molecular Modeling](wiki/kaist/baiklab.md) | 백무현 교수 | 화학반응의 진행 과정을 컴퓨터 계산과 실험으로 밝히고, 그 지식을 바탕으로 촉매와 새로운 반응을 설계하며 전압으로 분자의 반응성을 조절하는 연구실이다. |
+| [Biomimetic Organic Laboratory (BOL)](wiki/kaist/hslee.md) | 이희승 교수 | 접히는 인공 펩타이드의 구조와 서로 모이는 방식을 설계해 입체 분자 구조를 만들고, 분자 인식·분리·촉매에 연결하는 연구실이다. |
+| [Center for Catalytic Hydrocarbon Functionalizations](wiki/kaist/sbchang.md) | 장석복 교수 | 금속 촉매로 분자의 원하는 위치에 새 결합을 만들고, 메탄과 생물 유래 원료를 유용한 화학 원료로 바꾸는 반응을 연구한다. |
+| [Center for Sustainable Molecular Editing](wiki/kaist/ddnpslab.md) | 홍승우 교수 | 분자의 결합과 고리 구조를 바꾸는 합성법을 개발하고, 빛·금속 촉매 반응과 약물 분자의 설계·합성·생체 기능 조절을 함께 연구하는 홍승우 교수의 연구실이다. |
+| [Chemical Dynamics & Nanomaterials Lab](wiki/kaist/cdnl.md) | 김상규 교수 | 빛을 받은 분자의 구조와 결합, 전자가 변하는 순간을 레이저로 관찰하고 계산과 대조해 화학반응의 원리를 밝히며, 같은 측정 방법으로 나노소재의 빛에 대한 반응도 연구한다. |
+| [Electrochemical Materials Design Laboratory (EMDL)](wiki/kaist/emdl.md) | 변혜령 교수 | 전지 안에서 이온이 이동하고 전극에서 반응하는 원리를 밝혀 에너지를 저장하는 소재를 설계하고, 전기로 물질을 바꾸거나 이산화탄소를 포집하는 촉매를 연구한다. |
+| [Functional Inorganic Materials Chemistry Lab (FIMCL)](wiki/kaist/parklab.md) | 박선아 부교수 | 분자와 입자를 조립해 새로운 무기 소재를 만들고, 조립 구조에 따라 전기와 자기적 성질이 어떻게 나타나는지 밝혀 에너지 저장과 전기화학 촉매에 연결하는 연구실이다. |
+| [Hyunwoo Kim Group](wiki/kaist/hwkim-lab.md) | 김현우 교수 | 분자의 입체구조를 선택하는 촉매 반응과 거울상 분자를 구별하는 핵자기공명 분석법을 개발하고, 고속 실험·기계학습으로 합성 조건을 찾는다. |
+| [Ihee Laboratory (Molecular Structural Dynamics Laboratory)](wiki/kaist/iheelab.md) | 이효철 교수 | 화학 반응 도중 분자를 이루는 원자들이 어떻게 움직이는지 관측하고, 그 움직임이 반응 경로와 단백질 기능을 어떻게 결정하는지 연구한다. |
+| [Insung S. Choi's Lab (The CHOI Group)](wiki/kaist/cisgroup.md) | 최인성 교수 | 세포에 합성 재료로 기능을 더하고 신경세포의 배양 환경을 만들며, 분자 구조와 단백질 생산을 다루는 계산 방법을 개발하는 화학 연구실이다. |
+| [Intelligent Chemistry Lab](wiki/kaist/wooyoun.md) | 김우연 교수 | 물리 법칙에 따른 계산과 인공지능을 결합해 화학반응을 예측하고, 약물과 발광 소재가 될 분자를 설계하는 연구실이다. |
+| [Jung Lab](wiki/kaist/ywjunglab.md) | 정용원 교수 | 단백질들이 함께 모여 작동하는 원리를 밝히고, 그 원리로 인공 조립체와 분자 검출·전달 도구를 만드는 연구실이다. |
+| [Laboratory for Bio-inspired Therapeutic Materials](wiki/kaist/sticky.md) | 이해신 교수 | 홍합과 식물에서 착안한 접착 화학으로 물질 표면의 성질을 바꾸고, 의료·화장품용 접착 소재와 약물 전달 소재를 연구하는 연구실이다. |
+| [Laboratory of Catalysis & Stereoselective Chemical Synthesis (CataLeesis Lab)](wiki/kaist/cataleesis.md) | 이윤미 부교수 | 분자 사이에 새 결합을 만드는 촉매를 설계하고, 만들어지는 분자의 연결 위치와 공간 배치를 선택하는 합성 방법을 연구한다. |
+| [Lim Lab (KAIST)](wiki/kaist/miheelimlab.md) | 임미희 교수 · 의과학대학원(겸임) · 생명과학과(겸임) | 금속과 단백질, 생체 분자 사이의 결합·반응을 연구하고, 그 상호작용을 관찰하거나 조절하는 분자와 단백질 도구를 만든다. |
+| [M-design Laboratory](wiki/kaist/m-design-lab.md) | 김형준 교수 | 물질이 맞닿는 곳에서 일어나는 반응을 원자·분자 수준의 계산으로 설명하고, 그 계산 방법과 에너지 소재를 함께 설계한다. |
+| [Molecular Catalysis Lab](wiki/kaist/catalysis.md) | 홍순혁 교수 | 촉매와 분자 구조를 설계해 재활용 가능한 고분자를 만들고, 쓰고 난 플라스틱·고무와 이산화탄소를 부가가치 제품으로 바꾸는 연구실이다. |
+| [Nanocatalyst Research Laboratory](wiki/kaist/small.md) | 송현준 교수 | 나노입자의 모양·조성·표면을 설계하고 반응 중 변화를 관찰해, 빛과 전기로 수소를 만들거나 이산화탄소를 화학 원료로 바꾸는 촉매의 설계 원리를 연구한다. |
+| [QUTI 연구실 (QUTI Lab)](wiki/kaist/quti.md) | 권오훈 교수 | 1000조분의 1초(펨토초) 단위로 아주 짧은 순간에 일어나는 분자와 물질의 변화를 레이저와 초고속 전자현미경으로 찍어 보는 연구실이다. |
+| [Rhee Group (CPRL)](wiki/kaist/singlet.md) | 이영민 교수 | 분자에서 전자와 원자핵의 변화가 물질의 화학적 거동으로 이어지는 과정을 계산하고, 이를 예측할 방법을 개발한다. |
+| [SCALE Lab (Surface science and Catalysis with Atomic Level Engineering)](wiki/kaist/scale.md) | 박정영 KAIST Endowed Chair Professor (화학과·물리학과·KINC) | 물질 표면과 서로 다른 물질이 만나는 경계에서 화학 반응·빛·접촉의 에너지가 어떻게 이동하는지 원자와 분자 수준에서 밝히고, 이를 촉매와 에너지 전환 소자로 연결하는 연구실이다. |
+| [Soft Material Assembly Group](wiki/kaist/yoon.md) | 나노과학기술대학원(겸임) · KAIST Institute for the NanoCentury(겸임) · 윤동기 교수 | 액정과 고분자 등 연성 소재의 분자·입자 배열을 조절해, 빛과 전기에 반응하는 재료와 전자 소재를 연구하는 연구실이다. |
+| [The Baek Group (Organometallics Lab)](wiki/kaist/baeklab2.md) | 백윤정 부교수 · 전기및전자공학부(겸임) | 금속을 둘러싼 분자 구조를 설계해 물질의 반응을 조절하고, 빛과 전자 전달을 이용한 촉매 및 발광 소재를 연구하는 연구실이다. |
+| [The Geneius Lab (DNA/RNA Chemistry for Healthspan)](wiki/kaist/geneius.md) | 전용웅 조교수 | DNA가 손상되고 복구되는 과정을 화학 도구로 연구하고, DNA와 RNA를 바꾸어 생체 기능의 관찰과 단백질 생산 조절에 활용하는 연구실이다. |
+| [The Han Laboratory at KAIST](wiki/kaist/synthesis.md) | 한순규 교수 | 생물이 만드는 복잡한 화합물을 실험실에서 합성하고, 새로운 반응과 구조 변환 방법을 찾아 빛에 반응하는 분자, 생합성 원리, 화학 반응 자료로 연구를 넓히는 연구실이다. |
+| [The Hwang Group (Chemical Upconversion for Renewable Energy Catalysis, CURE)](wiki/kaist/hwanggroup.md) | 황승준 부교수 | 촉매 분자를 만들고 반응 도중의 물질을 관찰해, 구하기 쉬운 작은 분자를 부가가치가 있는 화학 원료로 바꾸는 반응을 설계하는 연구실이다. |
+| [Transition Metal Catalysis & Mechanism](wiki/kaist/tmcm.md) | 박기영 부교수 | 촉매 반응에 참여하는 금속 중심의 구조와 변화를 분광 측정과 계산으로 살펴, 반응이 어떤 단계를 거치고 어떤 생성물을 만드는지 밝히는 연구실이다. |
+| [고분자 재료 화학 연구실 (MMCL)](wiki/kaist/nanopsg.md) | 서명은 교수 | 고분자의 사슬 구조와 배열을 조절해 여러 크기의 구멍을 갖거나 물질을 선택적으로 통과시키는 재료를 연구한다. |
+| [나노텍토닉스 연구실 (Center for Nanotectonics)](wiki/kaist/ntl.md) | 한상우 교수 | 금속 입자의 모양과 표면을 설계해 빛이나 전기가 관여하는 화학 반응을 촉진하고, 물질을 빛으로 감지하는 연구실이다. |
+| [분자생물물리 연구실 (Molecular Biophysics Laboratory)](wiki/kaist/molecular-biophysics.md) | 강진영 교수 | 생명 현상을 일으키는 큰 생체 분자 복합체의 3차원 구조를 극저온 전자현미경으로 밝혀, 분자들이 어떻게 맞물려 일하는지 연구하는 연구실이다. |
+| [분자합성생물학 및 단백질화학 연구실 (Molecular Synthetic Biology Laboratory)](wiki/kaist/msbl.md) | 박희성 교수 | 단백질의 원하는 위치에 화학적 변화를 주거나 새로운 아미노산을 넣는 방법을 개발하고, 단백질의 구조·기능을 밝히며 효소와 약물 후보를 설계하는 연구실이다. |
+| [친환경 광전기 화학 연구실 (Sustainable Photoelectrochemistry Lab, SPEC Lab)](wiki/kaist/spec.md) | 김태규 교수 | 빛과 전기로 물에서 수소를 얻고 이산화탄소를 연료·화학 원료로 바꾸는 재료를 만들며, 빛을 받은 뒤 물질 안에서 전자가 어떻게 움직이는지 X선으로 살피는 연구실이다. |
+
+### 생명화학공학과 (31)
 
 | 연구실 | 교수 | 한 줄 요약 |
 |---|---|---|
 | [Abiotic-Biotic Link Engineering (ABLE) Group](wiki/kaist/jiminparkgroup.md) | 박지민 조교수 | 전기가 오가는 장치와 생물 사이의 접점을 설계하는 연구실이다. |
 | [Autonomous Materials & Devices Laboratory](wiki/kaist/jiheonkim-group.md) | 김지헌 조교수 | 사람의 연구 경험과 자동 실험·자료 학습을 결합해, 탄소 배출을 줄이는 기술에 쓰일 재료와 장치를 개발하는 연구실이다. |
 | [BMNDKAIST](wiki/kaist/bmnd.md) | 김유천 교수 | 약물과 유전 물질이 필요한 곳까지 도달하도록 운반 재료와 전달 장치를 설계하고, 세포 안으로 들어가는 합성 펩타이드와 백신 전달 방법을 연구하는 연구실이다. |
+| [BNA Lab (Biosensor & Nucleic Acid Engineering Laboratory)](wiki/kaist/hgpark.md) | 박현규 교수 | 핵산이 특정 물질을 알아보고 신호를 내도록 설계해 진단 기기를 만든다. |
 | [Catalytic Materials and Process Lab](wiki/kaist/catmat.md) | 이현주 석좌교수 | 촉매 표면의 원자 배열과 조성을 설계해 연료와 화학제품을 만드는 에너지 사용을 줄이고, 연료전지·수전해·이산화탄소 전환·대기 정화에 적용하는 연구실이다. |
 | [EED Lab](wiki/kaist/eedlab.md) | 김희탁 교수 | 전지를 이루는 재료와 내부 경계를 설계해 전기를 저장하고, 수소를 만들거나 연료에서 전기를 얻는 장치의 성능과 수명을 연구한다. |
 | [EGCL](wiki/kaist/egcl.md) | 최민기 교수 | 물질 내부의 구멍과 반응이 일어나는 자리를 설계해, 이산화탄소를 붙잡고 화학 원료를 만들며 폐자원을 다시 쓰는 촉매와 흡착 재료를 연구한다. |
@@ -349,40 +388,6 @@ KAIST·서울대 연구실을 한 곳에서 찾아보는 위키다. 연구실마
 | [융합에너지나노소재 연구실 (Convergence of Energy & Nano Science Laboratory, CENS)](wiki/kaist/cens.md) | 이진우 교수 | 물질의 구조와 표면을 설계해 에너지 전환·저장과 생체 물질 검출에 필요한 촉매·전극·센서 소재를 만드는 연구실이다. |
 | [지능형 연성소재 연구실 (Intelligent Soft Materials Lab., ISML)](wiki/kaist/isml.md) | 김신현 교수 | 부드러운 물질과 미세입자의 구조를 설계해 색을 내고 빛으로 물질을 감지하는 소재, 내용물을 저장하고 내보내는 캡슐을 만드는 연구실이다. |
 | [환경 및 분리기술 연구실 (Molecular Separation Laboratory, Bae Research Group)](wiki/kaist/thebaeresearchgroup.md) | 배태현 교수 | 물질이 지나가는 구멍과 표면의 성질을 설계해 혼합물을 나누고, 이산화탄소 포집·기체 정제·물 정화에 쓰는 소재와 분리 공정을 연구한다. |
-
-### 화학과 (29)
-
-| 연구실 | 교수 | 한 줄 요약 |
-|---|---|---|
-| [Baik Laboratory: Computational Molecular Modeling](wiki/kaist/baiklab.md) | 백무현 교수 | 화학반응의 진행 과정을 컴퓨터 계산과 실험으로 밝히고, 그 지식을 바탕으로 촉매와 새로운 반응을 설계하며 전압으로 분자의 반응성을 조절하는 연구실이다. |
-| [Biomimetic Organic Laboratory (BOL)](wiki/kaist/hslee.md) | 이희승 교수 | 접히는 인공 펩타이드의 구조와 서로 모이는 방식을 설계해 입체 분자 구조를 만들고, 분자 인식·분리·촉매에 연결하는 연구실이다. |
-| [Center for Catalytic Hydrocarbon Functionalizations](wiki/kaist/sbchang.md) | 장석복 교수 | 금속 촉매로 분자의 원하는 위치에 새 결합을 만들고, 메탄과 생물 유래 원료를 유용한 화학 원료로 바꾸는 반응을 연구한다. |
-| [Center for Sustainable Molecular Editing](wiki/kaist/ddnpslab.md) | 홍승우 교수 | 분자의 결합과 고리 구조를 바꾸는 합성법을 개발하고, 빛·금속 촉매 반응과 약물 분자의 설계·합성·생체 기능 조절을 함께 연구하는 홍승우 교수의 연구실이다. |
-| [Chemical Dynamics & Nanomaterials Lab](wiki/kaist/cdnl.md) | 김상규 교수 | 빛을 받은 분자의 구조와 결합, 전자가 변하는 순간을 레이저로 관찰하고 계산과 대조해 화학반응의 원리를 밝히며, 같은 측정 방법으로 나노소재의 빛에 대한 반응도 연구한다. |
-| [Electrochemical Materials Design Laboratory (EMDL)](wiki/kaist/emdl.md) | 변혜령 교수 | 전지 안에서 이온이 이동하고 전극에서 반응하는 원리를 밝혀 에너지를 저장하는 소재를 설계하고, 전기로 물질을 바꾸거나 이산화탄소를 포집하는 촉매를 연구한다. |
-| [Functional Inorganic Materials Chemistry Lab (FIMCL)](wiki/kaist/parklab.md) | 박선아 부교수 | 분자와 입자를 조립해 새로운 무기 소재를 만들고, 조립 구조에 따라 전기와 자기적 성질이 어떻게 나타나는지 밝혀 에너지 저장과 전기화학 촉매에 연결하는 연구실이다. |
-| [Hyunwoo Kim Group](wiki/kaist/hwkim-lab.md) | 김현우 교수 | 분자의 입체구조를 선택하는 촉매 반응과 거울상 분자를 구별하는 핵자기공명 분석법을 개발하고, 고속 실험·기계학습으로 합성 조건을 찾는다. |
-| [Ihee Laboratory (Molecular Structural Dynamics Laboratory)](wiki/kaist/iheelab.md) | 이효철 교수 | 화학 반응 도중 분자를 이루는 원자들이 어떻게 움직이는지 관측하고, 그 움직임이 반응 경로와 단백질 기능을 어떻게 결정하는지 연구한다. |
-| [Insung S. Choi's Lab (The CHOI Group)](wiki/kaist/cisgroup.md) | 최인성 교수 | 세포에 합성 재료로 기능을 더하고 신경세포의 배양 환경을 만들며, 분자 구조와 단백질 생산을 다루는 계산 방법을 개발하는 화학 연구실이다. |
-| [Intelligent Chemistry Lab](wiki/kaist/wooyoun.md) | 김우연 교수 | 물리 법칙에 따른 계산과 인공지능을 결합해 화학반응을 예측하고, 약물과 발광 소재가 될 분자를 설계하는 연구실이다. |
-| [Jung Lab](wiki/kaist/ywjunglab.md) | 정용원 교수 | 단백질들이 함께 모여 작동하는 원리를 밝히고, 그 원리로 인공 조립체와 분자 검출·전달 도구를 만드는 연구실이다. |
-| [Laboratory for Bio-inspired Therapeutic Materials](wiki/kaist/sticky.md) | 이해신 교수 | 홍합과 식물에서 착안한 접착 화학으로 물질 표면의 성질을 바꾸고, 의료·화장품용 접착 소재와 약물 전달 소재를 연구하는 연구실이다. |
-| [Laboratory of Catalysis & Stereoselective Chemical Synthesis (CataLeesis Lab)](wiki/kaist/cataleesis.md) | 이윤미 부교수 | 분자 사이에 새 결합을 만드는 촉매를 설계하고, 만들어지는 분자의 연결 위치와 공간 배치를 선택하는 합성 방법을 연구한다. |
-| [Lim Lab (KAIST)](wiki/kaist/miheelimlab.md) | 임미희 교수 · 의과학대학원(겸임) · 생명과학과(겸임) | 금속과 단백질, 생체 분자 사이의 결합·반응을 연구하고, 그 상호작용을 관찰하거나 조절하는 분자와 단백질 도구를 만든다. |
-| [M-design Laboratory](wiki/kaist/m-design-lab.md) | 김형준 교수 | 물질이 맞닿는 곳에서 일어나는 반응을 원자·분자 수준의 계산으로 설명하고, 그 계산 방법과 에너지 소재를 함께 설계한다. |
-| [Molecular Catalysis Lab](wiki/kaist/catalysis.md) | 홍순혁 교수 | 촉매와 분자 구조를 설계해 재활용 가능한 고분자를 만들고, 쓰고 난 플라스틱·고무와 이산화탄소를 부가가치 제품으로 바꾸는 연구실이다. |
-| [Nanocatalyst Research Laboratory](wiki/kaist/small.md) | 송현준 교수 | 나노입자의 모양·조성·표면을 설계하고 반응 중 변화를 관찰해, 빛과 전기로 수소를 만들거나 이산화탄소를 화학 원료로 바꾸는 촉매의 설계 원리를 연구한다. |
-| [QUTI 연구실 (QUTI Lab)](wiki/kaist/quti.md) | 권오훈 교수 | 1000조분의 1초(펨토초) 단위로 아주 짧은 순간에 일어나는 분자와 물질의 변화를 레이저와 초고속 전자현미경으로 찍어 보는 연구실이다. |
-| [SCALE Lab (Surface science and Catalysis with Atomic Level Engineering)](wiki/kaist/scale.md) | 박정영 KAIST Endowed Chair Professor (화학과·물리학과·KINC) | 물질 표면과 서로 다른 물질이 만나는 경계에서 화학 반응·빛·접촉의 에너지가 어떻게 이동하는지 원자와 분자 수준에서 밝히고, 이를 촉매와 에너지 전환 소자로 연결하는 연구실이다. |
-| [Soft Material Assembly Group](wiki/kaist/yoon.md) | 나노과학기술대학원(겸임) · KAIST Institute for the NanoCentury(겸임) · 윤동기 교수 | 액정과 고분자 등 연성 소재의 분자·입자 배열을 조절해, 빛과 전기에 반응하는 재료와 전자 소재를 연구하는 연구실이다. |
-| [The Baek Group (Organometallics Lab)](wiki/kaist/baeklab2.md) | 백윤정 부교수 · 전기및전자공학부(겸임) | 금속을 둘러싼 분자 구조를 설계해 물질의 반응을 조절하고, 빛과 전자 전달을 이용한 촉매 및 발광 소재를 연구하는 연구실이다. |
-| [The Geneius Lab (DNA/RNA Chemistry for Healthspan)](wiki/kaist/geneius.md) | 전용웅 조교수 | DNA가 손상되고 복구되는 과정을 화학 도구로 연구하고, DNA와 RNA를 바꾸어 생체 기능의 관찰과 단백질 생산 조절에 활용하는 연구실이다. |
-| [The Han Laboratory at KAIST](wiki/kaist/synthesis.md) | 한순규 교수 | 생물이 만드는 복잡한 화합물을 실험실에서 합성하고, 새로운 반응과 구조 변환 방법을 찾아 빛에 반응하는 분자, 생합성 원리, 화학 반응 자료로 연구를 넓히는 연구실이다. |
-| [The Hwang Group (Chemical Upconversion for Renewable Energy Catalysis, CURE)](wiki/kaist/hwanggroup.md) | 황승준 부교수 | 촉매 분자를 만들고 반응 도중의 물질을 관찰해, 구하기 쉬운 작은 분자를 부가가치가 있는 화학 원료로 바꾸는 반응을 설계하는 연구실이다. |
-| [Transition Metal Catalysis & Mechanism](wiki/kaist/tmcm.md) | 박기영 부교수 | 촉매 반응에 참여하는 금속 중심의 구조와 변화를 분광 측정과 계산으로 살펴, 반응이 어떤 단계를 거치고 어떤 생성물을 만드는지 밝히는 연구실이다. |
-| [분자생물물리 연구실 (Molecular Biophysics Laboratory)](wiki/kaist/molecular-biophysics.md) | 강진영 교수 | 생명 현상을 일으키는 큰 생체 분자 복합체의 3차원 구조를 극저온 전자현미경으로 밝혀, 분자들이 어떻게 맞물려 일하는지 연구하는 연구실이다. |
-| [분자합성생물학 및 단백질화학 연구실 (Molecular Synthetic Biology Laboratory)](wiki/kaist/msbl.md) | 박희성 교수 | 단백질의 원하는 위치에 화학적 변화를 주거나 새로운 아미노산을 넣는 방법을 개발하고, 단백질의 구조·기능을 밝히며 효소와 약물 후보를 설계하는 연구실이다. |
-| [친환경 광전기 화학 연구실 (Sustainable Photoelectrochemistry Lab, SPEC Lab)](wiki/kaist/spec.md) | 김태규 교수 | 빛과 전기로 물에서 수소를 얻고 이산화탄소를 연료·화학 원료로 바꾸는 재료를 만들며, 빛을 받은 뒤 물질 안에서 전자가 어떻게 움직이는지 X선으로 살피는 연구실이다. |
 
 ### 건설및환경공학과 (22)
 
@@ -437,7 +442,7 @@ KAIST·서울대 연구실을 한 곳에서 찾아보는 위키다. 연구실마
 | [항공우주시스템 및 제어 연구실 (Aerospace Systems and Control Lab., ASCL)](wiki/kaist/ascl.md) | 방효충 교수 | 무인비행체와 인공위성 같은 항공우주 시스템이 갈 길을 정하고(유도), 자기 위치와 자세를 알아내며(항법), 정한 대로 움직이게 하는(제어) 방법을 연구하는 항공우주공학과 연구실로, 고정익·헬리콥터·멀티로터 무인기를 운용·실험하고 큐브위성 제작·운용 경험을 바탕으로 인공위성을 연구하며 기계학습과 인공지능도 접목한다. |
 | [항공우주통신 및 응용지능 연구실 (Aerospace Communications and Applied Intelligence Lab, ACAI)](wiki/kaist/acai.md) | 최지환 교수 | 통신 기술과 기계학습·딥러닝을 항공우주공학에 적용하는 연구실로, 5G·6G 위성통신망의 구조와 알고리즘을 설계하고 위성·항공 영상 자료를 분석한다. |
 
-### 바이오및뇌공학과 (19)
+### 바이오및뇌공학과 (20)
 
 | 연구실 | 교수 | 한 줄 요약 |
 |---|---|---|
@@ -450,6 +455,7 @@ KAIST·서울대 연구실을 한 곳에서 찾아보는 위키다. 연구실마
 | [바이오정보시스템 연구실 (Bio-Information System Laboratory, BISL)](wiki/kaist/biosoft.md) | 이도헌 교수 | 유전체·단백질·약물 반응 같은 대규모 생물 데이터를 인공지능과 생물학적 네트워크 분석으로 다뤄 신약 개발 문제를 푸는 바이오및뇌공학과 연구실이다. |
 | [바이오포토닉스 연구실 (KAIST Biophotonics Laboratory)](wiki/kaist/biophotonics.md) | 정기훈 교수 | 빛을 다루는 아주 작은 광학 소자를 만들어 의료에 쓰는 연구실이다. |
 | [상호작용형 바이오 인터페이스 연구실 (Interactive Bio-Interface Lab, IBI Lab)](wiki/kaist/haresearchgroup.md) | 하경호 교수 | 피부를 통해 사람의 몸을 전자·기계 시스템과 잇는 바이오 인터페이스를 만드는 연구실이다. |
+| [시스템생물학 및 바이오영감공학 연구실](wiki/kaist/sbie.md) | 조광현 교수 | 세포와 뇌의 연결망을 컴퓨터로 표현해 생물의 상태가 바뀌는 원리를 연구하고, 원하는 상태로 변화를 유도할 계산 방법과 생명 원리를 응용한 전자회로를 개발한다. |
 | [신경공학연구실 (Neural Engineering Laboratory)](wiki/kaist/neuros.md) | 남윤기 교수 | 살아 있는 신경세포를 칩 위에서 키워 신경망 모형을 만들고, 그 신경망의 신호를 미세전극 배열로 재며 빛과 열로 조절하는 공학 플랫폼을 연구하는 바이오및뇌공학과 연구실이다. |
 | [신경기술 및 뇌매핑 연구실 (Neurotechnique and Brain Mapping Lab)](wiki/kaist/ygparklab.md) | 박영균 교수 | 온전한 생체 조직의 개별 세포에서 여러 종류의 정보를 뽑아내는 도구를 만들고, 그 도구로 신경망을 밝혀 뇌 기능을 이해하며 뇌 질환을 고칠 방법을 찾는 바이오및뇌공학과 연구실이다. |
 | [오믹스 연구실 (OMICS Laboratory for Computational Biology and Medicine)](wiki/kaist/omics.md) | 최정균 교수 | 유전체·후성유전체·전사체처럼 유전체 전체 규모로 얻는 대규모 생물 자료(오믹스)를 계산과 기계학습으로 분석하는 바이오및뇌공학과 연구실이다. |
@@ -688,6 +694,12 @@ KAIST·서울대 연구실을 한 곳에서 찾아보는 위키다. 연구실마
 | 연구실 | 교수 | 한 줄 요약 |
 |---|---|---|
 | [메타노믹스 연구실 (Metanomics Lab)](wiki/kaist/metanomics.md) | 정승원 교수 | 경매와 입찰, 투표 같은 규칙이 사람들의 행동을 어떻게 바꾸는지 경제학으로 따지고, 더 나은 규칙을 설계하는 연구실이다. |
+
+### 데이터사이언스대학원 (1)
+
+| 연구실 | 교수 | 한 줄 요약 |
+|---|---|---|
+| [재활인공지능연구실 (Assistive AI Lab)](wiki/kaist/aailab.md) | 가현욱 교수 (데이터사이언스대학원·AI대학 AX학과(겸임)) | 사람마다 다른 감각과 움직임, 의사소통 방식에 맞춰 디지털 정보를 읽고 표현하고 이용할 수 있도록 인공지능 기반 보조 기기와 시스템을 연구한다. |
 
 ### 디지털인문사회과학부 (1)
 
