@@ -1,6 +1,6 @@
 {
- "version": "2.8",
- "updated": "2026-12-04",
+ "version": "2.9",
+ "updated": "2026-12-07",
  "fields": [
   {
    "id": "math-statistics",
@@ -3390,16 +3390,21 @@
    "axis": "method",
    "fields": [
     "computing-ai",
-    "materials"
+    "materials",
+    "chemical-bioengineering"
    ],
    "aliases": [
     "자율 실험실",
     "self-driving lab",
     "자율 실험",
     "베이지안 최적화",
-    "Bayesian optimization"
+    "Bayesian optimization",
+    "생물 실험 자동화",
+    "실험 자동화",
+    "laboratory automation",
+    "biological laboratory automation"
    ],
-   "definition": "인공지능이 다음 실험 조건을 고르고 장비가 실험을 이어 가며 소재·화학 조건을 찾는 방식.",
+   "definition": "인공지능이 다음 실험 조건을 고르고 장비가 실험을 이어 가며 소재·화학·생물 실험의 조건을 찾는 방식. 세포 배양·선별·분석 장비를 이어 붙여 사람 개입 없이 돌리는 실험 시스템도 포함한다.",
    "related": [],
    "status": "active",
    "merged_into": null,
@@ -7733,6 +7738,250 @@
    "status": "active",
    "merged_into": null,
    "note": "plan §3 범위: 자연과학의 원리·정량 측정 또는 공학적 방법·소재·소자·시스템 개발이 연구의 핵심인 경우에만 부여한다."
+  },
+  {
+   "id": "metabolic-engineering",
+   "name_ko": "대사공학·대사 경로 설계",
+   "name_en": "Metabolic engineering and pathway design",
+   "axis": "method",
+   "fields": [
+    "chemical-bioengineering",
+    "basic-life"
+   ],
+   "aliases": [
+    "대사공학",
+    "대사 공학",
+    "대사 경로 설계",
+    "역생합성",
+    "경로 설계",
+    "metabolic engineering",
+    "pathway design",
+    "retrobiosynthesis",
+    "retrosynthetic pathway design"
+   ],
+   "definition": "세포 안의 효소 반응 경로를 바꾸거나 새로 이어 원하는 물질을 만들게 하는 분야. 만들 물질에서 거꾸로 필요한 반응을 찾는 역생합성 설계와, 생산 균주의 경로·수율 개량을 포함한다.",
+   "related": [
+    "synthetic-biology",
+    "natural-product-biosynthesis",
+    "bioinformatics"
+   ],
+   "status": "active",
+   "merged_into": null,
+   "note": "경로와 균주를 바꿔 물질 생산을 목표로 하는 연구에 단다. 생물 부품·회로 설계 일반과 DNA 합성 기술은 합성생물학·DNA 합성. 대사 신호가 세포 기능을 조절하는 원리는 대사 신호·항상성 조절. 화학 반응으로 천연물을 만드는 전략은 천연물 합성."
+  },
+  {
+   "id": "mammalian-cell-line-engineering",
+   "name_ko": "동물세포주 공학",
+   "name_en": "Mammalian cell line engineering",
+   "axis": "object",
+   "fields": [
+    "chemical-bioengineering"
+   ],
+   "aliases": [
+    "동물세포주 공학",
+    "세포주 개발",
+    "생산 세포주",
+    "CHO 세포",
+    "CHO 세포주",
+    "동물세포 배양 공학",
+    "mammalian cell line engineering",
+    "cell line development",
+    "CHO cells",
+    "recombinant CHO"
+   ],
+   "definition": "의약품을 생산하는 포유류 세포주를 만들고, 그 발현·분비·생존과 배양 중 성능을 유전적으로 조절하는 분야.",
+   "related": [
+    "biopharmaceutical-manufacturing",
+    "genome-editing",
+    "synthetic-biology"
+   ],
+   "status": "active",
+   "merged_into": null,
+   "note": "생산용 세포주 자체의 개발·개량에 단다. 유전체 교정 도구 개발은 유전자·유전체 교정, 공정과 규모 확장은 바이오의약품 제조."
+  },
+  {
+   "id": "biopharmaceutical-manufacturing",
+   "name_ko": "바이오의약품 제조",
+   "name_en": "Biopharmaceutical manufacturing",
+   "axis": "application",
+   "fields": [
+    "chemical-bioengineering"
+   ],
+   "aliases": [
+    "바이오의약품 제조",
+    "바이오의약품 생산",
+    "세포 배양 공정",
+    "상류 공정",
+    "하류 공정",
+    "생물의약품 제조",
+    "biopharmaceutical manufacturing",
+    "bioprocess",
+    "cell culture process",
+    "upstream processing",
+    "downstream processing"
+   ],
+   "definition": "항체·단백질 의약품을 세포 배양으로 생산하는 공정과, 생산량·가공 품질·불순물을 함께 관리하며 규모를 키우는 분야.",
+   "related": [
+    "mammalian-cell-line-engineering",
+    "therapeutic-antibody-protein"
+   ],
+   "status": "active",
+   "merged_into": null,
+   "note": "공정과 품질·규모에 단다. 분자 자체의 설계는 단백질공학·효소공학이나 치료용 항체·단백질, 세포주 개발은 동물세포주 공학."
+  },
+  {
+   "id": "therapeutic-antibody-protein",
+   "name_ko": "치료용 항체·단백질",
+   "name_en": "Therapeutic antibodies and proteins",
+   "axis": "object",
+   "fields": [
+    "basic-life",
+    "chemical-bioengineering"
+   ],
+   "aliases": [
+    "치료용 항체",
+    "치료용 단백질",
+    "항체 발굴",
+    "항체 선별",
+    "항체 공학",
+    "단일 도메인 항체",
+    "therapeutic antibody",
+    "therapeutic protein",
+    "antibody discovery",
+    "antibody screening",
+    "antibody engineering"
+   ],
+   "definition": "치료에 쓸 항체와 단백질 후보를 찾아내고 선별하고 설계하는 분야. 표면 표시 선별, 단일 세포에서 짝을 보존한 발굴, 표적 결합과 안정성을 높이는 설계를 포함한다.",
+   "related": [
+    "protein-engineering",
+    "structural-biology",
+    "biopharmaceutical-manufacturing"
+   ],
+   "status": "active",
+   "merged_into": null,
+   "note": "치료 목적의 항체·단백질 후보를 대상으로 하는 연구에 단다. 서열·구조를 바꾸는 일반 설계 방법은 단백질공학·효소공학, 생산 공정은 바이오의약품 제조."
+  },
+  {
+   "id": "microbial-community-microbiome",
+   "name_ko": "미생물 군집·마이크로바이옴",
+   "name_en": "Microbial communities and microbiome",
+   "axis": "object",
+   "fields": [
+    "basic-life",
+    "chemical-bioengineering"
+   ],
+   "aliases": [
+    "마이크로바이옴",
+    "미생물 군집",
+    "미생물 군집 공학",
+    "장내 미생물",
+    "공생 미생물",
+    "microbiome",
+    "microbial community",
+    "microbial consortium",
+    "gut microbiota"
+   ],
+   "definition": "여러 미생물이 함께 이루는 군집의 구성·기능과 숙주에 사는 미생물 집단(마이크로바이옴)을 밝히고, 그 군집을 설계·조절하는 분야.",
+   "related": [
+    "ecology-biodiversity",
+    "bioinformatics",
+    "geomicrobiology"
+   ],
+   "status": "active",
+   "merged_into": null,
+   "note": "여러 종이 이루는 군집을 대상으로 할 때 단다. 단일 균주의 경로 개량은 대사공학·대사 경로 설계, 암석·퇴적물과 반응하는 미생물 대사는 지구미생물학, 생물 분포·상호작용 일반은 생태·생물다양성."
+  },
+  {
+   "id": "atmospheric-dynamics-circulation",
+   "name_ko": "대기역학·대규모 대기 순환",
+   "name_en": "Atmospheric dynamics and large-scale circulation",
+   "axis": "object",
+   "fields": [
+    "energy-environment",
+    "physics"
+   ],
+   "aliases": [
+    "대기역학",
+    "대기 역학",
+    "대규모 대기 순환",
+    "해들리 순환",
+    "제트기류",
+    "원격상관",
+    "성층권-대류권 결합",
+    "atmospheric dynamics",
+    "large-scale circulation",
+    "Hadley circulation",
+    "jet stream",
+    "teleconnection"
+   ],
+   "definition": "해들리 순환과 중위도 제트 같은 대규모 대기 흐름이 생기고 변하는 원리, 멀리 떨어진 지역과 대기층 사이에 영향이 전달되는 과정을 역학과 모형으로 밝히는 분야.",
+   "related": [
+    "weather-climate-prediction"
+   ],
+   "status": "active",
+   "merged_into": null,
+   "note": "흐름이 생기는 역학 원리에 단다. 기후 변화의 원인·영향과 극한 현상은 기후·극한 기상, 예측의 한계와 개선은 기상·기후 예측·예측 가능성."
+  },
+  {
+   "id": "weather-climate-prediction",
+   "name_ko": "기상·기후 예측·예측 가능성",
+   "name_en": "Weather and climate prediction and predictability",
+   "axis": "method",
+   "fields": [
+    "energy-environment"
+   ],
+   "aliases": [
+    "예측 가능성",
+    "수치예보",
+    "앙상블 예보",
+    "계절 예측",
+    "위험기상 예측",
+    "기후 위험 평가",
+    "발전량 예측",
+    "predictability",
+    "numerical weather prediction",
+    "ensemble forecast",
+    "seasonal prediction",
+    "hazardous weather prediction"
+   ],
+   "definition": "날씨와 기후를 얼마나 앞서 맞힐 수 있는지와 예보 모형의 오차가 어디서 오는지를 밝히고 예측을 개선하는 분야. 위험기상의 예측과 기후 위험의 정량 평가, 기상 조건으로 풍력·태양광 발전량을 내다보는 응용도 포함한다.",
+   "related": [
+    "atmospheric-dynamics-circulation",
+    "state-estimation"
+   ],
+   "status": "active",
+   "merged_into": null,
+   "note": "예측 자체와 그 한계를 다루는 연구에 단다. 현상의 원인·영향은 기후·극한 기상, 관측 자료를 모형 초기값에 넣는 방법은 상태 추정·필터링(데이터 동화)."
+  },
+  {
+   "id": "earthquake-fault-mechanics",
+   "name_ko": "지진 발생·단층 역학",
+   "name_en": "Earthquake nucleation and fault mechanics",
+   "axis": "object",
+   "fields": [
+    "energy-environment",
+    "mechanical-robotics"
+   ],
+   "aliases": [
+    "지진 발생",
+    "단층 역학",
+    "지진 핵생성",
+    "단층 마찰",
+    "섭입대 지진",
+    "지진 주기",
+    "earthquake nucleation",
+    "fault mechanics",
+    "fault friction",
+    "subduction zone earthquake"
+   ],
+   "definition": "지진이 시작되는 조건과 단층이 미끄러질 때의 마찰·응력·흔적을 암석 실험과 현장 관측으로 밝히는 분야.",
+   "related": [
+    "volcanology-magmatism",
+    "solid-mechanics"
+   ],
+   "status": "active",
+   "merged_into": null,
+   "note": "지진 발생과 단층 거동에 단다. 마그마 생성·이동과 화산 분화는 화산학·마그마, 구조물의 내진 설계는 구조공학 쪽 태그."
   }
  ],
  "changelog": [
@@ -7821,6 +8070,11 @@
    "version": "2.8",
    "date": "2026-12-04",
    "change": "서울대 snu-31–34와 KAIST census-78의 요청 37건을 묶어 대상 축 10개를 더하고 연소·엔진 정의를 넓혔다(사용자 승인 2026-12-04, 권고안 collection-staging/2026-12-04/_main/vocab-proposal-2.8.md). 지구환경과학부 다섯 곳 가운데 네 곳이 태그 1개뿐인 사정을 고쳤다. 추가: 퇴적학·층서학, 화산학·마그마, 광상·광물자원, 빙권·고기후, 지구미생물학, 대기화학·대기질, 생태·생물다양성, 환경 오염물질 거동·생태 영향, 천연물 생합성, 비정질·유리 구조. 연소·엔진은 추진제·에너지 물질의 연소와 추진 장치를 포함한다."
+  },
+  {
+   "version": "2.9",
+   "date": "2026-12-07",
+   "change": "KAIST census-79와 서울대 snu-35·36의 요청 28건을 묶어 8개를 더하고 자율 실험실 정의를 넓혔다(사용자 승인 2026-12-07 「권고안대로」, 권고안 collection-staging/2026-12-07/_main/vocab-proposal-2.9.md). 어휘 전체에 해당 분야 태그가 0개인 구조적 공백을 이번 판의 추가 기준에 더했다(대사공학·항체·마이크로바이옴·지진). 추가: 대사공학·대사 경로 설계, 동물세포주 공학, 바이오의약품 제조, 치료용 항체·단백질, 미생물 군집·마이크로바이옴, 대기역학·대규모 대기 순환, 기상·기후 예측·예측 가능성, 지진 발생·단층 역학. 자율 실험실·AI 실험 설계는 생물 실험 자동화를 포함하고 대분야에 화학공정·바이오공학을 더했다. 보류 13건(항균제 내성·미세플라스틱·지형동역학·천부 지열은 다음 판 1순위)."
   }
  ]
 }
