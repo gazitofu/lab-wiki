@@ -4,7 +4,7 @@
 
 - 분야: 미생물공학 및 합성생물학[^department]
 - 대분야: 화학공정·바이오공학, 기초생명·생물물리
-- 태그: 합성생물학·DNA 합성[^bio][^gas-design], 단백질공학·효소공학[^enzyme], 유전자 발현·전사 조절[^expression][^stress-signal], 단백질 항상성·품질 관리[^chaperone], 대사 신호·항상성 조절[^stress]
+- 태그: 대사공학·대사 경로 설계[^bio][^gas-design], 합성생물학·DNA 합성[^expression][^gas], 단백질공학·효소공학[^enzyme], 유전자 발현·전사 조절[^expression][^stress-signal], 단백질 항상성·품질 관리[^chaperone], 대사 신호·항상성 조절[^stress]
 - 홈페이지: <http://biomolecule.snu.ac.kr/index2.asp>
 - 근거와 출처: [서울대학교 생물분자공학 연구실 근거 페이지](biomolecule-sources.md)
 

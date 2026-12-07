@@ -5,7 +5,7 @@
 - 영문 이름: Antibody & Protein Engineering Laboratory[^home]
 - 분야: 항체 및 단백질 공학[^cbe]
 - 대분야: 화학공정·바이오공학
-- 태그: 단백질공학·효소공학[^research-fc], 면역 신호·면역세포 조절[^cbe]
+- 태그: 치료용 항체·단백질[^home][^research-discovery], 단백질공학·효소공학[^research-fc], 면역 신호·면역세포 조절[^cbe]
 - 홈페이지: <https://apel.snu.ac.kr>
 - 근거와 출처: [APEL 근거 페이지](apel-sources.md)
 
