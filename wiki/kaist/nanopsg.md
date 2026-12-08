@@ -31,11 +31,11 @@
 
 ### 다공성 고분자와 선택적 이동
 
-연구실은 블록 공중합체의 나노 구조에서 특정 영역을 제거해 서로 이어진 기공(재료 내부에 있는 빈 공간)을 만든다. 서로 다른 크기의 기공을 한 재료에 만드는 방법을 개발하며, 기공을 지나는 물질의 이동이 구멍 크기에 따라 달라지는 원리를 연구한다.[^hierarchy][^transport] 기공 크기와 배열을 조절한 고분자 분리막(성분마다 통과하기 쉬운 정도가 다른 얇은 재료)을 만들고 물질 이동을 제어하는 방법을 연구한다.[^transport] 대표 논문 6은 전지에서 전하(물질이 전기력을 주고받는 성질)를 띤 리튬 이온의 이동을, 대표 논문 7은 기공을 통한 물질의 확산과 그에 따른 형광(물질이 빛을 흡수한 뒤 빛을 내다가 자극이 사라지면 곧 멈추는 현상) 변화를 다뤘다.[^p6][^p7]
+연구실은 블록 공중합체의 나노 구조에서 특정 영역을 제거해 서로 이어진 기공(재료 내부에 있는 빈 공간)을 만든다. 서로 다른 크기의 기공을 한 재료에 만드는 방법을 개발하며, 기공을 지나는 물질의 이동이 구멍 크기에 따라 달라지는 원리를 연구한다.[^hierarchy][^transport] 기공 크기와 배열을 조절한 고분자 분리막(성분마다 통과하기 쉬운 정도가 다른 얇은 재료)을 만들고 물질 이동을 제어하는 방법을 연구한다.[^transport] 대표 논문 6은 전지에서 전하를 띤 리튬 이온의 이동을, 대표 논문 7은 기공을 통한 물질의 확산과 그에 따른 형광(물질이 빛을 흡수한 뒤 빛을 내다가 자극이 사라지면 곧 멈추는 현상) 변화를 다뤘다.[^p6][^p7]
 
 ### 분자 집합체의 비대칭성
 
-연구실은 분자 집합체에서 서로 겹칠 수 없는 거울상 배열 중 한쪽이 우세해지는 과정을 연구한다.[^about][^pi] 전기장은 전하에 전기력이 작용하는 공간의 상태다. 대표 논문 8은 원편광(빛이 진행하는 동안 전기장이 진행 방향을 축으로 회전하는 빛)의 회전 방향이 분자 집합체의 비대칭 방향과 크기에 어떤 영향을 주는지 밝혔다.[^p8]
+연구실은 분자 집합체에서 서로 겹칠 수 없는 거울상 배열 중 한쪽이 우세해지는 과정을 연구한다.[^about][^pi] 전기장은 전하에 전기력이 작용하는 공간의 상태다. 대표 논문 8은 원편광(전기장이 일정한 크기를 유지하며 빛의 진행 방향을 축으로 회전하는 빛)의 회전 방향이 분자 집합체의 비대칭 방향과 크기에 어떤 영향을 주는지 밝혔다.[^p8]
 
 ## 대표 논문
 
@@ -44,11 +44,11 @@ KAIST 재직 시기인 2021–2026년 구간의 연구실 논문 중 서명은 �
 | # | 연도 | 논문 · 학술지 | 쉽게 말하면 | 주요 저자 |
 |---|---|---|---|---|
 | 1 | 2025 | [Covalently constructed multicompartment polymer nanoparticles via architecture-controlled polymerization](https://doi.org/10.1007/s13233-025-00429-z) · Macromolecular Research | 화학적 성질이 다른 부분을 한 입자의 서로 다른 위치에 배치하면 비대칭 입자를 설계할 수 있다. 이 리뷰는 사슬이 뻗는 위치와 배열을 조절하는 중합으로 별 모양 및 병솔 모양 고분자 안에 구획을 만드는 방법과, 이 입자들이 스스로 배열되거나 물질 경계면에서 보이는 거동을 정리했다.[^p1] | 1저자 Yunji Jung, 마지막 저자 Myungeun Seo |
-| 2 | 2025 | [Post-functionalization of polyethers by photoinduced C–H amidation via polar-radical relay](https://doi.org/10.1038/s41467-025-63254-z) · Nature Communications | 빛을 이용해 폴리에터(산소가 양쪽 탄소에 연결되는 결합이 주사슬에서 반복되는 고분자)의 특정 탄소 위치에 질소와의 결합을 도입했다. 사슬이 분해되거나 서로 연결되는 부반응을 억제하면서 원래 재료와 물성이 다른 고분자를 얻었다.[^p2] | 1저자 Seung Beom Baek, 6번째 저자 Myungeun Seo |
+| 2 | 2025 | [Post-functionalization of polyethers by photoinduced C–H amidation via polar-radical relay](https://doi.org/10.1038/s41467-025-63254-z) · Nature Communications | 빛을 이용해 폴리에터(산소가 양쪽 탄소와 단일 결합하고 그 탄소들은 산소와 이중 결합하지 않는 구조가 중심 사슬에 반복되는 고분자)의 특정 탄소 위치에 질소와의 결합을 도입했다. 사슬이 분해되거나 서로 연결되는 부반응을 억제하면서 원래 재료와 물성이 다른 고분자를 얻었다.[^p2] | 1저자 Seung Beom Baek, 6번째 저자 Myungeun Seo |
 | 3 | 2024 | [Polymerization/depolymerization-induced self-assembly under coupled equilibria of polymerization with self-assembly](https://doi.org/10.1021/jacs.4c00612) · Journal of the American Chemical Society | 고분자 사슬이 자라는 중합과 사슬이 구성 단위로 돌아가는 해중합을 온도로 조절했다. 온도를 올렸다 내리는 동안 조립체가 막대에서 구로 바뀌었다가 다시 막대로 돌아가거나, 섬유에서 막대로 바뀌었다가 다시 섬유로 돌아갔다. 액체나 기체가 흐름에 저항하는 정도인 점도도 함께 바뀌었다.[^p3] | 1저자 Jiyun Nam, 마지막 저자 Myungeun Seo |
 | 4 | 2022 | [Bilayer-folded lamellar mesophase induced by random polymer sequence](https://doi.org/10.1038/s41467-022-30122-z) · Nature Communications | 물에 잘 섞이는 부분과 물에 잘 섞이지 않는 부분을 무작위로 배치한 사슬도 물속에서 주기적인 구조로 조립됐다. 두 층이 반복해서 접히는 형태가 관측됐다. 사슬마다 배열이 달라 경계면이 국소적으로 서로 다른 정도로 휘는 것이 접힘에 관여한다고 해석했다.[^p4] | 1저자 Minjoong Shin, 마지막 저자 Myungeun Seo |
 | 5 | 2025 | [Impact-resistant, haze-free, 3D-printable transparent block copolymer resin via photopolymerization-induced microphase separation](https://doi.org/10.1038/s41427-025-00618-3) · NPG Asia Materials | 빛으로 중합을 시작하자 투명한 고분자 속에 고무 성질을 띤 연결 구조가 저절로 생겼다. 이 구조는 재료 내부에서 힘이 퍼지도록 하면서 높은 온도에서도 투명성과 치수 안정성을 유지하는 데 기여했다. 연구진은 이 재료를 직접 잉크 쓰기 방식으로 가공해 원하는 입체 모양을 만들 수 있음을 보였다.[^p5] | 1저자 Suchan Cho, 마지막 저자 Myungeun Seo |
-| 6 | 2025 | [Nanoporous polymeric membranes with tunable 10-nm pore sizes for fast Li+ ion mobility and enhanced cyclability in lithium metal batteries](https://doi.org/10.1016/j.ensm.2025.104364) · Energy storage materials | 이어진 나노미터 크기 통로를 가진 고분자 막을 만들고, 통로 크기와 벽에 고정된 음전하 작용기(분자의 반응이나 성질을 좌우하는 원자 묶음)가 리튬 이온 이동에 미치는 영향을 살폈다. 논문의 전해질 조건에서는 통로 지름이 10나노미터일 때 리튬 이온 전도도가 가장 높았다.[^p6] | 1저자 Taeseok Oh, 마지막 저자 Myungeun Seo |
+| 6 | 2025 | [Nanoporous polymeric membranes with tunable 10-nm pore sizes for fast Li+ ion mobility and enhanced cyclability in lithium metal batteries](https://doi.org/10.1016/j.ensm.2025.104364) · Energy storage materials | 이어진 나노미터 크기 통로를 가진 고분자 막을 만들고, 통로 크기와 벽에 붙어 음전하를 띠는 분자 부위가 리튬 이온 이동에 미치는 영향을 살폈다. 논문의 전해질 조건에서는 통로 지름이 10나노미터일 때 리튬 이온 전도도가 가장 높았다.[^p6] | 1저자 Taeseok Oh, 마지막 저자 Myungeun Seo |
 | 7 | 2023 | [Synthesis of triphenylene-based hierarchically porous monolith with nitroaromatic-sensitive fluorescence](https://doi.org/10.1016/j.polymer.2022.125577) · Polymer | 서로 다른 크기의 기공이 연결된 고분자 덩어리에 빛을 내는 구조를 넣었다. 니트로 방향족 화합물에 노출되자 형광이 약해졌다. 기공이 있는 재료에서 감소가 빠르고 강했던 결과를, 물질이 연결된 기공을 통해 형광을 내는 부분에 접근하기 쉬워진 결과로 해석했다.[^p7] | 1저자 Chinnadurai Satheeshkumar, 마지막 저자 Myungeun Seo |
 | 8 | 2022 | [Circularly polarized light can override and amplify asymmetry in supramolecular helices](https://doi.org/10.1021/jacs.1c11306) · Journal of the American Chemical Society | 회전 방향을 정한 빛으로 분자 집합체의 비대칭을 조절했다. 빛과 분자의 방향성이 일치하면 기존 비대칭이 강해졌다. 두 방향성이 반대이고 분자의 두 거울상 형태의 양 차이가 작은 조건에서는 빛이 집합체의 우세한 방향을 바꿀 수 있었다.[^p8] | 1저자 Jun Su Kang, 마지막 저자 Myungeun Seo |
 

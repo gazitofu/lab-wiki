@@ -28,7 +28,7 @@
 
 ### 대체 의사소통과 촉각 정보
 
-보완대체의사소통(Augmentative and Alternative Communication, AAC)은 의사 표현이나 이해를 돕기 위해 말이나 글을 보완하거나 대신하는 방법이다. GenAAC는 생성형 인공지능(학습한 자료의 특성을 바탕으로 글·그림·소리 등 새 콘텐츠를 만드는 인공지능)으로 상황에 맞는 그림 기호를 만든다. 이미 만든 기호는 다시 사용할 수 있고, 사용자는 필요할 때 다른 그림 생성을 요청할 수 있다.[^p1] RainbowTact는 색을 만져 읽을 수 있도록 촉각 그래픽(그림의 정보를 촉감으로 전달하는 표현)으로 바꾼다. 색이 있는 부분과 무채색 부분을 구별하고 색의 종류와 채도(같은 밝기의 회색을 기준으로 한 색의 강도), 밝기를 서로 다른 무늬로 표현한다.[^p2]
+보완대체의사소통(Augmentative and Alternative Communication, AAC)은 의사 표현이나 이해를 돕기 위해 말이나 글을 보완하거나 대신하는 방법이다. GenAAC는 생성형 인공지능(학습한 자료의 특성을 바탕으로 글·그림·소리 등 새 콘텐츠를 만드는 인공지능)으로 상황에 맞는 그림 기호를 만든다. 이미 만든 기호는 다시 사용할 수 있고, 사용자는 필요할 때 다른 그림 생성을 요청할 수 있다.[^p1] RainbowTact는 색을 만져 읽을 수 있도록 촉각 그래픽(그림의 정보를 촉감으로 전달하는 표현)으로 바꾼다. 색이 있는 부분과 무채색 부분을 구별하고 색의 종류와 채도, 밝기를 서로 다른 무늬로 표현한다.[^p2]
 
 ### 영상 정보의 접근성
 
@@ -46,7 +46,7 @@ NarrAD는 영화 대본의 줄거리와 인물·장소 정보를 바탕으로 �
 |---|---|---|---|---|---|
 | 1 | 2026 | [GenAAC: Generative AI-Based Dynamic AAC Symbol System for Overcoming Limitations of Static Databases](https://doi.org/10.1007/978-3-032-31285-3_61) | Lecture Notes in Computer Science | 미리 정의한 그림 목록의 제약을 줄이기 위해 필요한 기호를 그때그때 생성하는 시스템을 제안했다. 한 번 만든 기호를 다시 써서 일관성을 유지하며 사용자가 다른 그림을 요청할 수 있게 했다. 한국 표준 기호와 비교한 평가에서 그림의 복잡도가 낮았고, 전문가가 평가한 의사소통 적합성이 높았다.[^p1] | 1저자 가현욱 |
 | 2 | 2024 | [RainbowTact: An Automatic Tactile Graphics Translation Technique that Brings the Full Spectrum of Color to the Visually Impaired](https://doi.org/10.1007/978-3-031-62846-7_33) | Springer LNCS/ICCHP 2024 | 색의 종류와 채도, 밝기를 물결과 점의 무늬로 바꿔 색을 손으로 구별하도록 했다. 예비 연구에서 과제 수행 효율이 높아졌고 참가자들이 이 방식을 선호했다. 처음 배우기 쉬운지에 관한 평점은 상대적으로 낮았다.[^p2] | 1저자 가현욱 |
-| 3 | 2025 | [NarrAD: Automatic Generation of Audio Descriptions for Movies with Rich Narrative Context](https://doi.org/10.1109/wacv61041.2025.00050) | IEEE/WACV 2025 | 영화 대본에서 인물과 사건의 맥락을 얻고 설명을 넣을 수 있는 구간마다 전달할 시각 정보를 골라, 대사와 겹치지 않는 화면해설을 만드는 방법을 제안했다. 영상 자료로 평가한 결과, 영상 설명 평가 지표와 대형 언어 모델(많은 글을 학습해 언어를 이해하거나 생성하는 인공지능 모델) 기반 평가 지표 모두에서 기존 방법을 앞섰다.[^p3] | 1저자 Jaehyeong Park, 4번째 저자 가현욱 |
+| 3 | 2025 | [NarrAD: Automatic Generation of Audio Descriptions for Movies with Rich Narrative Context](https://doi.org/10.1109/wacv61041.2025.00050) | IEEE/WACV 2025 | 영화 대본에서 인물과 사건의 맥락을 얻고 설명을 넣을 수 있는 구간마다 전달할 시각 정보를 골라, 대사와 겹치지 않는 화면해설을 만드는 방법을 제안했다. 영상 자료로 평가한 결과, 영상 설명 평가 지표와 대형 언어 모델(언어를 처리하거나 생성하며 학습으로 조정하는 내부 값이 많은 인공지능 모델) 기반 평가 지표 모두에서 기존 방법을 앞섰다.[^p3] | 1저자 Jaehyeong Park, 4번째 저자 가현욱 |
 | 4 | 2026 | [I Can’t Keep Up: Accessibility Barriers in Video-Based Learning for Individuals with Borderline Intellectual Functioning](https://doi.org/10.1145/3772318.3790458) | Proceedings of the 2026 CHI Conference on Human Factors in Computing Systems | 동영상 학습에서 내용이 빠르게 지나가거나 설명이 생략될 때 이용자가 겪는 어려움을 분석했다. 반복해서 보는 방법을 썼지만 기본적인 어려움은 남았고, 연구진은 영상 내용과 화면 조작 기능의 설계에 반영할 점을 논의했다.[^p4] | 1저자 Hyehyun Chu, 6번째 저자 가현욱 |
 | 5 | 2026 | 능동적 정보 제공 패러다임 기반 실내 안내 시스템 (An Indoor Guidance System Based on Active Information Delivery Paradigm) | 학술대회 | 이용자가 안내 매체를 찾아 정보를 해석하는 부담을 줄이기 위해 시스템이 사용자에게 먼저 정보를 제공하는 방식을 제안했다. 사용자 인식, 음성 질의응답과 화면 투사를 합친 안내 시스템을 구현하고, 사용 상황을 바탕으로 한 인터뷰에서 실효성과 수용성을 살폈다.[^p5] | 1저자 유소현, 마지막 저자 가현욱 |
 | 6 | 2026 | [Lingometer: On-Device Personal Speech Word Counting System](https://doi.org/10.1109/icassp55912.2026.11462907) | IEEE International Conference on Acoustics, Speech, and Signal Processing | 음성에서 목표 화자의 발화만 골라내고 그 사람이 말한 단어의 수를 같은 기기에서 추정한다. 음성 기록 대신 단어 수를 저장한다. 실제 대화 자료에서 기존 단어 수 추정 시스템보다 정확하고 모델 규모가 작았다.[^p6] | 1저자 Yuhwan Kim, 마지막 저자 가현욱 |
