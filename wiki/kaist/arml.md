@@ -12,7 +12,7 @@
 
 ## 무엇을 연구하나
 
-누리집 첫 화면은 연구실이 항공우주를 위한 로봇과 기계 시스템을 설계하며, 종이접기에서 착안한 메커니즘(origami inspired mechanisms), 소프트 로보틱스(부드럽고 잘 휘는 소재로 만든 로봇과 구동기), 능동 소재(전기·열 같은 자극을 받으면 모양이나 성질이 바뀌는 소재)를 탐구해 이를 항공우주 개념으로 바꾼다고 적는다.[^home] 항공우주공학과 연구실 소개도 항공우주 어플리케이션을 위한 로봇 및 기계 메커니즘 설계를 주 연구 테마로 들고, 종이접기 기반 가변 형상 메커니즘, 소프트 로보틱스, 능동 소재 같은 새로운 메커니즘 설계 방법을 고민한다고 적는다.[^deptlab] 학과 교수진 목록은 교수의 연구분야를 Origami Engineering, Space Robotics, Active Materials로 적는다.[^deptlist]
+누리집 첫 화면은 연구실이 항공우주를 위한 로봇과 기계 시스템을 설계하며, 종이접기에서 착안한 메커니즘(origami inspired mechanisms), 소프트 로보틱스(쉽게 변형되는 재료나 구조를 이용하는 로봇의 설계와 제어를 다루는 분야), 능동 소재(전기·열 같은 자극을 받으면 모양이나 성질이 바뀌는 소재)를 탐구해 이를 항공우주 개념으로 바꾼다고 적는다.[^home] 항공우주공학과 연구실 소개도 항공우주 어플리케이션을 위한 로봇 및 기계 메커니즘 설계를 주 연구 테마로 들고, 종이접기 기반 가변 형상 메커니즘, 소프트 로보틱스, 능동 소재 같은 새로운 메커니즘 설계 방법을 고민한다고 적는다.[^deptlab] 학과 교수진 목록은 교수의 연구분야를 Origami Engineering, Space Robotics, Active Materials로 적는다.[^deptlist]
 
 누리집 Mission 페이지는 관심 분야를 다섯 가지로 나눈다. 행성 탐사 로봇(Planetary Robotics), 궤도 로봇(Orbital Robotics), 전개형 우주 시스템(Deployable Space System), 항공 로봇(Aerial Robotics), 해양 로봇(Marine Robotics)이다.[^mission] Research Project 목록은 이 다섯 분야에 Kinetic Architecture와 ETC를 더한 분류로 연구를 묶고, 각 연구를 학술지 논문(Journal Publication), 연구 과제(Research Project), 탐색 연구(Exploratory Study)로 나눈다.[^research] 대표 논문으로 보면 연구는 세 갈래다. 달 동굴 탐사용 바퀴와 야외 로봇 위치 측정 장치(대표 논문 1, 2), 물체를 붙잡는 그리퍼(대표 논문 3, 4), 우주에서 펼치는 붐(장비를 지지하거나 떨어뜨려 배치하기 위한 길쭉한 구조 부재)·관절·쉘터 같은 전개형 구조(대표 논문 5, 6, 7)다.[^p1][^p2][^p3][^p4][^p5][^p6][^p7]
 
